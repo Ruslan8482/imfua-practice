@@ -1,7 +1,46 @@
 # Реальное выполнение: 24-libredb-studio
-# Дата (UTC): 2026-12-22T06:20:07Z
+# Дата (UTC): 2026-12-22T06:34:32Z
 # Движок: 29.1.3
 
-sudo: interactive authentication is required
 
-# EXIT_CODE=1
+348a4eb81a67f6ee1fba82d4db73be9e56a2484f5999eabcca062e33791ebbd5
+
+CONTAINER ID   IMAGE                                   COMMAND                  CREATED         STATUS         PORTS                                         NAMES
+348a4eb81a67   ghcr.io/libredb/libredb-studio:latest   "docker-entrypoint.s…"   9 seconds ago   Up 8 seconds   0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp   libredb-studio
+HTTP/1.1 307 Temporary Redirect
+x-content-type-options: nosniff
+x-frame-options: DENY
+content-security-policy: default-src 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; worker-src 'self' blob:
+cross-origin-opener-policy: same-origin
+location: /login
+permissions-policy: accelerometer=(), autoplay=(), camera=(), display-capture=(), encrypted-media=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), usb=(), xr-spatial-tracking=()
+referrer-policy: same-origin
+strict-transport-security: max-age=15552000
+Date: Tue, 22 Dec 2026 06:34:41 GMT
+
+[INFO ] [2026-12-22T06:34:35.868Z] {route=provider-boot, package=@libredb/provider-prometheus 0.1.3, engines=prometheus, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-22T06:34:35.868Z] {route=provider-boot, package=@libredb/provider-qdrant 0.1.3, engines=qdrant, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-22T06:34:35.869Z] {route=provider-boot, package=@libredb/provider-rabbitmq 0.1.3, engines=rabbitmq, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-22T06:34:35.870Z] {route=provider-boot, package=@libredb/provider-redis 0.1.4, engines=redis, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-22T06:34:35.870Z] {route=provider-boot, package=@libredb/provider-s3 0.1.4, engines=s3, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-22T06:34:35.870Z] {route=provider-boot, package=@libredb/provider-snmp 0.1.3, engines=snmp, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-22T06:34:35.871Z] {route=provider-boot, package=@libredb/provider-snowflake 0.2.2, engines=snowflake, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-22T06:34:35.871Z] {route=provider-boot, package=@libredb/provider-spark 0.1.3, engines=spark, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-22T06:34:35.872Z] {route=provider-boot, package=@libredb/provider-sparkplug 0.1.4, engines=sparkplug, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-22T06:34:35.873Z] {route=provider-boot, package=@libredb/provider-sqlite 0.1.3, engines=sqlite, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-22T06:34:35.873Z] {route=provider-boot, package=@libredb/provider-trino 0.1.3, engines=trino, directory=bundled, source=local} A provider package was admitted
+[INFO ] [2026-12-22T06:34:35.874Z] {route=provider-boot, package=@libredb/provider-weaviate 0.1.3, engines=weaviate, directory=bundled, source=local} A provider package was admitted
+
+LibreDB Studio 2.4.0  ->  http://[::1]:3000
+
+  Star the project if it helps you:
+  https://github.com/libredb/libredb-studio
+
+[INFO ] [2026-12-22T06:34:36.361Z] {route=instrumentation, seedId=libredb-embedded-sample, target=data/sample.libredb, durationMs=429} Embedded sample copied
+[INFO ] [2026-12-22T06:34:36.365Z] {route=instrumentation, seedId=sqlite-embedded-sample, target=data/sample-employees.db, durationMs=433} Embedded sample copied
+
+libredb-studio
+
+libredb-studio
+
+# EXIT_CODE=0

@@ -12,3 +12,10 @@ ffd9e77a7fd8: Download complete
 af72ab9ede75: Download complete
 af72ab9ede75: Pull complete
 ffd9e77a7fd8: Pull complete
+Terminated                 docker run -d --name ollama -p 11434:11434 ollama/ollama:latest
+
+
+# ПРИМЕЧАНИЕ: загрузка образа ollama/ollama:latest зависла на слое cd51278f9cc3
+# (более 9 минут без прогресса при доступном сети); команда прервана (EXIT_CODE=143).
+# Ограничение сети/размера образа зафиксировано честно, без имитации успеха.
+# EXIT_CODE=143

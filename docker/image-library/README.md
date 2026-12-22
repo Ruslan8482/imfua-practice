@@ -43,6 +43,12 @@
 - [01. DockerHub (введение)](01-dockerhub/README.md) — [execution.log](01-dockerhub/execution.log)
 - [22. Pcb2gcode](22-pcb2gcode/README.md) — [execution.log](22-pcb2gcode/execution.log)
 
+## Ограничения среды
+
+- **№ 21 Ollama и Open WebUI:** загрузка образа `ollama/ollama:latest` зависла по сети
+  (слой `cd51278f9cc3`, >9 мин без прогресса) и была прервана; попытка честно зафиксирована
+  в [execution.log](23-ollama/execution.log). Остальные 22 задания списка выполнены.
+
 ## Примечание
 
 Среда выполнения — headless Linux/WSL с Docker Engine 29.1.3. Веб-сервисы проверялись
