@@ -3,7 +3,7 @@ package main
 import "testing"
 
 func TestParseIntelHex(t *testing.T) {
-	record, err := ParseIntelHex(":0300000001020304F7")
+	record, err := ParseIntelHex(":0300000001020304F3")
 	if err != nil {
 		t.Fatal(err)
 	}
