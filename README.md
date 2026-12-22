@@ -59,9 +59,10 @@ bash scripts/dump-db.sh 01-lesson-1 sales
   (`docker build`/`run`, `curl`, `docker logs`, `docker compose up/down`) и `commands.sh`.
   Проверка веб-сервисов в headless-среде выполнялась через `curl`; там, где требуется GUI/X11
   (Qt/FLTK/Doom) или доступ к сети/тяжёлым образам ограничен, это честно отмечено в логах.
-- **CI/CD (19):** реальные запуски GitHub Actions — [сводка по всем workflow](ci-cd/GITHUB-ACTIONS.md),
-  [подробный разбор по пунктам](ci-cd/README.md), [Releases](https://github.com/Ruslan8482/imfua-practice/releases),
-  [GHCR](https://github.com/Ruslan8482/imfua-practice/pkgs),
+- **CI/CD (19/19 успешно):** реальные запуски GitHub Actions — [сводка по всем workflow](ci-cd/GITHUB-ACTIONS.md),
+  [подробный разбор по пунктам](ci-cd/README.md),
+  [Release v1.0.0 (22 бинарных артефакта)](https://github.com/Ruslan8482/imfua-practice/releases/tag/v1.0.0),
+  [GHCR: go-ghcr, rust-ghcr](https://github.com/Ruslan8482?tab=packages),
   [GitHub Pages](https://ruslan8482.github.io/imfua-practice/).
 
 ## ⚠️ Важно

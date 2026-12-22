@@ -9,22 +9,34 @@ REPO = 'Ruslan8482/imfua-practice'
 TOKEN = sys.argv[1]
 H = ['-H', f'Authorization: token {TOKEN}', '-H', 'Accept: application/vnd.github+json']
 
-def api(path):
-    r = subprocess.run(['curl', '-s', *H, f'https://api.github.com/repos/{REPO}/{path}'],
-                       capture_output=True, text=True)
-    return json.loads(r.stdout)
+def api(path, default=None):
+    for _ in range(3):
+        r = subprocess.run(['curl', '-s', '--max-time', '20', *H,
+                            f'https://api.github.com/repos/{REPO}/{path}'],
+                           capture_output=True, text=True)
+        try:
+            return json.loads(r.stdout)
+        except Exception:
+            pass
+    return {} if default is None else default
 
 runs = api('actions/runs?per_page=100').get('workflow_runs', [])
 rels = api('releases?per_page=30')
 if not isinstance(rels, list):
     rels = []
 pages = api('pages')
-pr = subprocess.run(['curl', '-s', *H,
-                     'https://api.github.com/user/packages?package_type=container&per_page=100'],
-                    capture_output=True, text=True)
-packages = json.loads(pr.stdout)
-if not isinstance(packages, list):
-    packages = []
+packages = []
+for _ in range(3):
+    pr = subprocess.run(['curl', '-s', '--max-time', '20', *H,
+                         'https://api.github.com/user/packages?package_type=container&per_page=100'],
+                        capture_output=True, text=True)
+    try:
+        data = json.loads(pr.stdout)
+        if isinstance(data, list):
+            packages = data
+            break
+    except Exception:
+        pass
 
 by_name = {}
 for run in runs:

@@ -8,10 +8,13 @@
 # Реестр заданий
 
 > Источник задач: [rurewa/imfua](https://github.com/rurewa/imfua).
-> Статус `выполнено` (БД 01–16) = лабораторная реально выполнена локальным MariaDB 11.4.14,
-> логи и дампы лежат в `database/NN-*/artifacts/`.
-> Статус `подготовлено, требуется запуск` = каталог, скрипты и конфиги готовы; для Docker-заданий
-> нужен Docker, для скриншотов — GUI. Workflow из `.github/workflows/` запущены в GitHub Actions.
+> **БД 01–16:** реально выполнены локальным MariaDB 11.4.14; логи и дампы —
+> в `database/NN-*/artifacts/`.
+> **Docker (ImageLibrary / Dockerfile / Compose):** реально выполнены в Docker Engine 29.1.3;
+> фактический вывод — в `docker/<track>/NN-*/execution.log` (один пункт, Ollama,
+> ограничен загрузкой образа по сети — честно зафиксировано в логе).
+> **CI/CD 19/19:** workflow из `.github/workflows/` успешно запущены в GitHub Actions —
+> [сводка с ссылками на run](ci-cd/GITHUB-ACTIONS.md).
 
 ## 1. Основы проектирования баз данных (Практика) — `database/`
 

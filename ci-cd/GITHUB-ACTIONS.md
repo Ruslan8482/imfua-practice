@@ -9,7 +9,7 @@
 
 Репозиторий: https://github.com/Ruslan8482/imfua-practice
 
-Последний сбор: 2026-12-22 06:35 UTC. Успешных workflow: **18 из 19**.
+Последний сбор: 2026-12-22 06:43 UTC. Успешных workflow: **19 из 19**.
 
 | № | Workflow | Файл | Последний успешный запуск |
 |---:|---|---|---|
@@ -24,12 +24,12 @@
 | 09 | Pipeline CI на Rust в GitHub Actions 1 | `ci-rust-cli-1.yml` | ✅ [#50989894058](https://github.com/Ruslan8482/imfua-practice/actions/runs/50989894058) (success) |
 | 10 | CI/CD на Rust CLI → GHCR | `cd-rust-ghcr.yml` | ✅ [#50989894033](https://github.com/Ruslan8482/imfua-practice/actions/runs/50989894033) (success) |
 | 11 | CI/CD на Go CLI → GHCR | `cd-go-ghcr.yml` | ✅ [#50989894150](https://github.com/Ruslan8482/imfua-practice/actions/runs/50989894150) (success) |
-| 12 | CI/CD на Go CLI → GitHub Releases | `cd-go-bin.yml` | ✅ [#50989902123](https://github.com/Ruslan8482/imfua-practice/actions/runs/50989902123) (success) |
-| 13 | Python + PyInstaller → GitHub Releases | `cd-python-pyinstaller-bin.yml` | ✅ [#50989056270](https://github.com/Ruslan8482/imfua-practice/actions/runs/50989056270) (success) |
-| 14 | C#/.NET CLI → GitHub Releases | `cd-dotnet-bin.yml` | ✅ [#50989056095](https://github.com/Ruslan8482/imfua-practice/actions/runs/50989056095) (success) |
-| 15 | Go GUI (Fyne) → GitHub Releases | `cd-go-gui-bin.yml` | ✅ [#44943816639](https://github.com/Ruslan8482/imfua-practice/actions/runs/44943816639) (success) |
-| 16 | Hex Loader → GitHub Releases | `cd-hexloader-bin.yml` | ⏳ [#50989916089](https://github.com/Ruslan8482/imfua-practice/actions/runs/50989916089) (queued) |
-| 17 | Arduino Manager GUI → GitHub Releases | `cd-arduino-manager-bin.yml` | ✅ [#50989056151](https://github.com/Ruslan8482/imfua-practice/actions/runs/50989056151) (success) |
+| 12 | CI/CD на Go CLI → GitHub Releases | `cd-go-bin.yml` | ✅ [#50989916195](https://github.com/Ruslan8482/imfua-practice/actions/runs/50989916195) (success) |
+| 13 | Python + PyInstaller → GitHub Releases | `cd-python-pyinstaller-bin.yml` | ✅ [#50989902104](https://github.com/Ruslan8482/imfua-practice/actions/runs/50989902104) (success) |
+| 14 | C#/.NET CLI → GitHub Releases | `cd-dotnet-bin.yml` | ✅ [#50989916206](https://github.com/Ruslan8482/imfua-practice/actions/runs/50989916206) (success) |
+| 15 | Go GUI (Fyne) → GitHub Releases | `cd-go-gui-bin.yml` | ✅ [#50989916308](https://github.com/Ruslan8482/imfua-practice/actions/runs/50989916308) (success) |
+| 16 | Hex Loader → GitHub Releases | `cd-hexloader-bin.yml` | ✅ [#50989916089](https://github.com/Ruslan8482/imfua-practice/actions/runs/50989916089) (success) |
+| 17 | Arduino Manager GUI → GitHub Releases | `cd-arduino-manager-bin.yml` | ✅ [#50989902001](https://github.com/Ruslan8482/imfua-practice/actions/runs/50989902001) (success) |
 | 18 | Статический сайт (HTML/CSS/JS) → GitHub Pages | `cd-static-site-pages.yml` | ✅ [#50990628596](https://github.com/Ruslan8482/imfua-practice/actions/runs/50990628596) (success) |
 | 19 | CI/CD на GitHub Pages (вариант 2) | `cd-github-pages.yml` | ✅ [#50990631969](https://github.com/Ruslan8482/imfua-practice/actions/runs/50990631969) (success) |
 
