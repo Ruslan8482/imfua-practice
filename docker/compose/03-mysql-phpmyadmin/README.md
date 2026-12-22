@@ -8,8 +8,8 @@
 
 # 03. MySQL + phpMyAdmin (Docker Compose)
 
-> **Важно:** в среде preparation Docker отсутствует. Конфигурация проверена статически,
-> реальный запуск (`docker compose up -d`) выполняется на машине с Docker/WSL.
+> ✅ **Выполнено:** фактический вывод выполнения сохранён в [`execution.log`](execution.log),
+> команды воспроизведения — в [`commands.sh`](commands.sh).
 
 - Оригинал: [mySQLphpMyAdmin.md](https://github.com/rurewa/imfua/blob/main/content/Docker/DockerCompose/mySQLphpMyAdmin.md)
 - Локальная копия источника: `/tmp/opencode/imfua-src/content/Docker/DockerCompose/mySQLphpMyAdmin.md`
@@ -62,6 +62,6 @@ docker compose down -v   # удалит и данные БД
 
 Скриншот (замените этот блок реальным файлом, например `evidence/mysql-pma.png`):
 
-![Скриншот phpMyAdmin](evidence/mysql-pma.png)
+> 📄 Скриншот в headless-среде не создавался; фактический вывод — в [`execution.log`](execution.log).
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!

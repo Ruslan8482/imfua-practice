@@ -1,0 +1,97 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  7.168kB
+Step 1/7 : FROM python:3.11-slim
+3.11-slim: Pulling from library/python
+7a9bf31d92e4: Pulling fs layer
+86423b4976c1: Pulling fs layer
+95e67d9a68c4: Pulling fs layer
+7185a4d195e3: Pulling fs layer
+86423b4976c1: Download complete
+7a9bf31d92e4: Download complete
+420dba0c7491: Download complete
+a5ec6ff4d561: Download complete
+95e67d9a68c4: Download complete
+95e67d9a68c4: Pull complete
+86423b4976c1: Pull complete
+7185a4d195e3: Download complete
+7a9bf31d92e4: Pull complete
+7185a4d195e3: Pull complete
+Digest: sha256:d53230baf257e695b3d3096b8bfe47bb24ebde171eb74b9d3c5164cf017849cf
+Status: Downloaded newer image for python:3.11-slim
+ ---> d53230baf257
+Step 2/7 : WORKDIR /app
+ ---> Running in 6f3c202c3758
+ ---> Removed intermediate container 6f3c202c3758
+ ---> 211bba1456e9
+Step 3/7 : COPY requirements.txt .
+ ---> fb5bc3a3146e
+Step 4/7 : RUN pip install --no-cache-dir -r requirements.txt
+ ---> Running in 0cee8c1856a3
+Collecting Flask==3.0.0 (from -r requirements.txt (line 1))
+  Downloading flask-3.0.0-py3-none-any.whl.metadata (3.6 kB)
+Collecting Werkzeug>=3.0.0 (from Flask==3.0.0->-r requirements.txt (line 1))
+  Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+Collecting Jinja2>=3.1.2 (from Flask==3.0.0->-r requirements.txt (line 1))
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting itsdangerous>=2.1.2 (from Flask==3.0.0->-r requirements.txt (line 1))
+  Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+Collecting click>=8.1.3 (from Flask==3.0.0->-r requirements.txt (line 1))
+  Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting blinker>=1.6.2 (from Flask==3.0.0->-r requirements.txt (line 1))
+  Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+Collecting MarkupSafe>=2.0 (from Jinja2>=3.1.2->Flask==3.0.0->-r requirements.txt (line 1))
+  Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Downloading flask-3.0.0-py3-none-any.whl (99 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 99.7/99.7 kB 471.2 kB/s eta 0:00:00
+Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+Downloading click-8.5.1-py3-none-any.whl (126 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.2/126.2 kB 633.4 kB/s eta 0:00:00
+Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.9/134.9 kB 550.5 kB/s eta 0:00:00
+Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 228.7/228.7 kB 516.0 kB/s eta 0:00:00
+Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Installing collected packages: MarkupSafe, itsdangerous, click, blinker, Werkzeug, Jinja2, Flask
+Successfully installed Flask-3.0.0 Jinja2-3.1.6 MarkupSafe-3.0.4 Werkzeug-3.1.9 blinker-1.9.0 click-8.5.1 itsdangerous-2.2.0
+[91mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+[0m[91m
+[notice] A new release of pip is available: 24.0 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+[0m ---> Removed intermediate container 0cee8c1856a3
+ ---> 36c886b31a5f
+Step 5/7 : COPY . .
+ ---> dc30557e7637
+Step 6/7 : EXPOSE 5000
+ ---> Running in 106dea97afd0
+ ---> Removed intermediate container 106dea97afd0
+ ---> 437635f0e760
+Step 7/7 : CMD ["python", "app.py"]
+ ---> Running in a2c7407b1170
+ ---> Removed intermediate container a2c7407b1170
+ ---> 0095325abe0c
+Successfully built 0095325abe0c
+Successfully tagged my-flask-app:latest
+c4ca902957d08ac2f1b1c4ae3e0f1b2a8d463b7e0e751ba1fd573fbc4acc9648
+Hello, Docker! Привет из Flask!
+{
+  "status": "healthy"
+}
+
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.17.0.3:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 367-205-926
+172.17.0.1 - - [20/Dec/2026 01:42:26] "GET / HTTP/1.1" 200 -
+172.17.0.1 - - [20/Dec/2026 01:42:26] "GET /health HTTP/1.1" 200 -
+my-running-app
+my-running-app

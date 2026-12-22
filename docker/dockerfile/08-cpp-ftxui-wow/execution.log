@@ -1,0 +1,316 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  7.168kB
+Step 1/9 : FROM ubuntu:22.04 AS build
+ ---> f8094bc50f64
+Step 2/9 : RUN apt-get update && apt-get install -y     build-essential     cmake     git     && rm -rf /var/lib/apt/lists/*
+ ---> Using cache
+ ---> 403b27a65b23
+Step 3/9 : WORKDIR /app
+ ---> Using cache
+ ---> db2546fc4a7d
+Step 4/9 : COPY main.cpp CMakeLists.txt ./
+ ---> 6272b603b76a
+Step 5/9 : RUN mkdir build && cd build &&     cmake .. &&     make
+ ---> Running in d2fa2dfde13c
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- ┌─ FTXUI options ─────────────────────
+-- │ FTXUI_ENABLE_INSTALL     : ON
+-- │ FTXUI_BUILD_EXAMPLES     : OFF
+-- │ FTXUI_QUIET              : OFF
+-- │ FTXUI_BUILD_DOCS         : OFF
+-- │ FTXUI_BUILD_TESTS        : OFF
+-- │ FTXUI_BUILD_TESTS_FUZZER : OFF
+-- │ FTXUI_ENABLE_COVERAGE    : OFF
+-- │ FTXUI_DEV_WARNINGS       : OFF
+-- │ FTXUI_CLANG_TIDY         : OFF
+-- └─────────────────────────────────────
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /app/build
+[  1%] Building CXX object _deps/ftxui-build/CMakeFiles/screen.dir/src/ftxui/screen/box.cpp.o
+[  2%] Building CXX object _deps/ftxui-build/CMakeFiles/screen.dir/src/ftxui/screen/color.cpp.o
+[  4%] Building CXX object _deps/ftxui-build/CMakeFiles/screen.dir/src/ftxui/screen/color_info.cpp.o
+[  5%] Building CXX object _deps/ftxui-build/CMakeFiles/screen.dir/src/ftxui/screen/screen.cpp.o
+[  6%] Building CXX object _deps/ftxui-build/CMakeFiles/screen.dir/src/ftxui/screen/string.cpp.o
+[  8%] Building CXX object _deps/ftxui-build/CMakeFiles/screen.dir/src/ftxui/screen/terminal.cpp.o
+[  9%] Linking CXX static library libftxui-screen.a
+[  9%] Built target screen
+[ 10%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/automerge.cpp.o
+[ 12%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/blink.cpp.o
+[ 13%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/bold.cpp.o
+[ 14%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/hyperlink.cpp.o
+[ 16%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/border.cpp.o
+[ 17%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/box_helper.cpp.o
+[ 18%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/canvas.cpp.o
+[ 20%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/clear_under.cpp.o
+[ 21%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/color.cpp.o
+[ 22%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/composite_decorator.cpp.o
+[ 24%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/dbox.cpp.o
+[ 25%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/dim.cpp.o
+[ 27%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/flex.cpp.o
+[ 28%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/flexbox.cpp.o
+[ 29%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/flexbox_config.cpp.o
+[ 31%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/flexbox_helper.cpp.o
+[ 32%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/focus.cpp.o
+[ 33%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/frame.cpp.o
+[ 35%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/gauge.cpp.o
+[ 36%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/graph.cpp.o
+[ 37%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/gridbox.cpp.o
+[ 39%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/hbox.cpp.o
+[ 40%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/inverted.cpp.o
+[ 41%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/linear_gradient.cpp.o
+[ 43%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/node.cpp.o
+[ 44%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/node_decorator.cpp.o
+[ 45%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/paragraph.cpp.o
+[ 47%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/reflect.cpp.o
+[ 48%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/scroll_indicator.cpp.o
+[ 50%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/separator.cpp.o
+[ 51%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/size.cpp.o
+[ 52%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/spinner.cpp.o
+[ 54%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/strikethrough.cpp.o
+[ 55%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/table.cpp.o
+[ 56%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/text.cpp.o
+[ 58%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/underlined.cpp.o
+[ 59%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/underlined_double.cpp.o
+[ 60%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/util.cpp.o
+[ 62%] Building CXX object _deps/ftxui-build/CMakeFiles/dom.dir/src/ftxui/dom/vbox.cpp.o
+[ 63%] Linking CXX static library libftxui-dom.a
+[ 63%] Built target dom
+[ 64%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/animation.cpp.o
+[ 66%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/button.cpp.o
+[ 67%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/catch_event.cpp.o
+[ 68%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/checkbox.cpp.o
+[ 70%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/collapsible.cpp.o
+[ 71%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/component.cpp.o
+[ 72%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/component_options.cpp.o
+[ 74%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/container.cpp.o
+[ 75%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/dropdown.cpp.o
+[ 77%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/event.cpp.o
+[ 78%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/hoverable.cpp.o
+[ 79%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/input.cpp.o
+[ 81%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/loop.cpp.o
+[ 82%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/maybe.cpp.o
+[ 83%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/menu.cpp.o
+[ 85%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/modal.cpp.o
+[ 86%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/radiobox.cpp.o
+[ 87%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/renderer.cpp.o
+[ 89%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/resizable_split.cpp.o
+[ 90%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/screen_interactive.cpp.o
+[ 91%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/slider.cpp.o
+[ 93%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/terminal_input_parser.cpp.o
+[ 94%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/util.cpp.o
+[ 95%] Building CXX object _deps/ftxui-build/CMakeFiles/component.dir/src/ftxui/component/window.cpp.o
+[ 97%] Linking CXX static library libftxui-component.a
+[ 97%] Built target component
+[ 98%] Building CXX object CMakeFiles/ftxui_wow.dir/main.cpp.o
+[100%] Linking CXX executable ftxui_wow
+[100%] Built target ftxui_wow
+ ---> Removed intermediate container d2fa2dfde13c
+ ---> e2cc354d3cab
+Step 6/9 : FROM ubuntu:22.04
+ ---> f8094bc50f64
+Step 7/9 : RUN apt-get update && apt-get install -y     libstdc++6     && rm -rf /var/lib/apt/lists/*
+ ---> Running in 858320f3d1d8
+Get:1 http://security.ubuntu.com/ubuntu jammy-security InRelease [129 kB]
+Get:2 http://archive.ubuntu.com/ubuntu jammy InRelease [270 kB]
+Get:3 http://archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
+Get:4 http://security.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages [8311 kB]
+Get:5 http://archive.ubuntu.com/ubuntu jammy-backports InRelease [127 kB]
+Get:6 http://archive.ubuntu.com/ubuntu jammy/universe amd64 Packages [17.5 MB]
+Get:7 http://archive.ubuntu.com/ubuntu jammy/restricted amd64 Packages [164 kB]
+Get:8 http://archive.ubuntu.com/ubuntu jammy/multiverse amd64 Packages [266 kB]
+Get:9 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages [1792 kB]
+Get:10 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [4980 kB]
+Get:11 http://security.ubuntu.com/ubuntu jammy-security/multiverse amd64 Packages [110 kB]
+Get:12 http://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages [4664 kB]
+Get:13 http://archive.ubuntu.com/ubuntu jammy-updates/multiverse amd64 Packages [104 kB]
+Get:14 http://archive.ubuntu.com/ubuntu jammy-updates/restricted amd64 Packages [8613 kB]
+Get:15 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages [1679 kB]
+Get:16 http://archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages [35.6 kB]
+Get:17 http://archive.ubuntu.com/ubuntu jammy-backports/main amd64 Packages [82.9 kB]
+Get:18 http://security.ubuntu.com/ubuntu jammy-security/universe amd64 Packages [1382 kB]
+Fetched 50.3 MB in 8s (5992 kB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+libstdc++6 is already the newest version (12.3.0-1ubuntu1~22.04.5).
+0 upgraded, 0 newly installed, 0 to remove and 2 not upgraded.
+ ---> Removed intermediate container 858320f3d1d8
+ ---> 060b859c1ca8
+Step 8/9 : COPY --from=build /app/build/ftxui_wow /usr/local/bin/ftxui_wow
+ ---> f9c1b343ac6f
+Step 9/9 : CMD ["ftxui_wow"]
+ ---> Running in 8595f7136cc0
+ ---> Removed intermediate container 8595f7136cc0
+ ---> 2f716922f638
+Successfully built 2f716922f638
+Successfully tagged ftxui-wow:latest
+[?7l[?1000h[?1003h[?1015h[?1006h [2K╭──────────────────────────────────────────────────────────────────────────────╮
+│[1m[36m[49mHello from FTXUI!                                                             [22m[39m[49m│
+├──────────────────────────────────────────────────────────────────────────────┤
+│Gauge:[32m[49m███████████████               [39m[49m                                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│[1m[37m[40m                                                                              [22m[39m[49m│
+│[1m[37m[40m Exit                                                                         [22m[39m[49m│
+│[1m[37m[40m                                                                              [22m[39m[49m│
+╰──────────────────────────────────────────────────────────────────────────────╯[3A[78D[?25l [3B[78C[1A[1A[1A[1A[1A[1A[1A[1A[6n╭──────────────────────────────────────────────────────────────────────────────╮
+│[1m[36m[49mHello from FTXUI!                                                             [22m[39m[49m│
+├──────────────────────────────────────────────────────────────────────────────┤
+│Gauge:[32m[49m███████████████               [39m[49m                                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│[1m[37m[40m                                                                              [22m[39m[49m│
+│[1m[37m[40m Exit                                                                         [22m[39m[49m│
+│[1m[37m[40m                                                                              [22m[39m[49m│
+╰──────────────────────────────────────────────────────────────────────────────╯[3A[78D[?25l [3B[78C[1A[1A[1A[1A[1A[1A[1A[1A[6n╭──────────────────────────────────────────────────────────────────────────────╮
+│[1m[36m[49mHello from FTXUI!                                                             [22m[39m[49m│
+├──────────────────────────────────────────────────────────────────────────────┤
+│Gauge:[32m[49m███████████████               [39m[49m                                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│[1m[37m[40m                                                                              [22m[39m[49m│
+│[1m[37m[40m Exit                                                                         [22m[39m[49m│
+│[1m[37m[40m                                                                              [22m[39m[49m│
+╰──────────────────────────────────────────────────────────────────────────────╯[3A[78D[?25l [3B[78C[1A[1A[1A[1A[1A[1A[1A[1A╭──────────────────────────────────────────────────────────────────────────────╮
+│[1m[36m[49mHello from FTXUI!                                                             [22m[39m[49m│
+├──────────────────────────────────────────────────────────────────────────────┤
+│Gauge:[32m[49m███████████████               [39m[49m                                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│[1m[37m[40m                                                                              [22m[39m[49m│
+│[1m[37m[40m Exit                                                                         [22m[39m[49m│
+│[1m[37m[40m                                                                              [22m[39m[49m│
+╰──────────────────────────────────────────────────────────────────────────────╯[3A[78D[?25l [3B[78C[1A[1A[1A[1A[1A[1A[1A[1A╭──────────────────────────────────────────────────────────────────────────────╮
+│[1m[36m[49mHello from FTXUI!                                                             [22m[39m[49m│
+├──────────────────────────────────────────────────────────────────────────────┤
+│Gauge:[32m[49m███████████████▏              [39m[49m                                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│[1m[37m[40m                                                                              [22m[39m[49m│
+│[1m[37m[40m Exit                                                                         [22m[39m[49m│
+│[1m[37m[40m                                                                              [22m[39m[49m│
+╰──────────────────────────────────────────────────────────────────────────────╯[3A[78D[?25l [3B[78C[1A[1A[1A[1A[1A[1A[1A[1A╭──────────────────────────────────────────────────────────────────────────────╮
+│[1m[36m[49mHello from FTXUI!                                                             [22m[39m[49m│
+├──────────────────────────────────────────────────────────────────────────────┤
+│Gauge:[32m[49m███████████████▏              [39m[49m                                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│[1m[37m[40m                                                                              [22m[39m[49m│
+│[1m[37m[40m Exit                                                                         [22m[39m[49m│
+│[1m[37m[40m                                                                              [22m[39m[49m│
+╰──────────────────────────────────────────────────────────────────────────────╯[3A[78D[?25l [3B[78C[1A[1A[1A[1A[1A[1A[1A[1A╭──────────────────────────────────────────────────────────────────────────────╮
+│[1m[36m[49mHello from FTXUI!                                                             [22m[39m[49m│
+├──────────────────────────────────────────────────────────────────────────────┤
+│Gauge:[32m[49m███████████████▏              [39m[49m                                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│[1m[37m[100m                                                                              [22m[39m[49m│
+│[1m[37m[100m Exit                                                                         [22m[39m[49m│
+│[1m[37m[100m                                                                              [22m[39m[49m│
+╰──────────────────────────────────────────────────────────────────────────────╯[3A[78D[?25l [3B[78C[1A[1A[1A[1A[1A[1A[1A[1A╭──────────────────────────────────────────────────────────────────────────────╮
+│[1m[36m[49mHello from FTXUI!                                                             [22m[39m[49m│
+├──────────────────────────────────────────────────────────────────────────────┤
+│Gauge:[32m[49m███████████████▌              [39m[49m                                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│[1m[37m[100m                                                                              [22m[39m[49m│
+│[1m[37m[100m Exit                                                                         [22m[39m[49m│
+│[1m[37m[100m                                                                              [22m[39m[49m│
+╰──────────────────────────────────────────────────────────────────────────────╯[3A[78D[?25l [3B[78C[1A[1A[1A[1A[1A[1A[1A[1A╭──────────────────────────────────────────────────────────────────────────────╮
+│[1m[36m[49mHello from FTXUI!                                                             [22m[39m[49m│
+├──────────────────────────────────────────────────────────────────────────────┤
+│Gauge:[32m[49m███████████████▌              [39m[49m                                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│[1m[97m[100m                                                                              [22m[39m[49m│
+│[1m[97m[100m Exit                                                                         [22m[39m[49m│
+│[1m[97m[100m                                                                              [22m[39m[49m│
+╰──────────────────────────────────────────────────────────────────────────────╯[3A[78D[?25l [3B[78C[1A[1A[1A[1A[1A[1A[1A[1A╭──────────────────────────────────────────────────────────────────────────────╮
+│[1m[36m[49mHello from FTXUI!                                                             [22m[39m[49m│
+├──────────────────────────────────────────────────────────────────────────────┤
+│Gauge:[32m[49m███████████████▌              [39m[49m                                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│[1m[97m[100m                                                                              [22m[39m[49m│
+│[1m[97m[100m Exit                                                                         [22m[39m[49m│
+│[1m[97m[100m                                                                              [22m[39m[49m│
+╰──────────────────────────────────────────────────────────────────────────────╯[3A[78D[?25l [3B[78C[1A[1A[1A[1A[1A[1A[1A[1A╭──────────────────────────────────────────────────────────────────────────────╮
+│[1m[36m[49mHello from FTXUI!                                                             [22m[39m[49m│
+├──────────────────────────────────────────────────────────────────────────────┤
+│Gauge:[32m[49m███████████████▉              [39m[49m                                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│[1m[97m[100m                                                                              [22m[39m[49m│
+│[1m[97m[100m Exit                                                                         [22m[39m[49m│
+│[1m[97m[100m                                                                              [22m[39m[49m│
+╰──────────────────────────────────────────────────────────────────────────────╯[3A[78D[?25l [3B[78C[1A[1A[1A[1A[1A[1A[1A[1A╭──────────────────────────────────────────────────────────────────────────────╮
+│[1m[36m[49mHello from FTXUI!                                                             [22m[39m[49m│
+├──────────────────────────────────────────────────────────────────────────────┤
+│Gauge:[32m[49m███████████████▉              [39m[49m                                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│[1m[97m[100m                                                                              [22m[39m[49m│
+│[1m[97m[100m Exit                                                                         [22m[39m[49m│
+│[1m[97m[100m                                                                              [22m[39m[49m│
+╰──────────────────────────────────────────────────────────────────────────────╯[3A[78D[?25l [3B[78C[1A[1A[1A[1A[1A[1A[1A[1A╭──────────────────────────────────────────────────────────────────────────────╮
+│[1m[36m[49mHello from FTXUI!                                                             [22m[39m[49m│
+├──────────────────────────────────────────────────────────────────────────────┤
+│Gauge:[32m[49m███████████████▉              [39m[49m                                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│[1m[97m[100m                                                                              [22m[39m[49m│
+│[1m[97m[100m Exit                                                                         [22m[39m[49m│
+│[1m[97m[100m                                                                              [22m[39m[49m│
+╰──────────────────────────────────────────────────────────────────────────────╯[3A[78D[?25l [3B[78C[1A[1A[1A[1A[1A[1A[1A[1A╭──────────────────────────────────────────────────────────────────────────────╮
+│[1m[36m[49mHello from FTXUI!                                                             [22m[39m[49m│
+├──────────────────────────────────────────────────────────────────────────────┤
+│Gauge:[32m[49m███████████████▉              [39m[49m                                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│[1m[97m[100m                                                                              [22m[39m[49m│
+│[1m[97m[100m Exit                                                                         [22m[39m[49m│
+│[1m[97m[100m                                                                              [22m[39m[49m│
+╰──────────────────────────────────────────────────────────────────────────────╯[3A[78D[?25l [3B[78C[1A[1A[1A[1A[1A[1A[1A[1A╭──────────────────────────────────────────────────────────────────────────────╮
+│[1m[36m[49mHello from FTXUI!                                                             [22m[39m[49m│
+├──────────────────────────────────────────────────────────────────────────────┤
+│Gauge:[32m[49m████████████████              [39m[49m                                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│[1m[97m[100m                                                                              [22m[39m[49m│
+│[1m[97m[100m Exit                                                                         [22m[39m[49m│
+│[1m[97m[100m                                                                              [22m[39m[49m│
+╰──────────────────────────────────────────────────────────────────────────────╯[3A[78D[?25l [3B[78C[1A[1A[1A[1A[1A[1A[1A[1A╭──────────────────────────────────────────────────────────────────────────────╮
+│[1m[36m[49mHello from FTXUI!                                                             [22m[39m[49m│
+├──────────────────────────────────────────────────────────────────────────────┤
+│Gauge:[32m[49m████████████████              [39m[49m                                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│[1m[97m[100m                                                                              [22m[39m[49m│
+│[1m[97m[100m Exit                                                                         [22m[39m[49m│
+│[1m[97m[100m                                                                              [22m[39m[49m│
+╰──────────────────────────────────────────────────────────────────────────────╯[3A[78D[?25l [3B[78C[1A[1A[1A[1A[1A[1A[1A[1A╭──────────────────────────────────────────────────────────────────────────────╮
+│[1m[36m[49mHello from FTXUI!                                                             [22m[39m[49m│
+├──────────────────────────────────────────────────────────────────────────────┤
+│Gauge:[32m[49m████████████████              [39m[49m                                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│[1m[97m[100m                                                                              [22m[39m[49m│
+│[1m[97m[100m Exit                                                                         [22m[39m[49m│
+│[1m[97m[100m                                                                              [22m[39m[49m│
+╰──────────────────────────────────────────────────────────────────────────────╯[3A[78D[?25l [3B[78C[1A[1A[1A[1A[1A[1A[1A[1A╭──────────────────────────────────────────────────────────────────────────────╮
+│[1m[36m[49mHello from FTXUI!                                                             [22m[39m[49m│
+├──────────────────────────────────────────────────────────────────────────────┤
+│Gauge:[32m[49m████████████████▍             [39m[49m                                          │
+├──────────────────────────────────────────────────────────────────────────────┤
+│[1m[97m[100m                                                                              [22m[39m[49m│
+│[1m[97m[100m Exit                                                                         [22m[39m[49m│
+│[1m[97m[100m                                                                              [22m[39m[49m│
+╰──────────────────────────────────────────────────────────────────────────────╯[3A[78D[?25l [?1006l[?1015l[?1003l[?1000l[?7h[?25h[?1 q [3B[78C
+Untagged: ftxui-wow:latest
+Deleted: sha256:2f716922f638f5519d65e2461887d3e31d005c8a41d2053e566d839f42b7d5a7
+Deleted: sha256:f9c1b343ac6f6097913183f29326d1807eded6d4609a1a4923e43c66461295ca
+Deleted: sha256:060b859c1ca8a8078268b2eb2aa8e288f956c8ef7a8f9f1afccc584463d4d19c

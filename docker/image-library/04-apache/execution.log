@@ -1,0 +1,33 @@
+# Реальное выполнение: 04-apache
+# Дата (UTC): 2026-12-22T06:21:00Z
+# Движок: 29.1.3
+
+
+8560d0c8c5bbaa7a9fa311c64709d70bb3aeca2a94e4633ca566fea96c313641
+
+CONTAINER ID   IMAGE              COMMAND              CREATED         STATUS         PORTS                                     NAMES
+8560d0c8c5bb   httpd:2.4-alpine   "httpd-foreground"   2 seconds ago   Up 2 seconds   0.0.0.0:8083->80/tcp, [::]:8083->80/tcp   my-apache
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+<title>It works! Apache httpd</title>
+</head>
+<body>
+<p>It works!</p>
+</body>
+</html>
+
+AH00558: httpd: Could not reliably determine the server's fully qualified domain name, using 172.17.0.2. Set the 'ServerName' directive globally to suppress this message
+AH00558: httpd: Could not reliably determine the server's fully qualified domain name, using 172.17.0.2. Set the 'ServerName' directive globally to suppress this message
+[Tue Dec 22 06:21:00.657301 2026] [mpm_event:notice] [pid 1:tid 1] AH00489: Apache/2.4.72 (Unix) configured -- resuming normal operations
+[Tue Dec 22 06:21:00.657352 2026] [core:notice] [pid 1:tid 1] AH00094: Command line: 'httpd -D FOREGROUND'
+172.17.0.1 - - [22/Dec/2026:06:21:02 +0000] "GET / HTTP/1.1" 200 191
+
+Server version: Apache/2.4.72 (Unix)
+Server built:   Dec 16 2026 02:14:38
+
+my-apache
+
+my-apache
+
+# EXIT_CODE=0

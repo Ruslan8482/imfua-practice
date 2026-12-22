@@ -1,0 +1,1003 @@
+ postgres Pulling 
+ 7a39096074da Pulling fs layer 
+ 53962c1174d8 Pulling fs layer 
+ 48dc53e33f9c Pulling fs layer 
+ ba116501bbc2 Pulling fs layer 
+ 3af13a71c2d0 Pulling fs layer 
+ 295900aa9487 Pulling fs layer 
+ 25f00d9e74a5 Pulling fs layer 
+ df65ac01555c Pulling fs layer 
+ 81c3d587f073 Pulling fs layer 
+ 8b5128e101ba Pulling fs layer 
+ 9d63a54136fc Pulling fs layer 
+ d482f9bd02fe Pulling fs layer 
+ ba116501bbc2 Download complete 
+ 53962c1174d8 Download complete 
+ 9d63a54136fc Download complete 
+ 7a39096074da Download complete 
+ 8b5128e101ba Downloading [==================================================>]  1.326kB/1.326kB
+ 8b5128e101ba Download complete 
+ 8b5128e101ba Pull complete 
+ df65ac01555c Download complete 
+ 295900aa9487 Downloading [======>                                            ]  1.049MB/8.208MB
+ 295900aa9487 Downloading [======>                                            ]  1.049MB/8.208MB
+ 295900aa9487 Downloading [============>                                      ]  2.097MB/8.208MB
+ 295900aa9487 Downloading [============>                                      ]  2.097MB/8.208MB
+ 295900aa9487 Downloading [===================>                               ]  3.146MB/8.208MB
+ 295900aa9487 Downloading [===================>                               ]  3.146MB/8.208MB
+ 295900aa9487 Downloading [===================>                               ]  3.146MB/8.208MB
+ 295900aa9487 Downloading [===================>                               ]  3.146MB/8.208MB
+ 28dd597015ec Download complete 
+ 295900aa9487 Downloading [=========================>                         ]  4.194MB/8.208MB
+ 295900aa9487 Downloading [=========================>                         ]  4.194MB/8.208MB
+ 295900aa9487 Downloading [=========================>                         ]  4.194MB/8.208MB
+ d482f9bd02fe Downloading [>                                                  ]  1.049MB/117.1MB
+ d482f9bd02fe Downloading [>                                                  ]  1.049MB/117.1MB
+ 295900aa9487 Downloading [=========================>                         ]  4.194MB/8.208MB
+ 295900aa9487 Downloading [===============================>                   ]  5.243MB/8.208MB
+ d482f9bd02fe Downloading [>                                                  ]  1.049MB/117.1MB
+ 295900aa9487 Downloading [===============================>                   ]  5.243MB/8.208MB
+ d482f9bd02fe Downloading [>                                                  ]  1.049MB/117.1MB
+ 295900aa9487 Downloading [===============================>                   ]  5.243MB/8.208MB
+ d482f9bd02fe Downloading [>                                                  ]  1.049MB/117.1MB
+ 295900aa9487 Downloading [===============================>                   ]  5.243MB/8.208MB
+ d482f9bd02fe Downloading [>                                                  ]  1.049MB/117.1MB
+ 295900aa9487 Downloading [===============================>                   ]  5.243MB/8.208MB
+ d482f9bd02fe Downloading [>                                                  ]  1.049MB/117.1MB
+ d482f9bd02fe Downloading [>                                                  ]  2.097MB/117.1MB
+ 295900aa9487 Downloading [===============================>                   ]  5.243MB/8.208MB
+ 3af13a71c2d0 Download complete 
+ d482f9bd02fe Downloading [>                                                  ]  2.097MB/117.1MB
+ 295900aa9487 Downloading [======================================>            ]  6.291MB/8.208MB
+ d482f9bd02fe Downloading [>                                                  ]  2.097MB/117.1MB
+ 295900aa9487 Downloading [======================================>            ]  6.291MB/8.208MB
+ 295900aa9487 Downloading [======================================>            ]  6.291MB/8.208MB
+ d482f9bd02fe Downloading [>                                                  ]  2.097MB/117.1MB
+ d482f9bd02fe Downloading [>                                                  ]  2.097MB/117.1MB
+ 295900aa9487 Downloading [======================================>            ]  6.291MB/8.208MB
+ d482f9bd02fe Downloading [>                                                  ]  2.097MB/117.1MB
+ 295900aa9487 Downloading [======================================>            ]  6.291MB/8.208MB
+ d482f9bd02fe Downloading [=>                                                 ]  3.146MB/117.1MB
+ 295900aa9487 Downloading [======================================>            ]  6.291MB/8.208MB
+ d482f9bd02fe Downloading [=>                                                 ]  3.146MB/117.1MB
+ 295900aa9487 Downloading [======================================>            ]  6.291MB/8.208MB
+ d482f9bd02fe Downloading [=>                                                 ]  3.146MB/117.1MB
+ 295900aa9487 Downloading [======================================>            ]  6.291MB/8.208MB
+ 295900aa9487 Downloading [======================================>            ]  6.291MB/8.208MB
+ d482f9bd02fe Downloading [=>                                                 ]  3.146MB/117.1MB
+ 295900aa9487 Downloading [======================================>            ]  6.291MB/8.208MB
+ d482f9bd02fe Downloading [=>                                                 ]  3.146MB/117.1MB
+ d482f9bd02fe Downloading [=>                                                 ]  3.146MB/117.1MB
+ 295900aa9487 Downloading [======================================>            ]  6.291MB/8.208MB
+ 295900aa9487 Downloading [============================================>      ]   7.34MB/8.208MB
+ d482f9bd02fe Downloading [=>                                                 ]  3.146MB/117.1MB
+ 295900aa9487 Downloading [============================================>      ]   7.34MB/8.208MB
+ d482f9bd02fe Downloading [=>                                                 ]  3.146MB/117.1MB
+ 295900aa9487 Downloading [============================================>      ]   7.34MB/8.208MB
+ d482f9bd02fe Downloading [=>                                                 ]  3.146MB/117.1MB
+ d482f9bd02fe Downloading [=>                                                 ]  3.146MB/117.1MB
+ 295900aa9487 Downloading [============================================>      ]   7.34MB/8.208MB
+ d482f9bd02fe Downloading [=>                                                 ]  4.194MB/117.1MB
+ 295900aa9487 Downloading [============================================>      ]   7.34MB/8.208MB
+ d482f9bd02fe Downloading [=>                                                 ]  4.194MB/117.1MB
+ 295900aa9487 Downloading [============================================>      ]   7.34MB/8.208MB
+ d482f9bd02fe Downloading [=>                                                 ]  4.194MB/117.1MB
+ 295900aa9487 Downloading [============================================>      ]   7.34MB/8.208MB
+ d482f9bd02fe Downloading [=>                                                 ]  4.194MB/117.1MB
+ 295900aa9487 Download complete 
+ d482f9bd02fe Downloading [=>                                                 ]  4.194MB/117.1MB
+ d482f9bd02fe Downloading [=>                                                 ]  4.194MB/117.1MB
+ d482f9bd02fe Downloading [==>                                                ]  5.243MB/117.1MB
+ d482f9bd02fe Downloading [==>                                                ]  5.243MB/117.1MB
+ d482f9bd02fe Downloading [==>                                                ]  5.243MB/117.1MB
+ d482f9bd02fe Downloading [==>                                                ]  5.243MB/117.1MB
+ d482f9bd02fe Downloading [==>                                                ]  6.291MB/117.1MB
+ d482f9bd02fe Downloading [==>                                                ]  6.291MB/117.1MB
+ d482f9bd02fe Downloading [==>                                                ]  6.291MB/117.1MB
+ d482f9bd02fe Downloading [==>                                                ]  6.291MB/117.1MB
+ d482f9bd02fe Downloading [==>                                                ]  6.291MB/117.1MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ d482f9bd02fe Downloading [===>                                               ]   7.34MB/117.1MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ d482f9bd02fe Downloading [===>                                               ]   7.34MB/117.1MB
+ d482f9bd02fe Downloading [===>                                               ]   7.34MB/117.1MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ d482f9bd02fe Downloading [===>                                               ]   7.34MB/117.1MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ d482f9bd02fe Downloading [===>                                               ]   7.34MB/117.1MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ d482f9bd02fe Downloading [===>                                               ]   7.34MB/117.1MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ d482f9bd02fe Downloading [===>                                               ]  8.389MB/117.1MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ d482f9bd02fe Downloading [===>                                               ]  8.389MB/117.1MB
+ d482f9bd02fe Downloading [===>                                               ]  8.389MB/117.1MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ d482f9bd02fe Downloading [===>                                               ]  8.389MB/117.1MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ d482f9bd02fe Downloading [===>                                               ]  8.389MB/117.1MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ d482f9bd02fe Downloading [====>                                              ]  9.437MB/117.1MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ d482f9bd02fe Downloading [====>                                              ]  9.437MB/117.1MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ d482f9bd02fe Downloading [====>                                              ]  9.437MB/117.1MB
+ d482f9bd02fe Downloading [====>                                              ]  9.437MB/117.1MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ d482f9bd02fe Downloading [====>                                              ]  9.437MB/117.1MB
+ d482f9bd02fe Downloading [====>                                              ]  9.437MB/117.1MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ d482f9bd02fe Downloading [====>                                              ]  10.49MB/117.1MB
+ d482f9bd02fe Downloading [====>                                              ]  10.49MB/117.1MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ d482f9bd02fe Downloading [====>                                              ]  10.49MB/117.1MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ d482f9bd02fe Downloading [====>                                              ]  10.49MB/117.1MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ 81c3d587f073 Downloading [=======================================>           ]  1.049MB/1.312MB
+ d482f9bd02fe Downloading [====>                                              ]  10.49MB/117.1MB
+ 81c3d587f073 Download complete 
+ d482f9bd02fe Downloading [====>                                              ]  11.53MB/117.1MB
+ d482f9bd02fe Downloading [====>                                              ]  11.53MB/117.1MB
+ d482f9bd02fe Downloading [====>                                              ]  11.53MB/117.1MB
+ 25f00d9e74a5 Download complete 
+ d482f9bd02fe Downloading [====>                                              ]  11.53MB/117.1MB
+ d482f9bd02fe Downloading [=====>                                             ]  12.58MB/117.1MB
+ d482f9bd02fe Downloading [=====>                                             ]  12.58MB/117.1MB
+ d482f9bd02fe Downloading [=====>                                             ]  12.58MB/117.1MB
+ d482f9bd02fe Downloading [=====>                                             ]  12.58MB/117.1MB
+ d482f9bd02fe Downloading [=====>                                             ]  12.58MB/117.1MB
+ d482f9bd02fe Downloading [=====>                                             ]  12.58MB/117.1MB
+ d482f9bd02fe Downloading [=====>                                             ]  13.63MB/117.1MB
+ d482f9bd02fe Downloading [=====>                                             ]  13.63MB/117.1MB
+ d482f9bd02fe Downloading [=====>                                             ]  13.63MB/117.1MB
+ d482f9bd02fe Downloading [=====>                                             ]  13.63MB/117.1MB
+ d482f9bd02fe Downloading [=====>                                             ]  13.63MB/117.1MB
+ d482f9bd02fe Downloading [======>                                            ]  14.68MB/117.1MB
+ d482f9bd02fe Downloading [======>                                            ]  14.68MB/117.1MB
+ d482f9bd02fe Downloading [======>                                            ]  14.68MB/117.1MB
+ d482f9bd02fe Downloading [======>                                            ]  14.68MB/117.1MB
+ d482f9bd02fe Downloading [======>                                            ]  14.68MB/117.1MB
+ d482f9bd02fe Downloading [======>                                            ]  15.73MB/117.1MB
+ d482f9bd02fe Downloading [======>                                            ]  15.73MB/117.1MB
+ d482f9bd02fe Downloading [======>                                            ]  15.73MB/117.1MB
+ d482f9bd02fe Downloading [======>                                            ]  15.73MB/117.1MB
+ d482f9bd02fe Downloading [=======>                                           ]  16.78MB/117.1MB
+ d482f9bd02fe Downloading [=======>                                           ]  16.78MB/117.1MB
+ d482f9bd02fe Downloading [=======>                                           ]  16.78MB/117.1MB
+ d482f9bd02fe Downloading [=======>                                           ]  16.78MB/117.1MB
+ d482f9bd02fe Downloading [=======>                                           ]  16.78MB/117.1MB
+ d482f9bd02fe Downloading [=======>                                           ]  17.83MB/117.1MB
+ d482f9bd02fe Downloading [=======>                                           ]  17.83MB/117.1MB
+ d482f9bd02fe Downloading [=======>                                           ]  17.83MB/117.1MB
+ d482f9bd02fe Downloading [=======>                                           ]  17.83MB/117.1MB
+ d482f9bd02fe Downloading [=======>                                           ]  17.83MB/117.1MB
+ d482f9bd02fe Downloading [========>                                          ]  18.87MB/117.1MB
+ d482f9bd02fe Downloading [========>                                          ]  18.87MB/117.1MB
+ d482f9bd02fe Downloading [========>                                          ]  18.87MB/117.1MB
+ d482f9bd02fe Downloading [========>                                          ]  18.87MB/117.1MB
+ d482f9bd02fe Downloading [========>                                          ]  18.87MB/117.1MB
+ d482f9bd02fe Downloading [========>                                          ]  19.92MB/117.1MB
+ d482f9bd02fe Downloading [========>                                          ]  19.92MB/117.1MB
+ d482f9bd02fe Downloading [========>                                          ]  19.92MB/117.1MB
+ d482f9bd02fe Downloading [========>                                          ]  19.92MB/117.1MB
+ d482f9bd02fe Downloading [========>                                          ]  20.97MB/117.1MB
+ d482f9bd02fe Downloading [========>                                          ]  20.97MB/117.1MB
+ d482f9bd02fe Downloading [========>                                          ]  20.97MB/117.1MB
+ d482f9bd02fe Downloading [========>                                          ]  20.97MB/117.1MB
+ d482f9bd02fe Downloading [========>                                          ]  20.97MB/117.1MB
+ d482f9bd02fe Downloading [=========>                                         ]  22.02MB/117.1MB
+ d482f9bd02fe Downloading [=========>                                         ]  22.02MB/117.1MB
+ d482f9bd02fe Downloading [=========>                                         ]  22.02MB/117.1MB
+ d482f9bd02fe Downloading [=========>                                         ]  22.02MB/117.1MB
+ d482f9bd02fe Downloading [=========>                                         ]  22.02MB/117.1MB
+ d482f9bd02fe Downloading [=========>                                         ]  22.02MB/117.1MB
+ d482f9bd02fe Downloading [=========>                                         ]  23.07MB/117.1MB
+ d482f9bd02fe Downloading [=========>                                         ]  23.07MB/117.1MB
+ d482f9bd02fe Downloading [=========>                                         ]  23.07MB/117.1MB
+ d482f9bd02fe Downloading [=========>                                         ]  23.07MB/117.1MB
+ d482f9bd02fe Downloading [==========>                                        ]  24.12MB/117.1MB
+ d482f9bd02fe Downloading [==========>                                        ]  24.12MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [==========>                                        ]  24.12MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [==========>                                        ]  24.12MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [==========>                                        ]  24.12MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [==========>                                        ]  25.17MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [==========>                                        ]  25.17MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [==========>                                        ]  25.17MB/117.1MB
+ d482f9bd02fe Downloading [==========>                                        ]  25.17MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [==========>                                        ]  25.17MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [===========>                                       ]  26.21MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [===========>                                       ]  26.21MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [===========>                                       ]  26.21MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [===========>                                       ]  26.21MB/117.1MB
+ d482f9bd02fe Downloading [===========>                                       ]  26.21MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [===========>                                       ]  27.26MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [===========>                                       ]  27.26MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [===========>                                       ]  27.26MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [===========>                                       ]  27.26MB/117.1MB
+ d482f9bd02fe Downloading [============>                                      ]  28.31MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [============>                                      ]  28.31MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [============>                                      ]  28.31MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [============>                                      ]  28.31MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [============>                                      ]  28.31MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [============>                                      ]  29.36MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [============>                                      ]  29.36MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [============>                                      ]  29.36MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [============>                                      ]  29.36MB/117.1MB
+ d482f9bd02fe Downloading [============>                                      ]  29.36MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [============>                                      ]  30.41MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [============>                                      ]  30.41MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [============>                                      ]  30.41MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [============>                                      ]  30.41MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [============>                                      ]  30.41MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [=============>                                     ]  31.46MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [=============>                                     ]  31.46MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [=============>                                     ]  31.46MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [=============>                                     ]  31.46MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [=============>                                     ]  32.51MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [=============>                                     ]  32.51MB/117.1MB
+ d482f9bd02fe Downloading [=============>                                     ]  32.51MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [=============>                                     ]  32.51MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [=============>                                     ]  32.51MB/117.1MB
+ d482f9bd02fe Downloading [=============>                                     ]  32.51MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [==============>                                    ]  33.55MB/117.1MB
+ d482f9bd02fe Downloading [==============>                                    ]  33.55MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [==============>                                    ]  33.55MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [==============>                                    ]  33.55MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [==============>                                    ]   34.6MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [==============>                                    ]   34.6MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [==============>                                    ]   34.6MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [==============>                                    ]   34.6MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [==============>                                    ]   34.6MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [==============>                                    ]   34.6MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [===============>                                   ]  35.65MB/117.1MB
+ 48dc53e33f9c Downloading [========>                                          ]  1.049MB/6.443MB
+ d482f9bd02fe Downloading [===============>                                   ]  35.65MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [===============>                                   ]  35.65MB/117.1MB
+ d482f9bd02fe Downloading [===============>                                   ]  35.65MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [===============>                                   ]  35.65MB/117.1MB
+ d482f9bd02fe Downloading [===============>                                   ]   36.7MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [===============>                                   ]   36.7MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [===============>                                   ]   36.7MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [===============>                                   ]   36.7MB/117.1MB
+ d482f9bd02fe Downloading [================>                                  ]  37.75MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [================>                                  ]  37.75MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [================>                                  ]  37.75MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [================>                                  ]  37.75MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [================>                                  ]  37.75MB/117.1MB
+ d482f9bd02fe Downloading [================>                                  ]   38.8MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [================>                                  ]   38.8MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [================>                                  ]   38.8MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [================>                                  ]   38.8MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [================>                                  ]   38.8MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [================>                                  ]   38.8MB/117.1MB
+ d482f9bd02fe Downloading [=================>                                 ]  39.85MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [=================>                                 ]  39.85MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [=================>                                 ]  39.85MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [=================>                                 ]  39.85MB/117.1MB
+ d482f9bd02fe Downloading [=================>                                 ]  39.85MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [=================>                                 ]  39.85MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [=================>                                 ]  39.85MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [=================>                                 ]  40.89MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [=================>                                 ]  40.89MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [=================>                                 ]  40.89MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [=================>                                 ]  40.89MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [=================>                                 ]  40.89MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [=================>                                 ]  40.89MB/117.1MB
+ d482f9bd02fe Downloading [=================>                                 ]  41.94MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [=================>                                 ]  41.94MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [=================>                                 ]  41.94MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [=================>                                 ]  41.94MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [=================>                                 ]  41.94MB/117.1MB
+ d482f9bd02fe Downloading [==================>                                ]  42.99MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [==================>                                ]  42.99MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [==================>                                ]  42.99MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [==================>                                ]  42.99MB/117.1MB
+ 48dc53e33f9c Downloading [================>                                  ]  2.097MB/6.443MB
+ d482f9bd02fe Downloading [==================>                                ]  42.99MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ d482f9bd02fe Downloading [==================>                                ]  42.99MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ d482f9bd02fe Downloading [==================>                                ]  44.04MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ d482f9bd02fe Downloading [==================>                                ]  44.04MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ d482f9bd02fe Downloading [==================>                                ]  44.04MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ d482f9bd02fe Downloading [==================>                                ]  44.04MB/117.1MB
+ d482f9bd02fe Downloading [==================>                                ]  44.04MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ d482f9bd02fe Downloading [==================>                                ]  44.04MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ d482f9bd02fe Downloading [==================>                                ]  44.04MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ d482f9bd02fe Downloading [==================>                                ]  44.04MB/117.1MB
+ d482f9bd02fe Downloading [==================>                                ]  44.04MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ d482f9bd02fe Downloading [===================>                               ]  45.09MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ d482f9bd02fe Downloading [===================>                               ]  45.09MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ d482f9bd02fe Downloading [===================>                               ]  45.09MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 0360cc66c05d Downloading [========>                                          ]  1.049MB/6.05MB
+ d482f9bd02fe Downloading [===================>                               ]  45.09MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 0360cc66c05d Downloading [========>                                          ]  1.049MB/6.05MB
+ d482f9bd02fe Downloading [===================>                               ]  45.09MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 0360cc66c05d Downloading [========>                                          ]  1.049MB/6.05MB
+ d482f9bd02fe Downloading [===================>                               ]  45.09MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 0360cc66c05d Downloading [========>                                          ]  1.049MB/6.05MB
+ d482f9bd02fe Downloading [===================>                               ]  45.09MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 0360cc66c05d Downloading [========>                                          ]  1.049MB/6.05MB
+ d482f9bd02fe Downloading [===================>                               ]  45.09MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 0360cc66c05d Downloading [========>                                          ]  1.049MB/6.05MB
+ d482f9bd02fe Downloading [===================>                               ]  45.09MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 0360cc66c05d Downloading [========>                                          ]  1.049MB/6.05MB
+ d482f9bd02fe Downloading [===================>                               ]  45.09MB/117.1MB
+ d482f9bd02fe Downloading [===================>                               ]  45.09MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 0360cc66c05d Downloading [========>                                          ]  1.049MB/6.05MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 0360cc66c05d Downloading [========>                                          ]  1.049MB/6.05MB
+ d482f9bd02fe Downloading [===================>                               ]  46.14MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 0360cc66c05d Downloading [========>                                          ]  1.049MB/6.05MB
+ d482f9bd02fe Downloading [===================>                               ]  46.14MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 0360cc66c05d Downloading [========>                                          ]  1.049MB/6.05MB
+ d482f9bd02fe Downloading [===================>                               ]  46.14MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 0360cc66c05d Downloading [=================>                                 ]  2.097MB/6.05MB
+ d482f9bd02fe Downloading [===================>                               ]  46.14MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 0360cc66c05d Downloading [=================>                                 ]  2.097MB/6.05MB
+ d482f9bd02fe Downloading [===================>                               ]  46.14MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 0360cc66c05d Downloading [=================>                                 ]  2.097MB/6.05MB
+ d482f9bd02fe Downloading [===================>                               ]  46.14MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 0360cc66c05d Downloading [=================>                                 ]  2.097MB/6.05MB
+ d482f9bd02fe Downloading [===================>                               ]  46.14MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 0360cc66c05d Downloading [=================>                                 ]  2.097MB/6.05MB
+ d482f9bd02fe Downloading [===================>                               ]  46.14MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 0360cc66c05d Downloading [=================>                                 ]  2.097MB/6.05MB
+ d482f9bd02fe Downloading [===================>                               ]  46.14MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 0360cc66c05d Downloading [=================>                                 ]  2.097MB/6.05MB
+ d482f9bd02fe Downloading [====================>                              ]  47.19MB/117.1MB
+ 48dc53e33f9c Downloading [========================>                          ]  3.146MB/6.443MB
+ 0360cc66c05d Downloading [=================>                                 ]  2.097MB/6.05MB
+ d482f9bd02fe Downloading [====================>                              ]  47.19MB/117.1MB
+ d482f9bd02fe Downloading [====================>                              ]  47.19MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [=================>                                 ]  2.097MB/6.05MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [=========================>                         ]  3.146MB/6.05MB
+ d482f9bd02fe Downloading [====================>                              ]  47.19MB/117.1MB
+ d482f9bd02fe Downloading [====================>                              ]  47.19MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [=========================>                         ]  3.146MB/6.05MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [=========================>                         ]  3.146MB/6.05MB
+ d482f9bd02fe Downloading [====================>                              ]  47.19MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [=========================>                         ]  3.146MB/6.05MB
+ d482f9bd02fe Downloading [====================>                              ]  47.19MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [=========================>                         ]  3.146MB/6.05MB
+ d482f9bd02fe Downloading [====================>                              ]  47.19MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [=========================>                         ]  3.146MB/6.05MB
+ d482f9bd02fe Downloading [====================>                              ]  47.19MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [=========================>                         ]  3.146MB/6.05MB
+ d482f9bd02fe Downloading [====================>                              ]  47.19MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [=========================>                         ]  3.146MB/6.05MB
+ d482f9bd02fe Downloading [====================>                              ]  47.19MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [=========================>                         ]  3.146MB/6.05MB
+ d482f9bd02fe Downloading [====================>                              ]  48.23MB/117.1MB
+ 0360cc66c05d Downloading [=========================>                         ]  3.146MB/6.05MB
+ d482f9bd02fe Downloading [====================>                              ]  48.23MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ d482f9bd02fe Downloading [====================>                              ]  48.23MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [=========================>                         ]  3.146MB/6.05MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [==================================>                ]  4.194MB/6.05MB
+ d482f9bd02fe Downloading [====================>                              ]  48.23MB/117.1MB
+ d482f9bd02fe Downloading [====================>                              ]  48.23MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [==================================>                ]  4.194MB/6.05MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [==================================>                ]  4.194MB/6.05MB
+ d482f9bd02fe Downloading [====================>                              ]  48.23MB/117.1MB
+ d482f9bd02fe Downloading [====================>                              ]  48.23MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [==================================>                ]  4.194MB/6.05MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [==================================>                ]  4.194MB/6.05MB
+ d482f9bd02fe Downloading [====================>                              ]  48.23MB/117.1MB
+ d482f9bd02fe Downloading [====================>                              ]  48.23MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [==================================>                ]  4.194MB/6.05MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [==================================>                ]  4.194MB/6.05MB
+ d482f9bd02fe Downloading [====================>                              ]  48.23MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [==================================>                ]  4.194MB/6.05MB
+ d482f9bd02fe Downloading [=====================>                             ]  49.28MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [==================================>                ]  4.194MB/6.05MB
+ d482f9bd02fe Downloading [=====================>                             ]  49.28MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [==================================>                ]  4.194MB/6.05MB
+ d482f9bd02fe Downloading [=====================>                             ]  49.28MB/117.1MB
+ 0360cc66c05d Downloading [===========================================>       ]  5.243MB/6.05MB
+ d482f9bd02fe Downloading [=====================>                             ]  49.28MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [===========================================>       ]  5.243MB/6.05MB
+ d482f9bd02fe Downloading [=====================>                             ]  49.28MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [===========================================>       ]  5.243MB/6.05MB
+ d482f9bd02fe Downloading [=====================>                             ]  49.28MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [===========================================>       ]  5.243MB/6.05MB
+ d482f9bd02fe Downloading [=====================>                             ]  49.28MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [===========================================>       ]  5.243MB/6.05MB
+ d482f9bd02fe Downloading [=====================>                             ]  49.28MB/117.1MB
+ 0360cc66c05d Downloading [===========================================>       ]  5.243MB/6.05MB
+ d482f9bd02fe Downloading [=====================>                             ]  49.28MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Downloading [===========================================>       ]  5.243MB/6.05MB
+ d482f9bd02fe Downloading [=====================>                             ]  49.28MB/117.1MB
+ 0360cc66c05d Downloading [===========================================>       ]  5.243MB/6.05MB
+ d482f9bd02fe Downloading [=====================>                             ]  49.28MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 0360cc66c05d Download complete 
+ d482f9bd02fe Downloading [=====================>                             ]  50.33MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ d482f9bd02fe Downloading [=====================>                             ]  50.33MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ d482f9bd02fe Downloading [=====================>                             ]  50.33MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ d482f9bd02fe Downloading [=====================>                             ]  50.33MB/117.1MB
+ d482f9bd02fe Downloading [=====================>                             ]  50.33MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ d482f9bd02fe Downloading [=====================>                             ]  50.33MB/117.1MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ 48dc53e33f9c Downloading [================================>                  ]  4.194MB/6.443MB
+ d482f9bd02fe Downloading [=====================>                             ]  51.38MB/117.1MB
+ d482f9bd02fe Downloading [=====================>                             ]  51.38MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [=====================>                             ]  51.38MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [=====================>                             ]  51.38MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [======================>                            ]  52.43MB/117.1MB
+ d482f9bd02fe Downloading [======================>                            ]  52.43MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [======================>                            ]  52.43MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [======================>                            ]  52.43MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [======================>                            ]  52.43MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [======================>                            ]  52.43MB/117.1MB
+ d482f9bd02fe Downloading [======================>                            ]  53.48MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [======================>                            ]  53.48MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [======================>                            ]  53.48MB/117.1MB
+ d482f9bd02fe Downloading [======================>                            ]  53.48MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [======================>                            ]  53.48MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [======================>                            ]  53.48MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [======================>                            ]  53.48MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [======================>                            ]  53.48MB/117.1MB
+ d482f9bd02fe Downloading [=======================>                           ]  54.53MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [=======================>                           ]  54.53MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [=======================>                           ]  54.53MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [=======================>                           ]  54.53MB/117.1MB
+ d482f9bd02fe Downloading [=======================>                           ]  54.53MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [=======================>                           ]  55.57MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [=======================>                           ]  55.57MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [=======================>                           ]  55.57MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [=======================>                           ]  55.57MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [=======================>                           ]  55.57MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [=======================>                           ]  55.57MB/117.1MB
+ d482f9bd02fe Downloading [========================>                          ]  56.62MB/117.1MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ 48dc53e33f9c Downloading [========================================>          ]  5.243MB/6.443MB
+ d482f9bd02fe Downloading [========================>                          ]  56.62MB/117.1MB
+ 48dc53e33f9c Downloading [================================================>  ]  6.291MB/6.443MB
+ d482f9bd02fe Downloading [========================>                          ]  56.62MB/117.1MB
+ 48dc53e33f9c Downloading [================================================>  ]  6.291MB/6.443MB
+ d482f9bd02fe Downloading [========================>                          ]  56.62MB/117.1MB
+ d482f9bd02fe Downloading [========================>                          ]  56.62MB/117.1MB
+ 48dc53e33f9c Downloading [================================================>  ]  6.291MB/6.443MB
+ 48dc53e33f9c Downloading [================================================>  ]  6.291MB/6.443MB
+ d482f9bd02fe Downloading [========================>                          ]  56.62MB/117.1MB
+ d482f9bd02fe Downloading [========================>                          ]  57.67MB/117.1MB
+ 48dc53e33f9c Downloading [================================================>  ]  6.291MB/6.443MB
+ 48dc53e33f9c Downloading [================================================>  ]  6.291MB/6.443MB
+ d482f9bd02fe Downloading [========================>                          ]  57.67MB/117.1MB
+ d482f9bd02fe Downloading [========================>                          ]  57.67MB/117.1MB
+ 48dc53e33f9c Download complete 
+ 48dc53e33f9c Extracting 1 s
+ d482f9bd02fe Downloading [========================>                          ]  57.67MB/117.1MB
+ 48dc53e33f9c Pull complete 
+ d482f9bd02fe Downloading [========================>                          ]  57.67MB/117.1MB
+ df65ac01555c Pull complete 
+ 295900aa9487 Extracting 1 s
+ d482f9bd02fe Downloading [========================>                          ]  57.67MB/117.1MB
+ 295900aa9487 Extracting 1 s
+ d482f9bd02fe Downloading [=========================>                         ]  58.72MB/117.1MB
+ 295900aa9487 Pull complete 
+ 81c3d587f073 Pull complete 
+ d482f9bd02fe Downloading [=========================>                         ]  58.72MB/117.1MB
+ 9d63a54136fc Pull complete 
+ 25f00d9e74a5 Pull complete 
+ d482f9bd02fe Downloading [=========================>                         ]  58.72MB/117.1MB
+ d482f9bd02fe Downloading [=========================>                         ]  58.72MB/117.1MB
+ d482f9bd02fe Downloading [=========================>                         ]  59.77MB/117.1MB
+ d482f9bd02fe Downloading [=========================>                         ]  59.77MB/117.1MB
+ d482f9bd02fe Downloading [=========================>                         ]  59.77MB/117.1MB
+ d482f9bd02fe Downloading [=========================>                         ]  59.77MB/117.1MB
+ d482f9bd02fe Downloading [=========================>                         ]  59.77MB/117.1MB
+ d482f9bd02fe Downloading [=========================>                         ]  60.82MB/117.1MB
+ d482f9bd02fe Downloading [=========================>                         ]  60.82MB/117.1MB
+ d482f9bd02fe Downloading [=========================>                         ]  60.82MB/117.1MB
+ d482f9bd02fe Downloading [=========================>                         ]  60.82MB/117.1MB
+ d482f9bd02fe Downloading [==========================>                        ]  61.87MB/117.1MB
+ d482f9bd02fe Downloading [==========================>                        ]  61.87MB/117.1MB
+ d482f9bd02fe Downloading [==========================>                        ]  61.87MB/117.1MB
+ d482f9bd02fe Downloading [==========================>                        ]  61.87MB/117.1MB
+ d482f9bd02fe Downloading [==========================>                        ]  61.87MB/117.1MB
+ d482f9bd02fe Downloading [==========================>                        ]  62.91MB/117.1MB
+ d482f9bd02fe Downloading [==========================>                        ]  62.91MB/117.1MB
+ d482f9bd02fe Downloading [==========================>                        ]  62.91MB/117.1MB
+ d482f9bd02fe Downloading [==========================>                        ]  62.91MB/117.1MB
+ d482f9bd02fe Downloading [===========================>                       ]  63.96MB/117.1MB
+ d482f9bd02fe Downloading [===========================>                       ]  63.96MB/117.1MB
+ d482f9bd02fe Downloading [===========================>                       ]  63.96MB/117.1MB
+ d482f9bd02fe Downloading [===========================>                       ]  63.96MB/117.1MB
+ d482f9bd02fe Downloading [===========================>                       ]  63.96MB/117.1MB
+ d482f9bd02fe Downloading [===========================>                       ]  65.01MB/117.1MB
+ d482f9bd02fe Downloading [===========================>                       ]  65.01MB/117.1MB
+ d482f9bd02fe Downloading [===========================>                       ]  65.01MB/117.1MB
+ d482f9bd02fe Downloading [===========================>                       ]  65.01MB/117.1MB
+ d482f9bd02fe Downloading [============================>                      ]  66.06MB/117.1MB
+ d482f9bd02fe Downloading [============================>                      ]  66.06MB/117.1MB
+ d482f9bd02fe Downloading [============================>                      ]  66.06MB/117.1MB
+ d482f9bd02fe Downloading [============================>                      ]  66.06MB/117.1MB
+ d482f9bd02fe Downloading [============================>                      ]  66.06MB/117.1MB
+ d482f9bd02fe Downloading [============================>                      ]  66.06MB/117.1MB
+ d482f9bd02fe Downloading [============================>                      ]  67.11MB/117.1MB
+ d482f9bd02fe Downloading [============================>                      ]  67.11MB/117.1MB
+ d482f9bd02fe Downloading [============================>                      ]  67.11MB/117.1MB
+ d482f9bd02fe Downloading [============================>                      ]  67.11MB/117.1MB
+ d482f9bd02fe Downloading [=============================>                     ]  68.16MB/117.1MB
+ d482f9bd02fe Downloading [=============================>                     ]  68.16MB/117.1MB
+ d482f9bd02fe Downloading [=============================>                     ]  68.16MB/117.1MB
+ d482f9bd02fe Downloading [=============================>                     ]  68.16MB/117.1MB
+ d482f9bd02fe Downloading [=============================>                     ]  68.16MB/117.1MB
+ d482f9bd02fe Downloading [=============================>                     ]  69.21MB/117.1MB
+ d482f9bd02fe Downloading [=============================>                     ]  69.21MB/117.1MB
+ d482f9bd02fe Downloading [=============================>                     ]  69.21MB/117.1MB
+ d482f9bd02fe Downloading [=============================>                     ]  69.21MB/117.1MB
+ d482f9bd02fe Downloading [=============================>                     ]  69.21MB/117.1MB
+ d482f9bd02fe Downloading [=============================>                     ]  69.21MB/117.1MB
+ d482f9bd02fe Downloading [=============================>                     ]  70.25MB/117.1MB
+ d482f9bd02fe Downloading [=============================>                     ]  70.25MB/117.1MB
+ d482f9bd02fe Downloading [=============================>                     ]  70.25MB/117.1MB
+ d482f9bd02fe Downloading [==============================>                    ]   71.3MB/117.1MB
+ d482f9bd02fe Downloading [==============================>                    ]   71.3MB/117.1MB
+ d482f9bd02fe Downloading [==============================>                    ]   71.3MB/117.1MB
+ d482f9bd02fe Downloading [==============================>                    ]   71.3MB/117.1MB
+ d482f9bd02fe Downloading [==============================>                    ]  72.35MB/117.1MB
+ d482f9bd02fe Downloading [==============================>                    ]  72.35MB/117.1MB
+ d482f9bd02fe Downloading [==============================>                    ]  72.35MB/117.1MB
+ d482f9bd02fe Downloading [==============================>                    ]  72.35MB/117.1MB
+ d482f9bd02fe Downloading [==============================>                    ]  72.35MB/117.1MB
+ d482f9bd02fe Downloading [===============================>                   ]   73.4MB/117.1MB
+ d482f9bd02fe Downloading [===============================>                   ]   73.4MB/117.1MB
+ d482f9bd02fe Downloading [===============================>                   ]   73.4MB/117.1MB
+ d482f9bd02fe Downloading [===============================>                   ]   73.4MB/117.1MB
+ d482f9bd02fe Downloading [===============================>                   ]   73.4MB/117.1MB
+ d482f9bd02fe Downloading [===============================>                   ]  74.45MB/117.1MB
+ d482f9bd02fe Downloading [===============================>                   ]  74.45MB/117.1MB
+ d482f9bd02fe Downloading [===============================>                   ]  74.45MB/117.1MB
+ d482f9bd02fe Downloading [===============================>                   ]  74.45MB/117.1MB
+ d482f9bd02fe Downloading [================================>                  ]   75.5MB/117.1MB
+ d482f9bd02fe Downloading [================================>                  ]   75.5MB/117.1MB
+ d482f9bd02fe Downloading [================================>                  ]   75.5MB/117.1MB
+ d482f9bd02fe Downloading [================================>                  ]   75.5MB/117.1MB
+ d482f9bd02fe Downloading [================================>                  ]  76.55MB/117.1MB
+ d482f9bd02fe Downloading [================================>                  ]  76.55MB/117.1MB
+ d482f9bd02fe Downloading [================================>                  ]  76.55MB/117.1MB
+ d482f9bd02fe Downloading [================================>                  ]  76.55MB/117.1MB
+ d482f9bd02fe Downloading [================================>                  ]  76.55MB/117.1MB
+ d482f9bd02fe Downloading [================================>                  ]  76.55MB/117.1MB
+ d482f9bd02fe Downloading [=================================>                 ]  77.59MB/117.1MB
+ d482f9bd02fe Downloading [=================================>                 ]  77.59MB/117.1MB
+ d482f9bd02fe Downloading [=================================>                 ]  77.59MB/117.1MB
+ d482f9bd02fe Downloading [=================================>                 ]  77.59MB/117.1MB
+ d482f9bd02fe Downloading [=================================>                 ]  78.64MB/117.1MB
+ d482f9bd02fe Downloading [=================================>                 ]  78.64MB/117.1MB
+ d482f9bd02fe Downloading [=================================>                 ]  78.64MB/117.1MB
+ d482f9bd02fe Downloading [=================================>                 ]  78.64MB/117.1MB
+ d482f9bd02fe Downloading [==================================>                ]  79.69MB/117.1MB
+ d482f9bd02fe Downloading [==================================>                ]  79.69MB/117.1MB
+ d482f9bd02fe Downloading [==================================>                ]  79.69MB/117.1MB
+ d482f9bd02fe Downloading [==================================>                ]  79.69MB/117.1MB
+ d482f9bd02fe Downloading [==================================>                ]  80.74MB/117.1MB
+ d482f9bd02fe Downloading [==================================>                ]  80.74MB/117.1MB
+ d482f9bd02fe Downloading [==================================>                ]  80.74MB/117.1MB
+ d482f9bd02fe Downloading [==================================>                ]  80.74MB/117.1MB
+ d482f9bd02fe Downloading [==================================>                ]  81.79MB/117.1MB
+ d482f9bd02fe Downloading [==================================>                ]  81.79MB/117.1MB
+ d482f9bd02fe Downloading [==================================>                ]  81.79MB/117.1MB
+ d482f9bd02fe Downloading [==================================>                ]  81.79MB/117.1MB
+ d482f9bd02fe Downloading [===================================>               ]  82.84MB/117.1MB
+ d482f9bd02fe Downloading [===================================>               ]  82.84MB/117.1MB
+ d482f9bd02fe Downloading [===================================>               ]  82.84MB/117.1MB
+ d482f9bd02fe Downloading [===================================>               ]  82.84MB/117.1MB
+ d482f9bd02fe Downloading [===================================>               ]  82.84MB/117.1MB
+ d482f9bd02fe Downloading [===================================>               ]  82.84MB/117.1MB
+ d482f9bd02fe Downloading [===================================>               ]  82.84MB/117.1MB
+ d482f9bd02fe Downloading [===================================>               ]  82.84MB/117.1MB
+ d482f9bd02fe Downloading [===================================>               ]  83.89MB/117.1MB
+ d482f9bd02fe Downloading [===================================>               ]  83.89MB/117.1MB
+ d482f9bd02fe Downloading [===================================>               ]  83.89MB/117.1MB
+ d482f9bd02fe Downloading [===================================>               ]  83.89MB/117.1MB
+ d482f9bd02fe Downloading [====================================>              ]  84.93MB/117.1MB
+ d482f9bd02fe Downloading [====================================>              ]  84.93MB/117.1MB
+ d482f9bd02fe Downloading [====================================>              ]  84.93MB/117.1MB
+ d482f9bd02fe Downloading [====================================>              ]  84.93MB/117.1MB
+ d482f9bd02fe Downloading [====================================>              ]  84.93MB/117.1MB
+ d482f9bd02fe Downloading [====================================>              ]  85.98MB/117.1MB
+ d482f9bd02fe Downloading [====================================>              ]  85.98MB/117.1MB
+ d482f9bd02fe Downloading [====================================>              ]  85.98MB/117.1MB
+ d482f9bd02fe Downloading [====================================>              ]  85.98MB/117.1MB
+ d482f9bd02fe Downloading [=====================================>             ]  87.03MB/117.1MB
+ d482f9bd02fe Downloading [=====================================>             ]  87.03MB/117.1MB
+ d482f9bd02fe Downloading [=====================================>             ]  87.03MB/117.1MB
+ d482f9bd02fe Downloading [=====================================>             ]  87.03MB/117.1MB
+ d482f9bd02fe Downloading [=====================================>             ]  88.08MB/117.1MB
+ d482f9bd02fe Downloading [=====================================>             ]  88.08MB/117.1MB
+ d482f9bd02fe Downloading [=====================================>             ]  88.08MB/117.1MB
+ d482f9bd02fe Downloading [=====================================>             ]  88.08MB/117.1MB
+ d482f9bd02fe Downloading [=====================================>             ]  88.08MB/117.1MB
+ d482f9bd02fe Downloading [=====================================>             ]  88.08MB/117.1MB
+ d482f9bd02fe Downloading [======================================>            ]  89.13MB/117.1MB
+ d482f9bd02fe Downloading [======================================>            ]  89.13MB/117.1MB
+ d482f9bd02fe Downloading [======================================>            ]  89.13MB/117.1MB
+ d482f9bd02fe Downloading [======================================>            ]  89.13MB/117.1MB
+ d482f9bd02fe Downloading [======================================>            ]  90.18MB/117.1MB
+ d482f9bd02fe Downloading [======================================>            ]  90.18MB/117.1MB
+ d482f9bd02fe Downloading [======================================>            ]  90.18MB/117.1MB
+ d482f9bd02fe Downloading [======================================>            ]  90.18MB/117.1MB
+ d482f9bd02fe Downloading [======================================>            ]  91.23MB/117.1MB
+ d482f9bd02fe Downloading [======================================>            ]  91.23MB/117.1MB
+ d482f9bd02fe Downloading [======================================>            ]  91.23MB/117.1MB
+ d482f9bd02fe Downloading [======================================>            ]  91.23MB/117.1MB
+ d482f9bd02fe Downloading [======================================>            ]  91.23MB/117.1MB
+ d482f9bd02fe Downloading [=======================================>           ]  92.27MB/117.1MB
+ d482f9bd02fe Downloading [=======================================>           ]  92.27MB/117.1MB
+ d482f9bd02fe Downloading [=======================================>           ]  92.27MB/117.1MB
+ d482f9bd02fe Downloading [=======================================>           ]  92.27MB/117.1MB
+ d482f9bd02fe Downloading [=======================================>           ]  93.32MB/117.1MB
+ d482f9bd02fe Downloading [=======================================>           ]  93.32MB/117.1MB
+ d482f9bd02fe Downloading [=======================================>           ]  93.32MB/117.1MB
+ d482f9bd02fe Downloading [=======================================>           ]  93.32MB/117.1MB
+ d482f9bd02fe Downloading [=======================================>           ]  93.32MB/117.1MB
+ d482f9bd02fe Downloading [========================================>          ]  94.37MB/117.1MB
+ d482f9bd02fe Downloading [========================================>          ]  94.37MB/117.1MB
+ d482f9bd02fe Downloading [========================================>          ]  94.37MB/117.1MB
+ d482f9bd02fe Downloading [========================================>          ]  94.37MB/117.1MB
+ d482f9bd02fe Downloading [========================================>          ]  95.42MB/117.1MB
+ d482f9bd02fe Downloading [========================================>          ]  95.42MB/117.1MB
+ d482f9bd02fe Downloading [========================================>          ]  95.42MB/117.1MB
+ d482f9bd02fe Downloading [========================================>          ]  95.42MB/117.1MB
+ d482f9bd02fe Downloading [========================================>          ]  95.42MB/117.1MB
+ d482f9bd02fe Downloading [========================================>          ]  95.42MB/117.1MB
+ d482f9bd02fe Downloading [========================================>          ]  95.42MB/117.1MB
+ d482f9bd02fe Downloading [=========================================>         ]  96.47MB/117.1MB
+ d482f9bd02fe Downloading [=========================================>         ]  96.47MB/117.1MB
+ d482f9bd02fe Downloading [=========================================>         ]  96.47MB/117.1MB
+ d482f9bd02fe Downloading [=========================================>         ]  96.47MB/117.1MB
+ d482f9bd02fe Downloading [=========================================>         ]  97.52MB/117.1MB
+ d482f9bd02fe Downloading [=========================================>         ]  97.52MB/117.1MB
+ d482f9bd02fe Downloading [=========================================>         ]  97.52MB/117.1MB
+ d482f9bd02fe Downloading [=========================================>         ]  97.52MB/117.1MB
+ d482f9bd02fe Downloading [=========================================>         ]  97.52MB/117.1MB
+ d482f9bd02fe Downloading [==========================================>        ]  98.57MB/117.1MB
+ d482f9bd02fe Downloading [==========================================>        ]  98.57MB/117.1MB
+ d482f9bd02fe Downloading [==========================================>        ]  98.57MB/117.1MB
+ d482f9bd02fe Downloading [==========================================>        ]  98.57MB/117.1MB
+ d482f9bd02fe Downloading [==========================================>        ]  99.61MB/117.1MB
+ d482f9bd02fe Downloading [==========================================>        ]  99.61MB/117.1MB
+ d482f9bd02fe Downloading [==========================================>        ]  99.61MB/117.1MB
+ d482f9bd02fe Downloading [==========================================>        ]  99.61MB/117.1MB
+ d482f9bd02fe Downloading [==========================================>        ]  99.61MB/117.1MB
+ d482f9bd02fe Downloading [==========================================>        ]  100.7MB/117.1MB
+ d482f9bd02fe Downloading [==========================================>        ]  100.7MB/117.1MB
+ d482f9bd02fe Downloading [==========================================>        ]  100.7MB/117.1MB
+ d482f9bd02fe Downloading [==========================================>        ]  100.7MB/117.1MB
+ d482f9bd02fe Downloading [==========================================>        ]  100.7MB/117.1MB
+ d482f9bd02fe Downloading [===========================================>       ]  101.7MB/117.1MB
+ d482f9bd02fe Downloading [===========================================>       ]  101.7MB/117.1MB
+ d482f9bd02fe Downloading [===========================================>       ]  101.7MB/117.1MB
+ d482f9bd02fe Downloading [===========================================>       ]  101.7MB/117.1MB
+ d482f9bd02fe Downloading [===========================================>       ]  101.7MB/117.1MB
+ d482f9bd02fe Downloading [===========================================>       ]  102.8MB/117.1MB
+ d482f9bd02fe Downloading [===========================================>       ]  102.8MB/117.1MB
+ d482f9bd02fe Downloading [===========================================>       ]  102.8MB/117.1MB
+ d482f9bd02fe Downloading [===========================================>       ]  102.8MB/117.1MB
+ d482f9bd02fe Downloading [============================================>      ]  103.8MB/117.1MB
+ d482f9bd02fe Downloading [============================================>      ]  103.8MB/117.1MB
+ d482f9bd02fe Downloading [============================================>      ]  103.8MB/117.1MB
+ d482f9bd02fe Downloading [============================================>      ]  103.8MB/117.1MB
+ d482f9bd02fe Downloading [============================================>      ]  104.9MB/117.1MB
+ d482f9bd02fe Downloading [============================================>      ]  104.9MB/117.1MB
+ d482f9bd02fe Downloading [============================================>      ]  104.9MB/117.1MB
+ d482f9bd02fe Downloading [============================================>      ]  104.9MB/117.1MB
+ d482f9bd02fe Downloading [============================================>      ]  104.9MB/117.1MB
+ d482f9bd02fe Downloading [=============================================>     ]  105.9MB/117.1MB
+ d482f9bd02fe Downloading [=============================================>     ]  105.9MB/117.1MB
+ d482f9bd02fe Downloading [=============================================>     ]  105.9MB/117.1MB
+ d482f9bd02fe Downloading [=============================================>     ]  105.9MB/117.1MB
+ d482f9bd02fe Downloading [=============================================>     ]  105.9MB/117.1MB
+ d482f9bd02fe Downloading [=============================================>     ]    107MB/117.1MB
+ d482f9bd02fe Downloading [=============================================>     ]    107MB/117.1MB
+ d482f9bd02fe Downloading [=============================================>     ]    107MB/117.1MB
+ d482f9bd02fe Downloading [=============================================>     ]    107MB/117.1MB
+ d482f9bd02fe Downloading [==============================================>    ]    108MB/117.1MB
+ d482f9bd02fe Downloading [==============================================>    ]    108MB/117.1MB
+ d482f9bd02fe Downloading [==============================================>    ]    108MB/117.1MB
+ d482f9bd02fe Downloading [==============================================>    ]    108MB/117.1MB
+ d482f9bd02fe Downloading [==============================================>    ]  109.1MB/117.1MB
+ d482f9bd02fe Downloading [==============================================>    ]  109.1MB/117.1MB
+ d482f9bd02fe Downloading [==============================================>    ]  109.1MB/117.1MB
+ d482f9bd02fe Downloading [==============================================>    ]  109.1MB/117.1MB
+ d482f9bd02fe Downloading [==============================================>    ]  109.1MB/117.1MB
+ d482f9bd02fe Downloading [==============================================>    ]  110.1MB/117.1MB
+ d482f9bd02fe Downloading [==============================================>    ]  110.1MB/117.1MB
+ d482f9bd02fe Downloading [==============================================>    ]  110.1MB/117.1MB
+ d482f9bd02fe Downloading [==============================================>    ]  110.1MB/117.1MB
+ d482f9bd02fe Downloading [===============================================>   ]  111.1MB/117.1MB
+ d482f9bd02fe Downloading [===============================================>   ]  111.1MB/117.1MB
+ d482f9bd02fe Downloading [===============================================>   ]  111.1MB/117.1MB
+ d482f9bd02fe Downloading [===============================================>   ]  111.1MB/117.1MB
+ d482f9bd02fe Downloading [===============================================>   ]  111.1MB/117.1MB
+ d482f9bd02fe Downloading [===============================================>   ]  112.2MB/117.1MB
+ d482f9bd02fe Downloading [===============================================>   ]  112.2MB/117.1MB
+ d482f9bd02fe Downloading [===============================================>   ]  112.2MB/117.1MB
+ d482f9bd02fe Downloading [===============================================>   ]  112.2MB/117.1MB
+ d482f9bd02fe Downloading [================================================>  ]  113.2MB/117.1MB
+ d482f9bd02fe Downloading [================================================>  ]  113.2MB/117.1MB
+ d482f9bd02fe Downloading [================================================>  ]  113.2MB/117.1MB
+ d482f9bd02fe Downloading [================================================>  ]  113.2MB/117.1MB
+ d482f9bd02fe Downloading [================================================>  ]  113.2MB/117.1MB
+ d482f9bd02fe Downloading [================================================>  ]  114.3MB/117.1MB
+ d482f9bd02fe Downloading [================================================>  ]  114.3MB/117.1MB
+ d482f9bd02fe Downloading [================================================>  ]  114.3MB/117.1MB
+ d482f9bd02fe Downloading [================================================>  ]  114.3MB/117.1MB
+ d482f9bd02fe Downloading [================================================>  ]  114.3MB/117.1MB
+ d482f9bd02fe Downloading [================================================>  ]  114.3MB/117.1MB
+ d482f9bd02fe Downloading [=================================================> ]  115.3MB/117.1MB
+ d482f9bd02fe Downloading [=================================================> ]  115.3MB/117.1MB
+ d482f9bd02fe Downloading [=================================================> ]  115.3MB/117.1MB
+ d482f9bd02fe Downloading [=================================================> ]  115.3MB/117.1MB
+ d482f9bd02fe Downloading [=================================================> ]  115.3MB/117.1MB
+ d482f9bd02fe Downloading [=================================================> ]  116.4MB/117.1MB
+ d482f9bd02fe Downloading [=================================================> ]  116.4MB/117.1MB
+ d482f9bd02fe Downloading [=================================================> ]  116.4MB/117.1MB
+ d482f9bd02fe Downloading [==================================================>]  117.1MB/117.1MB
+ d482f9bd02fe Download complete 
+ d482f9bd02fe Extracting 1 s
+ d482f9bd02fe Extracting 1 s
+ d482f9bd02fe Extracting 1 s
+ d482f9bd02fe Extracting 1 s
+ d482f9bd02fe Extracting 1 s
+ d482f9bd02fe Extracting 1 s
+ d482f9bd02fe Extracting 1 s
+ d482f9bd02fe Extracting 1 s
+ d482f9bd02fe Extracting 1 s
+ d482f9bd02fe Extracting 1 s
+ d482f9bd02fe Extracting 1 s
+ d482f9bd02fe Extracting 2 s
+ d482f9bd02fe Extracting 2 s
+ d482f9bd02fe Extracting 2 s
+ d482f9bd02fe Extracting 2 s
+ d482f9bd02fe Extracting 2 s
+ d482f9bd02fe Extracting 2 s
+ ba116501bbc2 Pull complete 
+ 53962c1174d8 Pull complete 
+ 3af13a71c2d0 Extracting 1 s
+ d482f9bd02fe Pull complete 
+ 7a39096074da Pull complete 
+ 3af13a71c2d0 Pull complete 
+ postgres Pulled 
+ Network postgressql_default  Creating
+ Network postgressql_default  Created
+ Container my-postgres  Creating
+ Container my-postgres  Created
+ Container my-postgres  Starting
+ Container my-postgres  Started
+NAME          IMAGE         COMMAND                  SERVICE    CREATED          STATUS                             PORTS
+my-postgres   postgres:15   "docker-entrypoint.s…"   postgres   11 seconds ago   Up 10 seconds (health: starting)   0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp
+my-postgres  | CREATE DATABASE
+my-postgres  | 
+my-postgres  | 
+my-postgres  | /usr/local/bin/docker-entrypoint.sh: running /docker-entrypoint-initdb.d/init.sql
+my-postgres  | CREATE DATABASE
+my-postgres  | CREATE ROLE
+my-postgres  | GRANT
+my-postgres  | You are now connected to database "mydatabase" as user "myuser".
+my-postgres  | CREATE TABLE
+my-postgres  | INSERT 0 2
+my-postgres  | 
+my-postgres  | 
+my-postgres  | 2026-12-20 01:58:49.517 UTC [49] LOG:  received fast shutdown request
+my-postgres  | waiting for server to shut down....2026-12-20 01:58:49.517 UTC [49] LOG:  aborting any active transactions
+my-postgres  | 2026-12-20 01:58:49.518 UTC [49] LOG:  background worker "logical replication launcher" (PID 55) exited with exit code 1
+my-postgres  | 2026-12-20 01:58:49.518 UTC [50] LOG:  shutting down
+my-postgres  | 2026-12-20 01:58:49.518 UTC [50] LOG:  checkpoint starting: shutdown immediate
+my-postgres  | 2026-12-20 01:58:49.529 UTC [50] LOG:  checkpoint complete: wrote 1876 buffers (11.5%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.012 s, sync=0.001 s, total=0.012 s; sync files=608, longest=0.001 s, average=0.000 s; distance=8642 kB, estimate=8642 kB
+my-postgres  | 2026-12-20 01:58:49.533 UTC [49] LOG:  database system is shut down
+my-postgres  |  done
+my-postgres  | server stopped
+my-postgres  | 
+my-postgres  | PostgreSQL init process complete; ready for start up.
+my-postgres  | 
+my-postgres  | 2026-12-20 01:58:49.630 UTC [1] LOG:  starting PostgreSQL 15.20 (Debian 15.20-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+my-postgres  | 2026-12-20 01:58:49.630 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+my-postgres  | 2026-12-20 01:58:49.630 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+my-postgres  | 2026-12-20 01:58:49.637 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+my-postgres  | 2026-12-20 01:58:49.638 UTC [68] LOG:  database system was shut down at 2026-12-20 01:58:49 UTC
+my-postgres  | 2026-12-20 01:58:49.644 UTC [1] LOG:  database system is ready to accept connections
+ id |     name      |       email       |         created_at         
+----+---------------+-------------------+----------------------------
+  1 | Иван Иванов   | ivan@example.com  | 2026-12-20 01:58:49.515481
+  2 | Мария Петрова | maria@example.com | 2026-12-20 01:58:49.515481
+(2 rows)
+
+ Container my-postgres  Stopping
+ Container my-postgres  Stopped
+ Container my-postgres  Removing
+ Container my-postgres  Removed
+ Network postgressql_default  Removing
+ Network postgressql_default  Removed
+rm: cannot remove 'data': Permission denied

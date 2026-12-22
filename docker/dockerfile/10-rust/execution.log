@@ -1,0 +1,54 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon   5.12kB
+Step 1/9 : FROM rust:1.77-alpine AS builder
+1.77-alpine: Pulling from library/rust
+c150084451e7: Pulling fs layer
+a9f170ecb634: Pulling fs layer
+4abcf2066143: Pulling fs layer
+4abcf2066143: Download complete
+4abcf2066143: Pull complete
+ff4861d7790f: Download complete
+4e63ddf0710f: Download complete
+a9f170ecb634: Download complete
+a9f170ecb634: Pull complete
+c150084451e7: Download complete
+c150084451e7: Pull complete
+Digest: sha256:9b74675247503eb0c3e3831dfdf10985c254b3ba9aa9a36eac8917f912a134eb
+Status: Downloaded newer image for rust:1.77-alpine
+ ---> 9b7467524750
+Step 2/9 : WORKDIR /app
+ ---> Running in bb613ea64e50
+ ---> Removed intermediate container bb613ea64e50
+ ---> 72b4bba2a14c
+Step 3/9 : RUN apk add --no-cache musl-dev
+ ---> Running in 0eb28b2a1711
+fetch https://dl-cdn.alpinelinux.org/alpine/v3.19/main/x86_64/APKINDEX.tar.gz
+fetch https://dl-cdn.alpinelinux.org/alpine/v3.19/community/x86_64/APKINDEX.tar.gz
+(1/2) Upgrading musl (1.2.4_git20230717-r4 -> 1.2.4_git20230717-r6)
+(2/2) Installing musl-dev (1.2.4_git20230717-r6)
+OK: 158 MiB in 29 packages
+ ---> Removed intermediate container 0eb28b2a1711
+ ---> 7b9e72a9de4b
+Step 4/9 : COPY main.rs .
+ ---> 6322a45823b8
+Step 5/9 : RUN rustc main.rs -o app
+ ---> Running in a40c6b0a323d
+ ---> Removed intermediate container a40c6b0a323d
+ ---> 72d73b9c966a
+Step 6/9 : FROM alpine:latest
+ ---> deacde40308b
+Step 7/9 : WORKDIR /app
+ ---> Using cache
+ ---> 62185c56f164
+Step 8/9 : COPY --from=builder /app/app .
+ ---> Using cache
+ ---> 13307559ef4a
+Step 9/9 : CMD ["./app"]
+ ---> Using cache
+ ---> 7b344ed89981
+Successfully built 7b344ed89981
+Successfully tagged rust-hello:latest
+Hello from Rust in Docker!

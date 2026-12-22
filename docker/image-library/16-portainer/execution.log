@@ -1,0 +1,38 @@
+# Реальное выполнение: 16-portainer
+# Дата (UTC): 2026-12-22T06:23:26Z
+# Движок: 29.1.3
+
+
+8ca08d1b8f4c61bf0fa11acd5dbd716599aeb9b1bec799ad77221ba8ad2bdbd5
+
+CONTAINER ID   IMAGE                           COMMAND        CREATED         STATUS         PORTS                                                             NAMES
+8ca08d1b8f4c   portainer/portainer-ce:latest   "/portainer"   6 seconds ago   Up 5 seconds   8000/tcp, 9443/tcp, 0.0.0.0:9000->9000/tcp, [::]:9000->9000/tcp   portainer
+HTTP/1.1 200 OK
+Accept-Ranges: bytes
+Cache-Control: max-age=31536000
+Content-Length: 14159
+Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https: http:; font-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+Content-Type: text/html; charset=utf-8
+Last-Modified: Thu, 17 Dec 2026 02:16:58 GMT
+Permissions-Policy: accelerometer=(),ambient-light-sensor=(),attribution-reporting=(),autoplay=(),battery=(),browsing-topics=(),camera=(),captured-surface-control=(),ch-device-memory=(),ch-downlink=(),ch-dpr=(),ch-ect=(),ch-prefers-color-scheme=(),ch-prefers-reduced-motion=(),ch-prefers-reduced-transparency=(),ch-rtt=(),ch-save-data=(),ch-ua=(),ch-ua-arch=(),ch-ua-bitness=(),ch-ua-form-factors=(),ch-ua-full-version=(),ch-ua-full-version-list=(),ch-ua-mobile=(),ch-ua-model=(),ch-ua-platform=(),ch-ua-platform-version=(),ch-ua-wow64=(),ch-viewport-height=(),ch-viewport-width=(),ch-width=(),compute-pressure=(),conversion-measurement=(),cross-origin-isolated=(),deferred-fetch=(),deferred-fetch-minimal=(),display-capture=(),document-domain=(),encrypted-media=(),execution-while-not-rendered=(),execution-while-out-of-viewport=(),focus-without-user-activation=(),fullscreen=(),gamepad=(),geolocation=(),gyroscope=(),hid=(),identity-credentials-get=(),idle-detection=(),interest-cohort=(),join-ad-interest-group=(),keyboard-map=(),language-detector=(),local-fonts=(),magnetometer=(),microphone=(),midi=(),navigation-override=(),otp-credentials=(),payment=(),picture-in-picture=(),private-aggregation=(),private-state-token-issuance=(),private-state-token-redemption=(),publickey-credentials-create=(),publickey-credentials-get=(),rewriter=(),run-ad-auction=(),screen-wake-lock=(),serial=(),shared-storage=(),shared-storage-select-url=(),speaker-selection=(),storage-access=(),summarizer=(),sync-script=(),sync-xhr=(),translator=(),trust-token-redemption=(),unload=(),usb=(),vertical-scroll=(),web-share=(),window-management=(),window-placement=(),writer=(),xr-spatial-tracking=()
+Referrer-Policy: strict-origin-when-cross-origin
+Vary: Accept-Encoding
+
+Start with --no-setup-token to disable.
+
+========================== |
+[90m2026/12/22 06:23AM[0m [32mINF[0m [1mgithub.com/portainer/portainer/api/chisel/service.go:231[0m[36m >[0m generated a new Chisel private key file | [36mprivate-key=[0m/data/chisel/private-key.pem
+2026/12/22 06:23:27 server: Reverse tunnelling enabled
+2026/12/22 06:23:27 server: Fingerprint pIFIfyJ1+kxCDw14iC7VQgeEPsL4GmBCsf38rKGd5wQ=
+2026/12/22 06:23:27 server: Listening on http://0.0.0.0:8000
+[90m2026/12/22 06:23AM[0m [32mINF[0m [1mgithub.com/portainer/portainer/api/cmd/portainer/main.go:705[0m[36m >[0m starting Portainer | [36mbuild_number=[0m45 [36mgo_version=[0mgo1.26.12 [36mimage_tag=[0m2.45.6-linux-amd64 [36mnodejs_version=[0mv22.23.5 [36mpnpm_version=[0m10.27.0 [36mversion=[0m2.45.6 [36mwebpack_version=[0m5.107.2
+[90m2026/12/22 06:23AM[0m [32mINF[0m [1mgithub.com/portainer/portainer/api/http/server.go:373[0m[36m >[0m starting HTTPS server | [36mbind_address=[0m:9443
+[90m2026/12/22 06:23AM[0m [32mINF[0m [1mgithub.com/portainer/portainer/api/http/server.go:357[0m[36m >[0m starting HTTP server | [36mbind_address=[0m:9000
+
+portainer
+
+portainer
+
+portainer_data
+
+# EXIT_CODE=0

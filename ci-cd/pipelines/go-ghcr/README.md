@@ -27,7 +27,7 @@ docker run --rm go-ghcr
 
 ## 📸 Скриншот
 
-![Скриншот успешного workflow](evidence/workflow.png)
+> 📄 Реальный вывод выполнения — в [запусках GitHub Actions](../../GITHUB-ACTIONS.md) (скриншоты GUI в headless-среде не создавались).
 
 > Placeholder: положите реальный скриншот вкладки **Actions** и страницы пакета GHCR.
 

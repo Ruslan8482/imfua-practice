@@ -1,6 +1,7 @@
 # Логи и дампы создаются при выполнении заданий; файлы-доказательства коммитятся в artifacts/
 # (скриншоты остаются игнорируемыми)
 *.log
+!docker/**/execution.log
 !database/logs/.gitkeep
 !database/logs/*.log
 **/artifacts/*

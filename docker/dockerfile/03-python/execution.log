@@ -1,0 +1,20 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon   5.12kB
+Step 1/4 : FROM python:3.12-alpine
+ ---> 3ed2b2d6f92e
+Step 2/4 : WORKDIR /app
+ ---> Running in c29dd1deb805
+ ---> Removed intermediate container c29dd1deb805
+ ---> 55fcffc67800
+Step 3/4 : COPY app.py .
+ ---> 0182f81c0807
+Step 4/4 : CMD ["python", "app.py"]
+ ---> Running in 85a4a0fed4f0
+ ---> Removed intermediate container 85a4a0fed4f0
+ ---> f56929b4b5f0
+Successfully built f56929b4b5f0
+Successfully tagged python-hello:latest
+Hello from Python Dockerfile task!

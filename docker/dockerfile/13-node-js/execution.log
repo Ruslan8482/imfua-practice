@@ -1,0 +1,61 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  7.168kB
+Step 1/12 : FROM node:20-alpine AS builder
+ ---> fb4cd12c85ee
+Step 2/12 : WORKDIR /app
+ ---> Running in 12904a83df13
+ ---> Removed intermediate container 12904a83df13
+ ---> ee0096fd8d3a
+Step 3/12 : COPY package*.json ./
+ ---> 04dd30b9b77f
+Step 4/12 : RUN npm install --omit=dev
+ ---> Running in 5c7dff26be49
+
+added 68 packages, and audited 69 packages in 32s
+
+18 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+[91mnpm notice
+npm notice New major version of npm available! 10.8.2 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+[0m ---> Removed intermediate container 5c7dff26be49
+ ---> 371b4327af9c
+Step 5/12 : FROM node:20-alpine
+ ---> fb4cd12c85ee
+Step 6/12 : RUN addgroup -g 1001 -S nodejs &&     adduser -S nodejs -u 1001
+ ---> Running in 981f686d506b
+ ---> Removed intermediate container 981f686d506b
+ ---> b95f86542f16
+Step 7/12 : WORKDIR /app
+ ---> Running in 99cf6e6acb33
+ ---> Removed intermediate container 99cf6e6acb33
+ ---> 920443bb7a34
+Step 8/12 : COPY --from=builder --chown=nodejs:nodejs /app/node_modules ./node_modules
+ ---> 18d9e21e6cc7
+Step 9/12 : COPY --chown=nodejs:nodejs . .
+ ---> 36b104c1e995
+Step 10/12 : USER nodejs
+ ---> Running in 67adc6239123
+ ---> Removed intermediate container 67adc6239123
+ ---> c66caad3de85
+Step 11/12 : EXPOSE 3000
+ ---> Running in 7d93d8201c58
+ ---> Removed intermediate container 7d93d8201c58
+ ---> e73abcba98f3
+Step 12/12 : CMD ["node", "app.js"]
+ ---> Running in bb84552d3b13
+ ---> Removed intermediate container bb84552d3b13
+ ---> eded7c696a53
+Successfully built eded7c696a53
+Successfully tagged my-node-app:latest
+165b6495640e181184b30a2111b1c5e6bc9941d51db93e03c64159ccde824c84
+Hello from Node.js in Docker! 🐳App listening at http://localhost:3000
+my-node-app
+my-node-app

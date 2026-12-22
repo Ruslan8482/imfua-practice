@@ -1,26 +1,15 @@
 #!/usr/bin/env bash
-set -euo pipefail
-
-if [ ! -f .env ]; then
-  cp .env.example .env
-  echo "Создан .env из .env.example — при необходимости замените пароли."
-fi
-
-build()  { docker compose build; }
-up()     { docker compose up -d --build; docker compose ps; }
-down()   { docker compose down; }
-logs()   { docker compose logs --tail=100; }
-clean()  { docker compose down -v --remove-orphans; }
-
-case "${1:-all}" in
-  build) build ;;
-  up)    up ;;
-  logs)  logs ;;
-  down)  down ;;
-  clean) clean ;;
-  all)   up ;;
-  *)
-    echo "Использование: $0 {build|up|logs|down|clean|all}" >&2
-    exit 1
-    ;;
-esac
+set -e
+cd "$(dirname "$0")"
+docker build -t my-postgres-adminer-init .
+docker network create pg-net 2>/dev/null || true
+docker rm -f pg-db adminer-ui 2>/dev/null || true
+docker run -d --name pg-db --network pg-net -e POSTGRES_USER=myuser -e POSTGRES_PASSWORD=mypassword -e POSTGRES_DB=mydatabase my-postgres-adminer-init
+docker run -d --name adminer-ui --network pg-net -p 8088:8080 adminer:latest
+sleep 10
+docker ps --filter name=pg-db --filter name=adminer-ui
+docker exec pg-db psql -U myuser -d mydatabase -c "SELECT * FROM notes;"
+curl -sS -I http://localhost:8088/ | head -5
+docker rm -f pg-db adminer-ui
+docker network rm pg-net || true
+docker image rm my-postgres-adminer-init || true

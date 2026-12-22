@@ -1,0 +1,36 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon   5.12kB
+Step 1/7 : FROM gcc:latest AS build
+latest: Pulling from library/gcc
+674e4c1386d6: Pulling fs layer
+133345e8a8b1: Pulling fs layer
+7b7bef8c4882: Pulling fs layer
+b1f6b78086fc: Pulling fs layer
+ba3ee982e279: Pulling fs layer
+Digest: sha256:75aec4a04a551919814a5dddb92d79bc7fb12338e35e66bc48110358bbba2a13
+Status: Downloaded newer image for gcc:latest
+ ---> 75aec4a04a55
+Step 2/7 : WORKDIR /app
+ ---> Running in 04da6d5a650b
+ ---> Removed intermediate container 04da6d5a650b
+ ---> 11abf8cbc65b
+Step 3/7 : COPY hello.cpp .
+ ---> a456a4620185
+Step 4/7 : RUN g++ -static -o hello hello.cpp
+ ---> Running in 99f031eedaa6
+ ---> Removed intermediate container 99f031eedaa6
+ ---> 1ea75e3bbed8
+Step 5/7 : FROM alpine:latest
+ ---> deacde40308b
+Step 6/7 : COPY --from=build /app/hello /usr/local/bin/hello
+ ---> 8f6d8442a360
+Step 7/7 : CMD ["hello"]
+ ---> Running in b612672d6ed4
+ ---> Removed intermediate container b612672d6ed4
+ ---> fde5cafaca06
+Successfully built fde5cafaca06
+Successfully tagged cpp-hello:latest
+Hello, Docker! from C++

@@ -1,0 +1,48 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  5.632kB
+Step 1/5 : FROM postgres:16-alpine
+ ---> e7642ac3e515
+Step 2/5 : ENV POSTGRES_USER=myuser
+ ---> Running in e0c2e0ad5311
+ ---> Removed intermediate container e0c2e0ad5311
+ ---> 9db9a3f5ce2b
+Step 3/5 : ENV POSTGRES_PASSWORD=mypassword
+ ---> Running in 3c1ea5d6b952
+ ---> Removed intermediate container 3c1ea5d6b952
+ ---> 059caccd5eb9
+Step 4/5 : ENV POSTGRES_DB=mydatabase
+ ---> Running in ce51f62f8ea9
+ ---> Removed intermediate container ce51f62f8ea9
+ ---> fe531616ab84
+Step 5/5 : COPY init.sql /docker-entrypoint-initdb.d/init.sql
+ ---> 5a077b2c6fc9
+Successfully built 5a077b2c6fc9
+Successfully tagged my-postgres-adminer-init:latest
+83a23cde123abe3a52668969a4a9e71126c628b0147bca922db55d93ca81baea
+a9a38b215f5a47a0a57869220fdb18fc9fcec2de6b5449c7790139cafaa80287
+c158bcdebcb222e8fc70843625eea30890a93552afc37126f55217b8106ab164
+CONTAINER ID   IMAGE                      COMMAND                  CREATED          STATUS          PORTS                                         NAMES
+c158bcdebcb2   adminer:latest             "entrypoint.sh docke…"   11 seconds ago   Up 10 seconds   0.0.0.0:8088->8080/tcp, [::]:8088->8080/tcp   adminer-ui
+284afeddbc6f   my-postgres-pgadmin-init   "docker-entrypoint.s…"   11 seconds ago   Up 10 seconds   5432/tcp                                      pg-db2
+a9a38b215f5a   my-postgres-adminer-init   "docker-entrypoint.s…"   11 seconds ago   Up 10 seconds   5432/tcp                                      pg-db
+ id |            body            
+----+----------------------------
+  1 | hello from Dockerfile init
+(1 row)
+
+HTTP/1.1 200 OK
+Date: Sun, 20 Dec 2026 03:52:04 GMT
+Connection: close
+X-Powered-By: PHP/8.6.1
+Set-Cookie: adminer_sid=18bea9c47373ece61f3be3612dcaf14d; path=/; HttpOnly; SameSite=lax
+pg-db
+adminer-ui
+pg-net
+Untagged: my-postgres-adminer-init:latest
+Deleted: sha256:5a077b2c6fc9d77c9b6b345614bfdfbef2527494cb1479adf700514446a9b979
+Deleted: sha256:fe531616ab84034838e4c070d7338d2218d1a5fdafc2233f6ed495b448f5f3f3
+Deleted: sha256:059caccd5eb9d18904449cd604dc5ddd41e14559f6882e5e69adb6adce9b23bc
+Deleted: sha256:9db9a3f5ce2b76d9ed500bc2892042aa368b751d6fc5c362b49cede00ab82f70

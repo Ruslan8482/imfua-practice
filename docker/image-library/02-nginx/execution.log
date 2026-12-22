@@ -1,0 +1,245 @@
+# Реальное выполнение: 02-nginx
+# Дата (UTC): 2026-12-22T06:20:36Z
+# Движок: 29.1.3
+
+
+Client:
+ Version:           29.1.3
+ API version:       1.52
+ Go version:        go1.24.13
+ Git commit:        29.1.3-0ubuntu4.1
+ Built:             Wed Apr 29 16:40:20 2026
+ OS/Arch:           linux/amd64
+ Context:           default
+
+Server:
+ Engine:
+  Version:          29.1.3
+  API version:      1.52 (minimum version 1.44)
+  Go version:       go1.24.13
+  Git commit:       29.1.3-0ubuntu4.1
+  Built:            Wed Apr 29 16:40:20 2026
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          2.2.2
+  GitCommit:        
+ runc:
+  Version:          1.4.0-0ubuntu1
+  GitCommit:        
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        
+
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
+
+
+Total reclaimed space: 0B
+
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
+
+WARNING: This output is designed for human readability. For machine-readable output, please use --format.
+IMAGE                                   ID             DISK USAGE   CONTENT SIZE   EXTRA
+adminer:latest                          73bc65fbb486        223MB           52MB        
+alpine:latest                           deacde40308b       13.1MB         3.97MB        
+alt:p11                                 4c76520bb493        183MB           49MB        
+atlassian/jira-software:latest          e7c17a5c9f58       2.06GB          752MB        
+cpp-hello:latest                        fde5cafaca06       16.5MB         4.82MB        
+dbeaver/cloudbeaver:latest              a5a7db2e9c0b       1.13GB          407MB        
+docker/welcome-to-docker:latest         c4d56c24da4f       22.2MB         6.03MB        
+dpage/pgadmin4:latest                   be5b963a2c81        645MB          166MB        
+eclipse-temurin:17-jre-alpine           2b4113ae80e3        266MB         71.5MB        
+gcc:latest                              75aec4a04a55       2.22GB          581MB        
+gcr.io/cadvisor/cadvisor:latest         3de2bd520312        107MB         30.8MB        
+ghcr.io/libredb/libredb-studio:latest   1f73c4234fe9        981MB          225MB        
+ghcr.io/surajverma/homehub:latest       c16dc026f725        529MB          132MB        
+golang:1.22-alpine                      1699c10032ca        349MB         73.5MB        
+golang:1.23                             60deed95d388       1.24GB          314MB        
+hello-world:latest                      8c1bdbe92e92       25.9kB         9.49kB        
+httpd:2.4-alpine                        5f1037c652ae       98.4MB         22.2MB        
+httpd:alpine                            5f1037c652ae       98.4MB         22.2MB        
+joomla:latest                           3cf32db257d4       1.08GB          263MB        
+mariadb:11                              2b25eed044d8        459MB          109MB        
+mariadb:11.5.2                          2d50fe0f77da        554MB          127MB        
+maven:3.8.5-eclipse-temurin-17          a554849fd74b        831MB          270MB        
+mcr.microsoft.com/dotnet/aspnet:8.0     dccacae9e0e1        322MB           92MB        
+mcr.microsoft.com/dotnet/sdk:8.0        1b955f179b02       1.24GB          342MB        
+mongo:7                                 2e7d41a1f44c        1.2GB          305MB        
+my-flask-app:latest                     0095325abe0c        211MB         51.4MB        
+my-java-app:latest                      ea03ae929fea        265MB         70.6MB        
+my-node-app:latest                      eded7c696a53        199MB         49.1MB        
+my-site:latest                          498e7a3ab57e        102MB         28.8MB        
+my-ts-app:latest                        4213f5227e29        193MB         48.4MB        
+mysql:8.0                               7dcddc01f13b        1.1GB          249MB        
+nginx:alpine                            25a0ee122bb0        103MB         29.7MB        
+node:18-alpine                          8d6421d663b4        181MB         45.3MB        
+node:20-alpine                          fb4cd12c85ee        194MB         48.8MB        
+pascal-app:latest                       bb394e52d72b       1.04GB          242MB        
+php-hello:latest                        b1160bef22ee        149MB         37.8MB        
+php:8.3-cli-alpine                      b81219eb5ea5        149MB         38.2MB        
+phpmyadmin/phpmyadmin:latest            16d0f09c25a2        824MB          197MB        
+portainer/portainer-ce:latest           5f54937b7cd8        202MB         45.7MB        
+postgres:15                             dc4093953f10        659MB          170MB        
+postgres:16-alpine                      e7642ac3e515        435MB          120MB        
+postgres:17-alpine                      84962f84a57f        439MB          121MB        
+primeimages/freepascal:3.2.2            4db4193098ba       1.04GB          242MB        
+python-hello:latest                     f56929b4b5f0       74.3MB         18.1MB        
+python:3.11-slim                        d53230baf257        190MB         47.9MB        
+python:3.12-alpine                      3ed2b2d6f92e       74.9MB         18.8MB        
+redis:7-alpine                          7f7d30b7fdd0       58.5MB         16.9MB        
+ruby-hello:latest                       7771dd85314d        119MB         39.5MB        
+ruby:3.3-alpine                         6a1f01fd95af        119MB         39.7MB        
+rust-hello:latest                       7b344ed89981       18.1MB          4.9MB        
+rust:1.77-alpine                        9b7467524750       1.07GB          273MB        
+tleemcjr/metasploitable2:latest         e559450b37dc        2.3GB          632MB        
+ubuntu/squid:latest                     6a097f68bae7        303MB         70.3MB        
+ubuntu:22.04                            f8094bc50f64        120MB         31.9MB        
+ubuntu:latest                           a8417def3fc3        163MB         45.9MB        
+videoeditor-backend:latest              5a3383477a6f       2.26GB          451MB        
+videoeditor-fastapi:latest              6bd84d0ed762        500MB          116MB        
+videoeditor-frontend:latest             5ca5d8f1ebad        232MB          232MB        
+wordpress:latest                        8d801e7fb2d0       1.16GB          291MB        
+
+NAME                              DESCRIPTION                                     STARS     OFFICIAL
+nginx                             Official build of Nginx.                        21450     [OK]
+nginx/nginx-ingress               NGINX and  NGINX Plus Ingress Controllers fo…   124       
+nginx/nginx-prometheus-exporter   NGINX Prometheus Exporter for NGINX and NGIN…   53        
+nginx/nginx-unprivileged          Unprivileged NGINX images                       6         
+nginx/nginx-ingress-operator      NGINX Ingress Operator for NGINX and NGINX P…   5         
+
+Unable to find image 'nginx:latest' locally
+latest: Pulling from library/nginx
+5a65bce0453a: Pulling fs layer
+220eb3f9e8fb: Pulling fs layer
+ab565037da21: Pulling fs layer
+d91fe17b82dc: Pulling fs layer
+c87a3ba02c07: Pulling fs layer
+147fd8b14fd0: Pulling fs layer
+ab565037da21: Download complete
+181cb2a0ac2e: Download complete
+5a65bce0453a: Download complete
+147fd8b14fd0: Download complete
+220eb3f9e8fb: Download complete
+4ece191c0996: Download complete
+d91fe17b82dc: Download complete
+c87a3ba02c07: Download complete
+ab565037da21: Pull complete
+147fd8b14fd0: Pull complete
+220eb3f9e8fb: Pull complete
+d91fe17b82dc: Pull complete
+5a65bce0453a: Pull complete
+c87a3ba02c07: Pull complete
+Digest: sha256:d7651a0bea498cc758e97b83fd83bfd43971169f4a5ef8009ccda1cec48813e7
+Status: Downloaded newer image for nginx:latest
+be78d4c070789d3351347eaa7883d3e0227110644fc645f2b5d1ff50c53d7894
+
+WARNING: This output is designed for human readability. For machine-readable output, please use --format.
+IMAGE                                   ID             DISK USAGE   CONTENT SIZE   EXTRA
+adminer:latest                          73bc65fbb486        223MB           52MB        
+alpine:latest                           deacde40308b       13.1MB         3.97MB        
+alt:p11                                 4c76520bb493        183MB           49MB        
+atlassian/jira-software:latest          e7c17a5c9f58       2.06GB          752MB        
+cpp-hello:latest                        fde5cafaca06       16.5MB         4.82MB        
+dbeaver/cloudbeaver:latest              a5a7db2e9c0b       1.13GB          407MB        
+docker/welcome-to-docker:latest         c4d56c24da4f       22.2MB         6.03MB        
+dpage/pgadmin4:latest                   be5b963a2c81        645MB          166MB        
+eclipse-temurin:17-jre-alpine           2b4113ae80e3        266MB         71.5MB        
+
+CONTAINER ID   IMAGE     COMMAND                  CREATED        STATUS                  PORTS                                     NAMES
+be78d4c07078   nginx     "/docker-entrypoint.…"   1 second ago   Up Less than a second   0.0.0.0:8081->80/tcp, [::]:8081->80/tcp   my-nginx
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome to nginx!</title>
+<style>
+html { color-scheme: light dark; }
+body { width: 35em; margin: 0 auto;
+font-family: Tahoma, Verdana, Arial, sans-serif; }
+</style>
+</head>
+<body>
+<h1>Welcome to nginx!</h1>
+<p>If you see this page, nginx is successfully installed and working.
+Further configuration is required for the web server, reverse proxy, 
+API gateway, load balancer, content cache, or other features.</p>
+
+<p>For online documentation and support please refer to
+<a href="https://nginx.org/">nginx.org</a>.<br/>
+To engage with the community please visit
+<a href="https://community.nginx.org/">community.nginx.org</a>.<br/>
+
+[nginx:latest] sha256:d7651a0bea498cc758e97b83fd83bfd43971169f4a5ef8009ccda1cec48813e7
+
+2026/12/22 06:20:52 [notice] 1#1: using the "epoll" event method
+2026/12/22 06:20:52 [notice] 1#1: nginx/1.31.11
+2026/12/22 06:20:52 [notice] 1#1: built by gcc 14.2.0 (Debian 14.2.0-19) 
+2026/12/22 06:20:52 [notice] 1#1: OS: Linux 6.18.58.1-microsoft-standard-WSL2
+2026/12/22 06:20:52 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:1048576
+2026/12/22 06:20:52 [notice] 1#1: start worker processes
+2026/12/22 06:20:52 [notice] 1#1: start worker process 29
+2026/12/22 06:20:52 [notice] 1#1: start worker process 30
+2026/12/22 06:20:52 [notice] 1#1: start worker process 31
+2026/12/22 06:20:52 [notice] 1#1: start worker process 32
+2026/12/22 06:20:52 [notice] 1#1: start worker process 33
+2026/12/22 06:20:52 [notice] 1#1: start worker process 34
+2026/12/22 06:20:52 [notice] 1#1: start worker process 35
+2026/12/22 06:20:52 [notice] 1#1: start worker process 36
+2026/12/22 06:20:52 [notice] 1#1: start worker process 37
+2026/12/22 06:20:52 [notice] 1#1: start worker process 38
+2026/12/22 06:20:52 [notice] 1#1: start worker process 39
+2026/12/22 06:20:52 [notice] 1#1: start worker process 40
+/docker-entrypoint.sh: /docker-entrypoint.d/ is not empty, will attempt to perform configuration
+/docker-entrypoint.sh: Looking for shell scripts in /docker-entrypoint.d/
+/docker-entrypoint.sh: Launching /docker-entrypoint.d/10-listen-on-ipv6-by-default.sh
+10-listen-on-ipv6-by-default.sh: info: Getting the checksum of /etc/nginx/conf.d/default.conf
+10-listen-on-ipv6-by-default.sh: info: Enabled listen on IPv6 in /etc/nginx/conf.d/default.conf
+/docker-entrypoint.sh: Sourcing /docker-entrypoint.d/15-local-resolvers.envsh
+/docker-entrypoint.sh: Launching /docker-entrypoint.d/20-envsubst-on-templates.sh
+/docker-entrypoint.sh: Launching /docker-entrypoint.d/30-tune-worker-processes.sh
+/docker-entrypoint.sh: Configuration complete; ready for start up
+172.17.0.1 - - [22/Dec/2026:06:20:53 +0000] "GET / HTTP/1.1" 200 896 "-" "curl/8.18.0" "-"
+
+CONTAINER ID   NAME       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O         PIDS
+be78d4c07078   my-nginx   0.00%     15.48MiB / 7.678GiB   0.20%     1.08kB / 1.6kB   15.5MB / 8.19kB   13
+
+my-nginx
+
+my-nginx
+
+my-nginx
+
+Linux be78d4c07078 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
+
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+VERSION_CODENAME=trixie
+DEBIAN_VERSION_FULL=13.8
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+
+my-nginx
+
+my-nginx
+
+1e876a8ee41fa544ca6023ac9c4f36f1763da7de1fed86cb803fd3743820cf64
+
+CONTAINER ID   IMAGE     COMMAND                  CREATED                  STATUS                  PORTS                                     NAMES
+1e876a8ee41f   nginx     "/docker-entrypoint.…"   Less than a second ago   Up Less than a second   0.0.0.0:8082->80/tcp, [::]:8082->80/tcp   nginx-my
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome to nginx!</title>
+<style>
+
+nginx-my
+
+nginx-my
+
+Untagged: nginx:latest
+Deleted: sha256:d7651a0bea498cc758e97b83fd83bfd43971169f4a5ef8009ccda1cec48813e7
+
+# EXIT_CODE=0

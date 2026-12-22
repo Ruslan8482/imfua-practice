@@ -1,0 +1,47 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  5.632kB
+Step 1/5 : FROM postgres:16-alpine
+ ---> e7642ac3e515
+Step 2/5 : ENV POSTGRES_USER=myuser
+ ---> Running in c47826027328
+ ---> Removed intermediate container c47826027328
+ ---> 1e37a0d38418
+Step 3/5 : ENV POSTGRES_PASSWORD=mypassword
+ ---> Running in 2beeca1b5af0
+ ---> Removed intermediate container 2beeca1b5af0
+ ---> ccbcfce979c0
+Step 4/5 : ENV POSTGRES_DB=mydatabase
+ ---> Running in 8a6e4da9eb31
+ ---> Removed intermediate container 8a6e4da9eb31
+ ---> 0206ca6a1798
+Step 5/5 : COPY init.sql /docker-entrypoint-initdb.d/init.sql
+ ---> 85317ed78d83
+Successfully built 85317ed78d83
+Successfully tagged my-postgres-cloudbeaver-init:latest
+1af4987f98ed8ae41d7df62202cf7cb742e64a2a6954cc0e0998d4e739e996b0
+1edd885d14ad7eaf8ce7eb230f646b4fcd5235a3e67f2fd6c798df039506c9a5
+4085ba784ef4ba33b1d249913286487c683040446d4565ca1e10e929a058e84d
+CONTAINER ID   IMAGE                          COMMAND                  CREATED          STATUS          PORTS                                         NAMES
+4085ba784ef4   dbeaver/cloudbeaver:latest     "./launch-product.sh"    21 seconds ago   Up 20 seconds   0.0.0.0:8979->8978/tcp, [::]:8979->8978/tcp   cloudbeaver-ui
+1edd885d14ad   my-postgres-cloudbeaver-init   "docker-entrypoint.s…"   21 seconds ago   Up 20 seconds   5432/tcp                                      pg-db3
+ id |       name        
+----+-------------------
+  1 | cloudbeaver check
+(1 row)
+
+HTTP/1.1 200 OK
+Date: Sun, 20 Dec 2026 03:52:39 GMT
+Cache-Control: no-cache, no-store, must-revalidate
+Content-Type: text/html;charset=utf-8
+Expires: 0
+pg-db3
+cloudbeaver-ui
+pg-net3
+Untagged: my-postgres-cloudbeaver-init:latest
+Deleted: sha256:85317ed78d831a46a96356832285c54864fa1dd84b4ae2446c2158a5818c1c29
+Deleted: sha256:0206ca6a1798a0a59c5322bbf09361efe573d95deafffcbd47b375c114a3f9a7
+Deleted: sha256:ccbcfce979c0e15c5cac4e7ea21b216d1496eed136b448682c5fc2ccd94cee61
+Deleted: sha256:1e37a0d384189b72090148132251cef0934ddae470dbba168fc51821720b1938

@@ -8,8 +8,8 @@
 
 # 01. Joomla (Docker Compose)
 
-> **Важно:** в среде preparation Docker отсутствует. Конфигурация проверена статически,
-> реальный запуск (`docker compose up -d`) выполняется на машине с Docker/WSL.
+> ✅ **Выполнено:** фактический вывод выполнения сохранён в [`execution.log`](execution.log),
+> команды воспроизведения — в [`commands.sh`](commands.sh).
 
 - Оригинал: [joomla.md](https://github.com/rurewa/imfua/blob/main/content/Docker/DockerCompose/joomla.md)
 - Локальная копия источника: `/tmp/opencode/imfua-src/content/Docker/DockerCompose/joomla.md`
@@ -66,6 +66,6 @@ docker compose down -v   # дополнительно удалить тома (�
 
 Скриншот (замените этот блок реальным файлом, например `evidence/joomla.png`):
 
-![Скриншот Joomla](evidence/joomla.png)
+> 📄 Скриншот в headless-среде не создавался; фактический вывод — в [`execution.log`](execution.log).
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!

@@ -1,0 +1,52 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon   5.12kB
+Step 1/4 : FROM php:8.3-cli-alpine
+8.3-cli-alpine: Pulling from library/php
+0f266641b31f: Pulling fs layer
+7f7fa6cb672d: Pulling fs layer
+f4dfe2752257: Pulling fs layer
+fd186c06efd1: Pulling fs layer
+9d9028946d04: Pulling fs layer
+adf372e03c71: Pulling fs layer
+b40f29504fbe: Pulling fs layer
+4398a70eb430: Pulling fs layer
+08595a0b3951: Pulling fs layer
+f4dfe2752257: Download complete
+1c79fe01778c: Download complete
+fd186c06efd1: Download complete
+3db8f92ebe81: Download complete
+9d9028946d04: Download complete
+0f266641b31f: Download complete
+4398a70eb430: Download complete
+08595a0b3951: Download complete
+b40f29504fbe: Download complete
+b40f29504fbe: Pull complete
+4398a70eb430: Pull complete
+08595a0b3951: Pull complete
+adf372e03c71: Download complete
+adf372e03c71: Pull complete
+9d9028946d04: Pull complete
+7f7fa6cb672d: Download complete
+7f7fa6cb672d: Pull complete
+f4dfe2752257: Pull complete
+fd186c06efd1: Pull complete
+0f266641b31f: Pull complete
+Digest: sha256:b81219eb5ea552160b50778b391694647dd49b75436365358052e1cbb01359a6
+Status: Downloaded newer image for php:8.3-cli-alpine
+ ---> b81219eb5ea5
+Step 2/4 : WORKDIR /app
+ ---> Running in a82dc0612ee2
+ ---> Removed intermediate container a82dc0612ee2
+ ---> 2199b2d34bd3
+Step 3/4 : COPY index.php .
+ ---> c0399e0affdb
+Step 4/4 : CMD ["php", "index.php"]
+ ---> Running in 25a4bc046c8e
+ ---> Removed intermediate container 25a4bc046c8e
+ ---> b1160bef22ee
+Successfully built b1160bef22ee
+Successfully tagged php-hello:latest
+Hello from PHP in Docker!

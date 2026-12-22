@@ -1,0 +1,43 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  5.632kB
+Step 1/5 : FROM postgres:16-alpine
+ ---> e7642ac3e515
+Step 2/5 : ENV POSTGRES_USER=myuser
+ ---> Running in 63b39b64c878
+ ---> Removed intermediate container 63b39b64c878
+ ---> 9333623e1fbb
+Step 3/5 : ENV POSTGRES_PASSWORD=mypassword
+ ---> Running in 48c790e9dec4
+ ---> Removed intermediate container 48c790e9dec4
+ ---> 81636956e79f
+Step 4/5 : ENV POSTGRES_DB=mydatabase
+ ---> Running in b43a4abe1ec4
+ ---> Removed intermediate container b43a4abe1ec4
+ ---> 0096323cf8aa
+Step 5/5 : COPY init.sql /docker-entrypoint-initdb.d/init.sql
+ ---> 706296ee37fa
+Successfully built 706296ee37fa
+Successfully tagged my-postgres-pgadmin-init:latest
+a632d0743e569e09fa416035e63e900984befbfe2cb4c37cc32fd16e28b92ce7
+284afeddbc6f4218b3a40c7c34b5f34d2b99736b107cf1fd19a9a47eebb715ed
+a54d0c08e9a77ff5d79d3532ae296aa5398cbbd38cf476d1163a1c3fbd3bd9b3
+CONTAINER ID   IMAGE                      COMMAND                  CREATED          STATUS          PORTS                                              NAMES
+a54d0c08e9a7   dpage/pgadmin4:latest      "/entrypoint.sh"         16 seconds ago   Up 15 seconds   443/tcp, 0.0.0.0:5051->80/tcp, [::]:5051->80/tcp   pgadmin-ui
+284afeddbc6f   my-postgres-pgadmin-init   "docker-entrypoint.s…"   16 seconds ago   Up 15 seconds   5432/tcp                                           pg-db2
+ id |     name      
+----+---------------
+  1 | pgadmin check
+(1 row)
+
+curl: (56) Recv failure: Connection reset by peer
+pg-db2
+pgadmin-ui
+pg-net2
+Untagged: my-postgres-pgadmin-init:latest
+Deleted: sha256:706296ee37fab011a525c9f6141cc791e6bd1c50206cb1c76bf1d2281e789b90
+Deleted: sha256:0096323cf8aa2a1e2d7ef001efe92f7e85d830862ad75607db7bc264e5eba28d
+Deleted: sha256:81636956e79fab2a4d5d0866feee1ac5b95033afdaf8b952426d14cb128bacab
+Deleted: sha256:9333623e1fbb78b73ee8cdd946610343f2b32b583dcec16c20aa69a8f3ceb161

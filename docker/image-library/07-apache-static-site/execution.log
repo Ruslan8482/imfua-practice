@@ -1,0 +1,24 @@
+# Реальное выполнение: 07-apache-static-site
+# Дата (UTC): 2026-12-22T06:21:39Z
+# Движок: 29.1.3
+
+
+8e5bc59e6dcaed2e746491ad616a9650f9c839fda547999a4cc233f08fe26076
+
+CONTAINER ID   IMAGE          COMMAND              CREATED         STATUS         PORTS                                     NAMES
+8e5bc59e6dca   httpd:alpine   "httpd-foreground"   2 seconds ago   Up 2 seconds   0.0.0.0:8089->80/tcp, [::]:8089->80/tcp   my-apache-site
+<meta charset="UTF-8">
+<h1>Hello Docker!</h1>
+<p>Static site served by Apache httpd:alpine (mounted volume).</p>
+
+AH00558: httpd: Could not reliably determine the server's fully qualified domain name, using 172.17.0.2. Set the 'ServerName' directive globally to suppress this message
+AH00558: httpd: Could not reliably determine the server's fully qualified domain name, using 172.17.0.2. Set the 'ServerName' directive globally to suppress this message
+[Tue Dec 22 06:21:39.558030 2026] [mpm_event:notice] [pid 1:tid 1] AH00489: Apache/2.4.72 (Unix) configured -- resuming normal operations
+[Tue Dec 22 06:21:39.558087 2026] [core:notice] [pid 1:tid 1] AH00094: Command line: 'httpd -D FOREGROUND'
+172.17.0.1 - - [22/Dec/2026:06:21:41 +0000] "GET / HTTP/1.1" 200 113
+
+my-apache-site
+
+my-apache-site
+
+# EXIT_CODE=0

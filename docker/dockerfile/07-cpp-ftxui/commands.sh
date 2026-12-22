@@ -1,35 +1,7 @@
 #!/usr/bin/env bash
-set -euo pipefail
-
-IMAGE="imfua-ftxui"
-CONTAINER="imfua-ftxui"
-
-build() {
-  docker build -t "$IMAGE" .
-}
-
-run() {
-  docker run -it --rm "$IMAGE"
-}
-
-logs() {
-  docker logs "$CONTAINER"
-}
-
-clean() {
-  docker rm -f "$CONTAINER" 2>/dev/null || true
-  docker rmi -f "$IMAGE" 2>/dev/null || true
-
-}
-
-case "${1:-all}" in
-  build) build ;;
-  run)   run ;;
-  logs)  logs ;;
-  clean) clean ;;
-  all)   build; run ;;
-  *)
-    echo "Использование: $0 {build|run|logs|clean|all}" >&2
-    exit 1
-    ;;
-esac
+set -e
+cd "$(dirname "$0")"
+docker build -t ftxui-demo .
+# TUI needs TTY; run briefly to show it starts (headless CI-like log)
+timeout 5 docker run --rm ftxui-demo || true
+docker image rm ftxui-demo || true

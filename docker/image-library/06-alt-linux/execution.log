@@ -1,0 +1,40 @@
+# Реальное выполнение: 06-alt-linux
+# Дата (UTC): 2026-12-22T06:21:24Z
+# Движок: 29.1.3
+
+
+fcae8e0b13ffda3d308cb96b777ca49e1fc03954940cc209b86b5760dfd8456b
+
+CONTAINER ID   IMAGE     COMMAND       CREATED         STATUS         PORTS     NAMES
+fcae8e0b13ff   alt:p11   "/bin/bash"   3 seconds ago   Up 3 seconds             alt-lab
+
+Linux fcae8e0b13ff 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
+
+NAME="ALT Container"
+VERSION="11"
+ID=altlinux
+VERSION_ID=11
+PRETTY_NAME="ALT Container"
+ANSI_COLOR="1;33"
+CPE_NAME="cpe:/o:alt:container:11"
+BUILD_ID="ALT Container 11"
+ALT_BRANCH_ID="p11"
+HOME_URL="https://basealt.ru/"
+
+/root/.bash_profile: line 9: mesg: command not found
+[
+apt-cache
+apt-cdrom
+apt-config
+apt-get
+apt-mark
+apt-pipe
+apt-shell
+arch
+awk
+
+alt-lab
+
+alt-lab
+
+# EXIT_CODE=0

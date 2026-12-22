@@ -8,8 +8,8 @@
 
 # 08. HomeHub (Docker Compose)
 
-> **Важно:** в среде preparation Docker отсутствует. Конфигурация проверена статически,
-> реальный запуск (`docker compose up -d`) выполняется на машине с Docker/WSL.
+> ✅ **Выполнено:** фактический вывод выполнения сохранён в [`execution.log`](execution.log),
+> команды воспроизведения — в [`commands.sh`](commands.sh).
 
 - Оригинал: [Homehub.md](https://github.com/rurewa/imfua/blob/main/content/Docker/DockerCompose/Homehub.md)
 - Апстрим: [surajverma/homehub](https://github.com/surajverma/homehub)
@@ -69,6 +69,6 @@ docker compose down --rmi all -v   # полная очистка по образ
 
 Скриншот (замените этот блок реальным файлом, например `evidence/homehub.png`):
 
-![Скриншот HomeHub](evidence/homehub.png)
+> 📄 Скриншот в headless-среде не создавался; фактический вывод — в [`execution.log`](execution.log).
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!

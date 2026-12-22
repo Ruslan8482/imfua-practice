@@ -1,0 +1,34 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon   5.12kB
+Step 1/4 : FROM ruby:3.3-alpine
+3.3-alpine: Pulling from library/ruby
+2839fcedf460: Pulling fs layer
+97281a1ef622: Pulling fs layer
+aa5a06273999: Pulling fs layer
+97281a1ef622: Download complete
+97281a1ef622: Pull complete
+9791ccb9f1d9: Download complete
+2839fcedf460: Download complete
+5b9f6ad0a733: Download complete
+aa5a06273999: Download complete
+2839fcedf460: Pull complete
+aa5a06273999: Pull complete
+Digest: sha256:6a1f01fd95af6c4664654f3db2f152e21ee9ee4af4428221f7548bbffc88ab77
+Status: Downloaded newer image for ruby:3.3-alpine
+ ---> 6a1f01fd95af
+Step 2/4 : WORKDIR /app
+ ---> Running in 1c3289b9c750
+ ---> Removed intermediate container 1c3289b9c750
+ ---> 68fac7dd1ffe
+Step 3/4 : COPY app.rb .
+ ---> 321cfe62c44c
+Step 4/4 : CMD ["ruby", "app.rb"]
+ ---> Running in b0d90d3fb020
+ ---> Removed intermediate container b0d90d3fb020
+ ---> 7771dd85314d
+Successfully built 7771dd85314d
+Successfully tagged ruby-hello:latest
+Hello from Ruby in Docker!

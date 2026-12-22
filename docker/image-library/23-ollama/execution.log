@@ -1,0 +1,14 @@
+# Реальное выполнение: 23-ollama
+# Дата (UTC): 2026-12-22T06:25:20Z
+# Движок: 29.1.3
+
+
+Unable to find image 'ollama/ollama:latest' locally
+latest: Pulling from ollama/ollama
+cd51278f9cc3: Pulling fs layer
+ffd9e77a7fd8: Pulling fs layer
+af72ab9ede75: Pulling fs layer
+ffd9e77a7fd8: Download complete
+af72ab9ede75: Download complete
+af72ab9ede75: Pull complete
+ffd9e77a7fd8: Pull complete

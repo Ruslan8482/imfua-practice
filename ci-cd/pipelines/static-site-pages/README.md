@@ -27,7 +27,7 @@ python3 -m http.server 8000
 
 ## 📸 Скриншот
 
-![Скриншот живого сайта](evidence/site.png)
+> 📄 Реальный вывод выполнения — в [запусках GitHub Actions](../../GITHUB-ACTIONS.md) (скриншоты GUI в headless-среде не создавались).
 
 > Placeholder: положите реальный скриншот сайта в `evidence/site.png`.
 

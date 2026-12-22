@@ -1,0 +1,28 @@
+# Реальное выполнение: 15-mongodb
+# Дата (UTC): 2026-12-22T06:23:19Z
+# Движок: 29.1.3
+
+
+d417b3fc97c6d5088ab773d0a91162ebdea7d472fbd53f6593008e3f01e78a29
+
+CONTAINER ID   IMAGE     COMMAND                  CREATED         STATUS         PORTS       NAMES
+d417b3fc97c6   mongo:7   "docker-entrypoint.s…"   5 seconds ago   Up 5 seconds   27017/tcp   mongo-lab
+
+[ { _id: ObjectId('6b2a175ecff33f92ac3e42f7'), name: 'ok' } ]
+
+{"t":{"$date":"2026-12-22T06:23:26.126+00:00"},"s":"I",  "c":"ACCESS",   "id":10483900,"ctx":"conn5","msg":"Connection not authenticating","attr":{"client":"127.0.0.1:45552","doc":{"application":{"name":"mongosh 2.14.4"},"driver":{"name":"nodejs|mongosh","version":"7.5.0|2.14.4"},"platform":"Node.js v24.24.0, LE","os":{"name":"linux","architecture":"x64","version":"3.10.0-327.22.2.el7.x86_64","type":"Linux"},"env":{"container":{"runtime":"docker"}}}}}
+{"t":{"$date":"2026-12-22T06:23:26.130+00:00"},"s":"I",  "c":"NETWORK",  "id":6788700, "ctx":"conn5","msg":"Received first command on ingress connection since session start or auth handshake","attr":{"elapsedMillis":3}}
+{"t":{"$date":"2026-12-22T06:23:26.131+00:00"},"s":"I",  "c":"STORAGE",  "id":20320,   "ctx":"conn5","msg":"createCollection","attr":{"namespace":"test.test","uuidDisposition":"generated","uuid":{"uuid":{"$uuid":"cc0300c6-deee-407f-bdc4-aa70b4b952df"}},"options":{}}}
+{"t":{"$date":"2026-12-22T06:23:26.159+00:00"},"s":"I",  "c":"REPL",     "id":7360102, "ctx":"conn5","msg":"Added oplog entry for create to transaction","attr":{"namespace":"test.$cmd","uuid":{"uuid":{"$uuid":"cc0300c6-deee-407f-bdc4-aa70b4b952df"}},"object":{"create":"test","idIndex":{"v":2,"key":{"_id":1},"name":"_id_"}}}}
+{"t":{"$date":"2026-12-22T06:23:26.160+00:00"},"s":"I",  "c":"INDEX",    "id":20345,   "ctx":"conn5","msg":"Index build: done building","attr":{"buildUUID":null,"collectionUUID":{"uuid":{"$uuid":"cc0300c6-deee-407f-bdc4-aa70b4b952df"}},"namespace":"test.test","index":"_id_","ident":"index-8--5536706254656340050","collectionIdent":"collection-7--5536706254656340050","commitTimestamp":null}}
+{"t":{"$date":"2026-12-22T06:23:26.169+00:00"},"s":"I",  "c":"NETWORK",  "id":22944,   "ctx":"conn1","msg":"Connection ended","attr":{"remote":"127.0.0.1:45518","isLoadBalanced":false,"uuid":{"uuid":{"$uuid":"6956bbb5-a610-4244-8124-877717cceb3c"}},"connectionId":1,"connectionCount":4}}
+{"t":{"$date":"2026-12-22T06:23:26.170+00:00"},"s":"I",  "c":"NETWORK",  "id":22944,   "ctx":"conn5","msg":"Connection ended","attr":{"remote":"127.0.0.1:45552","isLoadBalanced":false,"uuid":{"uuid":{"$uuid":"1f2a3924-763d-426e-9a0e-8159e16530f2"}},"connectionId":5,"connectionCount":3}}
+{"t":{"$date":"2026-12-22T06:23:26.170+00:00"},"s":"I",  "c":"NETWORK",  "id":22944,   "ctx":"conn4","msg":"Connection ended","attr":{"remote":"127.0.0.1:45536","isLoadBalanced":false,"uuid":{"uuid":{"$uuid":"a9632853-cb79-4dc2-83af-0b076033cc3b"}},"connectionId":4,"connectionCount":2}}
+{"t":{"$date":"2026-12-22T06:23:26.170+00:00"},"s":"I",  "c":"NETWORK",  "id":22944,   "ctx":"conn3","msg":"Connection ended","attr":{"remote":"127.0.0.1:45532","isLoadBalanced":false,"uuid":{"uuid":{"$uuid":"f80befbf-9acd-4084-81b1-10bd95a05186"}},"connectionId":3,"connectionCount":1}}
+{"t":{"$date":"2026-12-22T06:23:26.170+00:00"},"s":"I",  "c":"NETWORK",  "id":22944,   "ctx":"conn2","msg":"Connection ended","attr":{"remote":"127.0.0.1:45528","isLoadBalanced":false,"uuid":{"uuid":{"$uuid":"fa2e63ae-d1b6-4587-9dd8-aec57aecdc5a"}},"connectionId":2,"connectionCount":0}}
+
+mongo-lab
+
+mongo-lab
+
+# EXIT_CODE=0

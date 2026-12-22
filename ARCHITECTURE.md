@@ -2,6 +2,7 @@
 
 ## Навигация
 
+- [Быстрая навигация](README.md#быстрая-навигация-1-клик-до-решения)
 - [Реестр заданий](TASKS.md)
 - [Архитектура](ARCHITECTURE.md)
 
@@ -76,13 +77,14 @@ imfua-practice/
 
 ## ⚠️ Что запускалось в этой среде
 
-- Docker недоступен, поэтому Docker/Dockerfile/Compose-задания проверены статически
-  (`scripts/check.sh`, YAML/JSON/Python/shell) и готовы к запуску на машине с Docker.
 - Лабораторные по БД выполнены по-настоящему: скачан пользовательский дистрибутив MariaDB 11.4.14,
   сервер поднят через `scripts/start-local-mariadb.sh`, все 16 лабораторных прогнаны
   скриптом `scripts/collect-evidence.sh`.
 - В `database/NN-*/artifacts/` лежат реальные `general.log`, `my_actions.log`,
   `execution-output.txt`, `RESULT.txt` и дампы; отчёты заполнены фактическими результатами.
+- Docker Engine 29.1.3 доступен: задания ImageLibrary / Dockerfile / Compose выполнены,
+  фактический вывод сохранён в `docker/<track>/NN-*/execution.log`, команды — в `commands.sh`.
+- CI/CD-пайплайны запущены в GitHub Actions; ссылки на запуски — в `ci-cd/GITHUB-ACTIONS.md`.
 - Скриншоты не создавались (нет GUI) — для них оставлены каталоги `evidence/`.
 
 ## 🔗 Ссылки на источники

@@ -1,37 +1,10 @@
 #!/usr/bin/env bash
-set -euo pipefail
-
-IMAGE="imfua-dotnet"
-CONTAINER="imfua-dotnet"
-
-build() {
-  docker build -t "$IMAGE" .
-}
-
-run() {
-  docker rm -f "$CONTAINER" 2>/dev/null || true
-  docker run -d -p 8081:80 --name "$CONTAINER" "$IMAGE"
-  docker ps --filter "name=$CONTAINER"
-}
-
-logs() {
-  docker logs "$CONTAINER"
-}
-
-clean() {
-  docker rm -f "$CONTAINER" 2>/dev/null || true
-  docker rmi -f "$IMAGE" 2>/dev/null || true
-
-}
-
-case "${1:-all}" in
-  build) build ;;
-  run)   run ;;
-  logs)  logs ;;
-  clean) clean ;;
-  all)   build; run ;;
-  *)
-    echo "Использование: $0 {build|run|logs|clean|all}" >&2
-    exit 1
-    ;;
-esac
+set -e
+cd "$(dirname "$0")"
+docker build -t myapp-dotnet .
+docker rm -f myapp-dotnet 2>/dev/null || true
+docker run -d -p 8081:80 --name myapp-dotnet myapp-dotnet
+sleep 3
+curl -sS http://localhost:8081/
+docker rm -f myapp-dotnet
+docker image rm myapp-dotnet || true

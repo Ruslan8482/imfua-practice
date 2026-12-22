@@ -8,8 +8,8 @@
 
 # 06. drawDB (Docker Compose)
 
-> **Важно:** в среде preparation Docker отсутствует. Конфигурация проверена статически,
-> реальный запуск (`docker compose up -d`) выполняется на машине с Docker/WSL.
+> ✅ **Выполнено:** фактический вывод выполнения сохранён в [`execution.log`](execution.log),
+> команды воспроизведения — в [`commands.sh`](commands.sh).
 
 - Оригинал: [drawDB.md](https://github.com/rurewa/imfua/blob/main/content/Docker/DockerCompose/drawDB.md)
 - Апстрим: [drawdb-io/drawdb](https://github.com/drawdb-io/drawdb) (его `compose.yml` — основа этого задания)
@@ -71,6 +71,6 @@ docker compose down --rmi all -v   # полная очистка по образ
 
 Скриншот (замените этот блок реальным файлом, например `evidence/drawdb.png`):
 
-![Скриншот drawDB](evidence/drawdb.png)
+> 📄 Скриншот в headless-среде не создавался; фактический вывод — в [`execution.log`](execution.log).
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!

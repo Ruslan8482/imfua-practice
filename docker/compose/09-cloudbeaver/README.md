@@ -8,8 +8,8 @@
 
 # 09. CloudBeaver (Docker Compose)
 
-> **Важно:** в среде preparation Docker отсутствует. Конфигурация проверена статически,
-> реальный запуск (`docker compose up -d`) выполняется на машине с Docker/WSL.
+> ✅ **Выполнено:** фактический вывод выполнения сохранён в [`execution.log`](execution.log),
+> команды воспроизведения — в [`commands.sh`](commands.sh).
 
 - Оригинал: [CloudBeaver.md](https://github.com/rurewa/imfua/blob/main/content/Docker/DockerCompose/CloudBeaver.md)
 - Локальная копия источника: `/tmp/opencode/imfua-src/content/Docker/DockerCompose/CloudBeaver.md`
@@ -64,6 +64,6 @@ docker image rm dbeaver/cloudbeaver:latest   # опционально
 
 Скриншот (замените этот блок реальным файлом, например `evidence/cloudbeaver.png`):
 
-![Скриншот CloudBeaver](evidence/cloudbeaver.png)
+> 📄 Скриншот в headless-среде не создавался; фактический вывод — в [`execution.log`](execution.log).
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!

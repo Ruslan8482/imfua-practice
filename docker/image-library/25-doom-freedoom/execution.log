@@ -1,0 +1,13 @@
+Unable to find image 'jess/doom:latest' locally
+docker: Error response from daemon: pull access denied for jess/doom, repository does not exist or may require 'docker login'
+
+Run 'docker run --help' for more information
+Unable to find image 'jess/freedoom:latest' locally
+docker: Error response from daemon: pull access denied for jess/freedoom, repository does not exist or may require 'docker login'
+
+Run 'docker run --help' for more information
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
+Error response from daemon: No such container: doom
+Error response from daemon: No such container: doom
+---
+NOTE: GUI display not available in headless WSL; container/image attempt logged above.

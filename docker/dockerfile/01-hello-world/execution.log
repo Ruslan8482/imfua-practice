@@ -1,0 +1,22 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon   5.12kB
+Step 1/2 : FROM alpine:latest
+latest: Pulling from library/alpine
+da0a1c98e295: Pulling fs layer
+da0a1c98e295: Download complete
+da0a1c98e295: Pull complete
+19992df94a42: Download complete
+3110d30f97bb: Download complete
+Digest: sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
+Status: Downloaded newer image for alpine:latest
+ ---> deacde40308b
+Step 2/2 : CMD ["echo", "Привет, Docker! 🐳"]
+ ---> Running in 38ecf6389dff
+ ---> Removed intermediate container 38ecf6389dff
+ ---> 4b019dab091e
+Successfully built 4b019dab091e
+Successfully tagged hello-world:latest
+Привет, Docker! 🐳

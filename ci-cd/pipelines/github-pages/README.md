@@ -28,7 +28,7 @@ npm run build
 
 ## 📸 Скриншот
 
-![Скриншот живого SPA](evidence/site.png)
+> 📄 Реальный вывод выполнения — в [запусках GitHub Actions](../../GITHUB-ACTIONS.md) (скриншоты GUI в headless-среде не создавались).
 
 > Placeholder: положите реальный скриншот сайта в `evidence/site.png`.
 

@@ -8,8 +8,8 @@
 
 # 05. PostgreSQL + pgAdmin (Docker Compose)
 
-> **Важно:** в среде preparation Docker отсутствует. Конфигурация проверена статически,
-> реальный запуск (`docker compose up -d`) выполняется на машине с Docker/WSL.
+> ✅ **Выполнено:** фактический вывод выполнения сохранён в [`execution.log`](execution.log),
+> команды воспроизведения — в [`commands.sh`](commands.sh).
 
 - Оригинал: [PostgreSQL_pgAdmin.md](https://github.com/rurewa/imfua/blob/main/content/Docker/DockerCompose/PostgreSQL_pgAdmin.md)
 - Локальная копия источника: `/tmp/opencode/imfua-src/content/Docker/DockerCompose/PostgreSQL_pgAdmin.md`
@@ -62,6 +62,6 @@ docker compose down -v   # удалит данные БД и настройки 
 
 Скриншот (замените этот блок реальным файлом, например `evidence/pgadmin.png`):
 
-![Скриншот pgAdmin](evidence/pgadmin.png)
+> 📄 Скриншот в headless-среде не создавался; фактический вывод — в [`execution.log`](execution.log).
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!

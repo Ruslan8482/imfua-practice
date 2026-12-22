@@ -1,0 +1,35 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon   5.12kB
+Step 1/5 : FROM primeimages/freepascal:3.2.2
+3.2.2: Pulling from primeimages/freepascal
+850ce41b39b8: Pulling fs layer
+04b337a6d8b0: Pulling fs layer
+Digest: sha256:4db4193098bab8e2b68cf429d7643045ce58a5739f22c699d59185b1790eec18
+Status: Downloaded newer image for primeimages/freepascal:3.2.2
+ ---> 4db4193098ba
+Step 2/5 : WORKDIR /app
+ ---> Running in 9b9e1e1ca50e
+ ---> Removed intermediate container 9b9e1e1ca50e
+ ---> 89415b80f227
+Step 3/5 : COPY hello.pas .
+ ---> 7e1679dfb7a1
+Step 4/5 : RUN fpc hello.pas
+ ---> Running in 31fcf4a6ae93
+Free Pascal Compiler version 3.2.2 [2021/05/16] for x86_64
+Copyright (c) 1993-2021 by Florian Klaempfl and others
+Target OS: Linux for x86-64
+Compiling hello.pas
+Linking hello
+4 lines compiled, 0.0 sec
+ ---> Removed intermediate container 31fcf4a6ae93
+ ---> 78c1590f1ddb
+Step 5/5 : CMD ["./hello"]
+ ---> Running in 80c719ad48e2
+ ---> Removed intermediate container 80c719ad48e2
+ ---> bb394e52d72b
+Successfully built bb394e52d72b
+Successfully tagged pascal-app:latest
+Hello from Pascal in Docker! 🐳

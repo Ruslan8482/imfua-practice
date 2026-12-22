@@ -27,7 +27,7 @@ go run .
 
 ## 📸 Скриншот
 
-![Скриншот окна Arduino Manager](evidence/app.png)
+> 📄 Реальный вывод выполнения — в [запусках GitHub Actions](../../GITHUB-ACTIONS.md) (скриншоты GUI в headless-среде не создавались).
 
 > Placeholder: положите реальный скриншот окна приложения в `evidence/app.png`.
 

@@ -1,0 +1,93 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  6.144kB
+Step 1/11 : FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+8.0: Pulling from dotnet/sdk
+d43dbee8fa15: Pulling fs layer
+f26de6905251: Pulling fs layer
+3dbd850ecee8: Pulling fs layer
+0d099b7bcd26: Pulling fs layer
+b7f13f868967: Pulling fs layer
+4e3c5ad78183: Pulling fs layer
+dd051e1b8c92: Pulling fs layer
+bb3a6672c10a: Pulling fs layer
+760fc1166764: Pulling fs layer
+1eff008c0f27: Pulling fs layer
+1686d64e92be: Pulling fs layer
+f26de6905251: Download complete
+0d099b7bcd26: Download complete
+4e3c5ad78183: Download complete
+d43dbee8fa15: Download complete
+3dbd850ecee8: Download complete
+1686d64e92be: Download complete
+bb3a6672c10a: Download complete
+1eff008c0f27: Download complete
+dd051e1b8c92: Download complete
+dd051e1b8c92: Pull complete
+1686d64e92be: Pull complete
+f26de6905251: Pull complete
+b7f13f868967: Download complete
+b7f13f868967: Pull complete
+0d099b7bcd26: Pull complete
+3dbd850ecee8: Pull complete
+bb3a6672c10a: Pull complete
+760fc1166764: Download complete
+760fc1166764: Pull complete
+4e3c5ad78183: Pull complete
+1eff008c0f27: Pull complete
+d43dbee8fa15: Pull complete
+Digest: sha256:1b955f179b02df4f0eb5fadedaa898cbe44d620a64aab52eec72c8e91d1355b5
+Status: Downloaded newer image for mcr.microsoft.com/dotnet/sdk:8.0
+ ---> 1b955f179b02
+Step 2/11 : WORKDIR /src
+ ---> Running in ec227ec57060
+ ---> Removed intermediate container ec227ec57060
+ ---> 0021f84e663f
+Step 3/11 : COPY ["MyApp.csproj", "."]
+ ---> b1c373a29667
+Step 4/11 : RUN dotnet restore "MyApp.csproj"
+ ---> Running in 17c945908284
+  Determining projects to restore...
+  Restored /src/MyApp.csproj (in 57 ms).
+ ---> Removed intermediate container 17c945908284
+ ---> dcc48ab9f80d
+Step 5/11 : COPY . .
+ ---> 68f608a436af
+Step 6/11 : RUN dotnet publish "MyApp.csproj" -c Release -o /app/publish
+ ---> Running in 956fa2410a3f
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  MyApp -> /src/bin/Release/net8.0/MyApp.dll
+  MyApp -> /app/publish/
+ ---> Removed intermediate container 956fa2410a3f
+ ---> fc773c2a304e
+Step 7/11 : FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS runtime
+8.0: Pulling from dotnet/aspnet
+Digest: sha256:dccacae9e0e103b5d3ba5fbe442dd8d3316b990cd8f2ec9be0a0ec9db0c0e520
+Status: Downloaded newer image for mcr.microsoft.com/dotnet/aspnet:8.0
+ ---> dccacae9e0e1
+Step 8/11 : WORKDIR /app
+ ---> Running in 1f6a381a96ca
+ ---> Removed intermediate container 1f6a381a96ca
+ ---> fa19d874f831
+Step 9/11 : COPY --from=build /app/publish .
+ ---> 0d6462ddf4e7
+Step 10/11 : EXPOSE 80
+ ---> Running in 0c338f852521
+ ---> Removed intermediate container 0c338f852521
+ ---> cbb8fd390be5
+Step 11/11 : ENTRYPOINT ["dotnet", "MyApp.dll"]
+ ---> Running in d24bc383679a
+ ---> Removed intermediate container d24bc383679a
+ ---> 28cabe09b569
+Successfully built 28cabe09b569
+Successfully tagged myapp-dotnet:latest
+e56715c1675d10026ec621a40955ec791619aa4a9af3b43538f2d503dc459766
+Hello from Docker! Привет из Docker!myapp-dotnet
+Untagged: myapp-dotnet:latest
+Deleted: sha256:28cabe09b569331ce1e8deeaeace01c07c14d23009e2d32be0de5aff43a6d766
+Deleted: sha256:cbb8fd390be5181d07cc3eb781dce79146ed8dec9ea50b4a9d54e04faac9f4b0
+Deleted: sha256:0d6462ddf4e77a0a90eb00d30b4d43ae6070ef8bda870a7f474b134cc40765d3
+Deleted: sha256:fa19d874f831646c373b0f8672d67dcd2b781b222e262acd518fcc877839c600

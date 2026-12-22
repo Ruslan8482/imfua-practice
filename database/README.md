@@ -2,33 +2,33 @@
 
 ## Навигация
 
+- [Быстрая навигация](../README.md#быстрая-навигация-1-клик-до-решения)
 - [Реестр заданий](../TASKS.md)
 - [Архитектура](../ARCHITECTURE.md)
 
 # Лабораторные по основам проектирования баз данных
 
-16 лабораторных из [курса](https://github.com/rurewa/imfua/tree/main/content/Courses/Basics_database_design).
+16 лабораторных из [курса](https://github.com/rurewa/imfua/tree/main/content/Courses/Basics_database_design)
+**в порядке преподавателя**. Первый столбец ведёт **сразу в отчёт/решение** (1 клик).
 
-## 🧰 Каталог
-
-| № | Задание | Что делаем |
-|---|---------|------------|
-| 01 | `01-lesson-1` | 4 нормализованные таблицы: customers, products, reports, report_items |
-| 02 | `02-begin-mysql-1` | первый запуск MySQL в Docker, создание БД/таблиц, лог |
-| 03 | `03-begin-mysql-2` | SELECT/IN/агрегаты/JOIN/подзапросы/UPDATE/DELETE/ALTER, дамп и восстановление |
-| 04 | `04-products` | операции над products 1 / products 2 (EXCEPT, INTERSECT) |
-| 05 | `05-view-mysql` | представления, фильтрация лога через VIEW |
-| 06 | `06-normalization-1` | нормализация sales_unnormalized_2 → 3NF |
-| 07 | `07-normalization-2` | нормализация sales_unnormalized → 3NF |
-| 08 | `08-normalization-3` | лабораторная № 3 по нормализации |
-| 09 | `09-normalization-4` | лабораторная № 4 по нормализации |
-| 10 | `10-normalization-5` | лабораторная № 5 по нормализации |
-| 11 | `11-aliases` | алиасы в SELECT/FROM/JOIN/подзапросах |
-| 12 | `12-index` | EXPLAIN до/после индекса, составные и покрывающие индексы |
-| 13 | `13-fulltext` | FULLTEXT: natural language, boolean, query expansion |
-| 14 | `14-order-by-group-by` | устранение Using filesort / Using temporary |
-| 15 | `15-index-join` | индексы для JOIN, порядок соединения |
-| 16 | `16-normalization-common` | аномалии → 3NF, проверка переноса данных |
+| № | Решение (1 клик) | Что делаем | Итог / лог |
+|---:|---|---|---|
+| 01 | [01-lesson-1](01-lesson-1/README.md) | 4 нормализованные таблицы: customers, products, reports, report_items | [RESULT.txt](01-lesson-1/artifacts/RESULT.txt) |
+| 02 | [02-begin-mysql-1](02-begin-mysql-1/README.md) | первый запуск MySQL в Docker, создание БД/таблиц, лог | [RESULT.txt](02-begin-mysql-1/artifacts/RESULT.txt) |
+| 03 | [03-begin-mysql-2](03-begin-mysql-2/README.md) | SELECT/IN/агрегаты/JOIN/подзапросы/UPDATE/DELETE/ALTER, дамп и восстановление | [RESULT.txt](03-begin-mysql-2/artifacts/RESULT.txt) |
+| 04 | [04-products](04-products/README.md) | операции над products 1 / products 2 (EXCEPT, INTERSECT) | [RESULT.txt](04-products/artifacts/RESULT.txt) |
+| 05 | [05-view-mysql](05-view-mysql/README.md) | представления, фильтрация лога через VIEW | [RESULT.txt](05-view-mysql/artifacts/RESULT.txt) |
+| 06 | [06-normalization-1](06-normalization-1/README.md) | нормализация sales_unnormalized_2 → 3NF | [RESULT.txt](06-normalization-1/artifacts/RESULT.txt) |
+| 07 | [07-normalization-2](07-normalization-2/README.md) | нормализация sales_unnormalized → 3NF | [RESULT.txt](07-normalization-2/artifacts/RESULT.txt) |
+| 08 | [08-normalization-3](08-normalization-3/README.md) | лабораторная № 3 по нормализации | [RESULT.txt](08-normalization-3/artifacts/RESULT.txt) |
+| 09 | [09-normalization-4](09-normalization-4/README.md) | лабораторная № 4 по нормализации | [RESULT.txt](09-normalization-4/artifacts/RESULT.txt) |
+| 10 | [10-normalization-5](10-normalization-5/README.md) | лабораторная № 5 по нормализации | [RESULT.txt](10-normalization-5/artifacts/RESULT.txt) |
+| 11 | [11-aliases](11-aliases/README.md) | алиасы в SELECT/FROM/JOIN/подзапросах | [RESULT.txt](11-aliases/artifacts/RESULT.txt) |
+| 12 | [12-index](12-index/README.md) | EXPLAIN до/после индекса, составные и покрывающие индексы | [RESULT.txt](12-index/artifacts/RESULT.txt) |
+| 13 | [13-fulltext](13-fulltext/README.md) | FULLTEXT: natural language, boolean, query expansion | [RESULT.txt](13-fulltext/artifacts/RESULT.txt) |
+| 14 | [14-order-by-group-by](14-order-by-group-by/README.md) | устранение Using filesort / Using temporary | [RESULT.txt](14-order-by-group-by/artifacts/RESULT.txt) |
+| 15 | [15-index-join](15-index-join/README.md) | индексы для JOIN, порядок соединения | [RESULT.txt](15-index-join/artifacts/RESULT.txt) |
+| 16 | [16-normalization-common](16-normalization-common/README.md) | аномалии → 3NF, проверка переноса данных | [RESULT.txt](16-normalization-common/artifacts/RESULT.txt) |
 
 ## ✅ Статус
 

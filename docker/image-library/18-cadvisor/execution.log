@@ -1,0 +1,29 @@
+# Реальное выполнение: 18-cadvisor
+# Дата (UTC): 2026-12-22T06:23:35Z
+# Движок: 29.1.3
+
+
+0b0f612220308d2ef1dc5e077f0ce8129b763a9fff285bc80b6c36977ebfff9f
+
+CONTAINER ID   IMAGE                             COMMAND                  CREATED         STATUS                            PORTS                                         NAMES
+0b0f61222030   gcr.io/cadvisor/cadvisor:latest   "/usr/bin/cadvisor -…"   6 seconds ago   Up 5 seconds (health: starting)   0.0.0.0:8086->8080/tcp, [::]:8086->8080/tcp   cadvisor
+HTTP/1.1 307 Temporary Redirect
+Content-Type: text/html; charset=utf-8
+Location: /containers/
+Date: Tue, 22 Dec 2026 06:23:41 GMT
+
+
+I1222 06:23:36.207701       1 factory.go:222] Registration of the containerd container factory successfully
+I1222 06:23:36.217423       1 factory.go:362] Registering Docker factory
+I1222 06:23:36.217444       1 factory.go:222] Registration of the docker container factory successfully
+I1222 06:23:36.217562       1 factory.go:220] Registration of the podman container factory failed: failed to validate Podman info: response not present: Get "http://d/v1.0.0/info": dial unix /var/run/podman/podman.sock: connect: no such file or directory
+I1222 06:23:36.217604       1 factory.go:105] Registering Raw factory
+I1222 06:23:36.217614       1 manager.go:1211] Started watching for new ooms in manager
+W1222 06:23:36.217624       1 manager.go:338] Could not configure a source for OOM detection, disabling OOM events: open /dev/kmsg: no such file or directory
+I1222 06:23:36.218109       1 manager.go:351] Starting recovery of all containers
+I1222 06:23:36.234236       1 manager.go:356] Recovery completed
+I1222 06:23:36.236377       1 cadvisor.go:179] Starting cAdvisor version: v0.55.1-f5bec374 on port 8080
+
+cadvisor
+
+# EXIT_CODE=0

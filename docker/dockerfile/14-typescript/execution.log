@@ -1,0 +1,67 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon   7.68kB
+Step 1/14 : FROM node:20-alpine AS builder
+ ---> fb4cd12c85ee
+Step 2/14 : WORKDIR /app
+ ---> Using cache
+ ---> ee0096fd8d3a
+Step 3/14 : COPY package*.json tsconfig.json ./
+ ---> df6f07682724
+Step 4/14 : RUN npm install
+ ---> Running in fd725bab7805
+
+added 1 package, and audited 2 packages in 13s
+
+found 0 vulnerabilities
+[91mnpm notice
+npm notice New major version of npm available! 10.8.2 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+[0m ---> Removed intermediate container fd725bab7805
+ ---> dd827d68cf78
+Step 5/14 : COPY src ./src
+ ---> d1e2a93a2c78
+Step 6/14 : RUN npm run build
+ ---> Running in 2a496b6694e7
+
+> my-ts-app@1.0.0 build
+> tsc
+
+ ---> Removed intermediate container 2a496b6694e7
+ ---> 4676227d75ac
+Step 7/14 : FROM node:20-alpine AS runner
+ ---> fb4cd12c85ee
+Step 8/14 : WORKDIR /app
+ ---> Using cache
+ ---> ee0096fd8d3a
+Step 9/14 : COPY --from=builder /app/dist ./dist
+ ---> aa5f475953bc
+Step 10/14 : COPY --from=builder /app/package*.json ./
+ ---> 16effa687962
+Step 11/14 : RUN npm install --omit=dev
+ ---> Running in 3a59ffd770ca
+
+up to date, audited 1 package in 297ms
+
+found 0 vulnerabilities
+ ---> Removed intermediate container 3a59ffd770ca
+ ---> 08fb88bd164c
+Step 12/14 : USER node
+ ---> Running in 23043760480b
+ ---> Removed intermediate container 23043760480b
+ ---> 9e91dc0d158f
+Step 13/14 : EXPOSE 3000
+ ---> Running in 1ff1e85fa1d4
+ ---> Removed intermediate container 1ff1e85fa1d4
+ ---> 0c93e42bd51d
+Step 14/14 : CMD ["node", "dist/index.js"]
+ ---> Running in d90ec0417c5d
+ ---> Removed intermediate container d90ec0417c5d
+ ---> 4213f5227e29
+Successfully built 4213f5227e29
+Successfully tagged my-ts-app:latest
+Hello, Developer! Welcome to TypeScript in Docker! 🐳

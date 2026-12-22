@@ -1,0 +1,36 @@
+# Реальное выполнение: 05-adminer
+# Дата (UTC): 2026-12-22T06:21:04Z
+# Движок: 29.1.3
+
+
+028290e0e6f315de38851695d6ad804bdb7b06a652659a4251cd1b258030c5a2
+
+c8445ea4a365f71ebfbb3bcce29619bdae792205ffd7b4647bbd924eb2b4296b
+
+c98167f962ee3d39707cb4fbc74f4224a6e93deaa245a392a1acde7912b3f032
+
+CONTAINER ID   IMAGE            COMMAND                  CREATED          STATUS          PORTS                                         NAMES
+c98167f962ee   adminer:latest   "entrypoint.sh docke…"   20 seconds ago   Up 19 seconds   0.0.0.0:8084->8080/tcp, [::]:8084->8080/tcp   adminer-lab
+c8445ea4a365   mysql:8.0        "docker-entrypoint.s…"   20 seconds ago   Up 19 seconds   3306/tcp, 33060/tcp                           mysql-for-adminer
+HTTP/1.1 200 OK
+Date: Tue, 22 Dec 2026 06:21:24 GMT
+Connection: close
+X-Powered-By: PHP/8.6.1
+Set-Cookie: adminer_sid=f509bc9e8f87f0bfa115acf69351aaca; path=/; HttpOnly; SameSite=lax
+Set-Cookie: adminer_key=a63732c622a542275a805152c279ac4b; path=/; HttpOnly; SameSite=lax
+Content-Type: text/html; charset=utf-8
+Cache-Control: no-cache
+X-Frame-Options: deny
+X-XSS-Protection: 0
+
+[Tue Dec 22 06:21:05 2026] PHP 8.6.1 Development Server (http://[::]:8080) started
+[Tue Dec 22 06:21:24 2026] [::ffff:172.18.0.1]:37590 Accepted
+[Tue Dec 22 06:21:24 2026] [::ffff:172.18.0.1]:37590 [200]: HEAD /
+[Tue Dec 22 06:21:24 2026] [::ffff:172.18.0.1]:37590 Closing
+
+adminer-lab
+mysql-for-adminer
+
+adminer-net
+
+# EXIT_CODE=0
