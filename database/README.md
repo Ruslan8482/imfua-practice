@@ -59,3 +59,22 @@ bash scripts/dump-db.sh 01-lesson-1 <имя_базы>
 Подробнее — [docs/workflow.md](../docs/workflow.md) и [docs/my-cnf.md](../docs/my-cnf.md).
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!
+
+## 📸 Скриншоты (Базы данных)
+
+- [01-lesson-1 (терминал)](01-lesson-1/evidence/screenshot.png)
+- [02-begin-mysql-1 (терминал)](02-begin-mysql-1/evidence/screenshot.png)
+- [03-begin-mysql-2 (терминал)](03-begin-mysql-2/evidence/screenshot.png)
+- [04-products (терминал)](04-products/evidence/screenshot.png)
+- [05-view-mysql (терминал)](05-view-mysql/evidence/screenshot.png)
+- [06-normalization-1 (терминал)](06-normalization-1/evidence/screenshot.png)
+- [07-normalization-2 (терминал)](07-normalization-2/evidence/screenshot.png)
+- [08-normalization-3 (терминал)](08-normalization-3/evidence/screenshot.png)
+- [09-normalization-4 (терминал)](09-normalization-4/evidence/screenshot.png)
+- [10-normalization-5 (терминал)](10-normalization-5/evidence/screenshot.png)
+- [11-aliases (терминал)](11-aliases/evidence/screenshot.png)
+- [12-index (терминал)](12-index/evidence/screenshot.png)
+- [13-fulltext (терминал)](13-fulltext/evidence/screenshot.png)
+- [14-order-by-group-by (терминал)](14-order-by-group-by/evidence/screenshot.png)
+- [15-index-join (терминал)](15-index-join/evidence/screenshot.png)
+- [16-normalization-common (терминал)](16-normalization-common/evidence/screenshot.png)

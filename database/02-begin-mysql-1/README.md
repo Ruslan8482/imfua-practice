@@ -166,6 +166,9 @@ docker logs my-mysql > log.txt
 
 ## 📊 Результаты
 
+![Скриншот результата — 02-begin-mysql-1](evidence/screenshot.png)
+> Реальный снимок вывода команд (`database/02-begin-mysql-1/artifacts/RESULT.txt`).
+
 Все четыре SQL-файла выполнены с кодом возврата 0, ошибок в выводе нет
 (см. [RESULT.txt](artifacts/RESULT.txt)).
 

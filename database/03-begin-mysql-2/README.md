@@ -248,6 +248,9 @@ VIEW `my_actions` входит в дамп `sql_practice` и восстанав�
 
 ## 📊 Результаты
 
+![Скриншот результата — 03-begin-mysql-2](evidence/screenshot.png)
+> Реальный снимок вывода команд (`database/03-begin-mysql-2/artifacts/RESULT.txt`).
+
 Все 11 SQL-файлов выполнены с кодом возврата 0, ошибок в выводе нет
 (см. [RESULT.txt](artifacts/RESULT.txt)).
 

@@ -61,7 +61,10 @@ bash database/16-normalization-common/commands.sh    # контейнер imfua-
 
 Интерактивный вариант (как в инструкции): `docker exec -it imfua-16-normalization-common mysql --default-character-set=utf8mb4 -uroot -p` (пароль `123`), затем выполняйте SQL вручную; между шагами 5/7 и 7/9 сделайте дампы командами из раздела «Артефакты».
 
-## 📊 Результаты: аномалии и EXPLAIN «до/после»
+## 📊 Результаты
+
+![Скриншот результата — 16-normalization-common](evidence/screenshot.png)
+> Реальный снимок вывода команд (`database/16-normalization-common/artifacts/RESULT.txt`).: аномалии и EXPLAIN «до/после»
 
 **СУБД:** MariaDB 11.4.14 (`Version: 11.4.14-MariaDB-log` — первая строка
 `artifacts/general.log` и `artifacts/my_actions.log`). Все значения ниже взяты из

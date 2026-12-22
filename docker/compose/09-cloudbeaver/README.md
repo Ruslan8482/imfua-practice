@@ -64,6 +64,7 @@ docker image rm dbeaver/cloudbeaver:latest   # опционально
 
 Скриншот (замените этот блок реальным файлом, например `evidence/cloudbeaver.png`):
 
-> 📄 Скриншот в headless-среде не создавался; фактический вывод — в [`execution.log`](execution.log).
+![Скриншот результата — 09-cloudbeaver](evidence/screenshot.png)
+> Реальный снимок сервиса в браузере (http://127.0.0.1:18115/).
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!

@@ -148,3 +148,8 @@ docker exec -it imfua-10-normalization-5 mysql --default-character-set=utf8mb4 -
 - [x] В раздел 5 вставлены реальные результаты; скриншоты не создавались (нет GUI).
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!
+
+## 📸 Скриншот результата
+
+![Скриншот результата — 10-normalization-5](evidence/screenshot.png)
+> Реальный снимок вывода команд (`database/10-normalization-5/artifacts/RESULT.txt`).

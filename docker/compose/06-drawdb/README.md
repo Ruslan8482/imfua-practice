@@ -71,6 +71,7 @@ docker compose down --rmi all -v   # полная очистка по образ
 
 Скриншот (замените этот блок реальным файлом, например `evidence/drawdb.png`):
 
-> 📄 Скриншот в headless-среде не создавался; фактический вывод — в [`execution.log`](execution.log).
+![Скриншот результата — 06-drawdb](evidence/screenshot.png)
+> Реальный снимок вывода команд (`docker/compose/06-drawdb/execution.log`).
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!

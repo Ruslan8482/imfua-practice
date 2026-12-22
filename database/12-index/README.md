@@ -61,7 +61,10 @@ bash database/12-index/commands.sh        # контейнер imfua-12-index, �
 
 Интерактивно (как в инструкции): `docker exec -it imfua-12-index mysql --default-character-set=utf8mb4 -uroot -p` (пароль `123`), затем выполняйте запросы из файлов вручную — так лог содержит именно ваши действия.
 
-## 📊 Результаты: EXPLAIN «до/после»
+## 📊 Результаты
+
+![Скриншот результата — 12-index](evidence/screenshot.png)
+> Реальный снимок вывода команд (`database/12-index/artifacts/RESULT.txt`).: EXPLAIN «до/после»
 
 **СУБД:** MariaDB 11.4.14 (`Version: 11.4.14-MariaDB-log` — первая строка
 `artifacts/general.log` и `artifacts/my_actions.log`). Все значения ниже взяты из

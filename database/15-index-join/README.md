@@ -63,7 +63,10 @@ bash database/15-index-join/commands.sh     # контейнер imfua-15-index-
 
 Интерактивно: `docker exec -it imfua-15-index-join mysql --default-character-set=utf8mb4 -uroot -p` (пароль `123`).
 
-## 📊 Результаты: EXPLAIN «до/после»
+## 📊 Результаты
+
+![Скриншот результата — 15-index-join](evidence/screenshot.png)
+> Реальный снимок вывода команд (`database/15-index-join/artifacts/RESULT.txt`).: EXPLAIN «до/после»
 
 **СУБД:** MariaDB 11.4.14 (`Version: 11.4.14-MariaDB-log` — первая строка
 `artifacts/general.log` и `artifacts/my_actions.log`). Все значения ниже взяты из

@@ -85,7 +85,10 @@ docker exec -u mysql imfua-11-aliases sh -c ': > /var/lib/mysql/general.log'   #
 ошибочные — в `03_queries.sql` они оставлены комментариями с пометкой
 `НЕ ВЫПОЛНЯТЬ`, рядом даны исправленные варианты.
 
-## 📊 Результаты: EXPLAIN «до/после»
+## 📊 Результаты
+
+![Скриншот результата — 11-aliases](evidence/screenshot.png)
+> Реальный снимок вывода команд (`database/11-aliases/artifacts/RESULT.txt`).: EXPLAIN «до/после»
 
 Алиасы не меняют план: запрос без алиасов и тот же запрос с алиасами дают одинаковые
 `type`/`rows`/`Extra` (значения ниже — из реального [execution-output.txt](artifacts/execution-output.txt)).

@@ -130,6 +130,9 @@ bash ../scripts/dump-db.sh 01-lesson-1 sales
 
 ## 📊 Результаты
 
+![Скриншот результата — 01-lesson-1](evidence/screenshot.png)
+> Реальный снимок вывода команд (`database/01-lesson-1/artifacts/RESULT.txt`).
+
 Все три SQL-файла выполнены с кодом возврата 0, ошибок в выводе нет
 (см. [RESULT.txt](artifacts/RESULT.txt)).
 

@@ -61,6 +61,7 @@ docker compose down -v   # удалит тома: БД и файлы сайта 
 
 Скриншот (замените этот блок реальным файлом, например `evidence/wordpress.png`):
 
-> 📄 Скриншот в headless-среде не создавался; фактический вывод — в [`execution.log`](execution.log).
+![Скриншот результата — 02-wordpress](evidence/screenshot.png)
+> Реальный снимок вывода команд (`docker/compose/02-wordpress/execution.log`).
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!

@@ -89,3 +89,9 @@ bash scripts/dump-db.sh 01-lesson-1 sales
 запуски GitHub Actions для CI/CD.
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!
+
+## 📸 Скриншоты выполнения
+
+Реальные снимки (браузер/терминал) лежат в `evidence/` каждого задания:
+[ImageLibrary](docker/image-library/README.md) · [Dockerfile](docker/dockerfile/README.md) · [Compose](docker/compose/README.md) · [Базы данных](database/README.md) · [CI/CD](ci-cd/README.md)
+

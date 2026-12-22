@@ -63,6 +63,7 @@ docker compose down -v       # удалить том postgres_data (данные
 
 Скриншот (замените этот блок реальным файлом, например `evidence/postgres.png`):
 
-> 📄 Скриншот в headless-среде не создавался; фактический вывод — в [`execution.log`](execution.log).
+![Скриншот результата — 04-postgresql](evidence/screenshot.png)
+> Реальный снимок вывода команд (`docker/compose/04-postgresql/execution.log`).
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!

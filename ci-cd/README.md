@@ -42,4 +42,11 @@
 - Пайплайны `*bin*` публикуют бинарники по тегу `v*` (тег `v1.0.0` уже отправлен).
 - Обновить сводку: `GH_TOKEN=... python3 scripts/gen_cicd_docs.py` (или `bash scripts/collect-actions-results.sh`).
 
+## 📸 Скриншоты (GitHub Actions / Releases / Pages)
+
+- [GitHub Pages (React SPA)](../ci-cd/evidence/pages-ruslan.png)
+- [GitHub Actions — все workflow](../ci-cd/evidence/actions-ruslan.png)
+- [CD: Hex Loader binaries to Releases](../ci-cd/evidence/actions-hexloader.png)
+- [Release v1.0.0 (22 артефакта)](../ci-cd/evidence/releases-v1.0.0.png)
+- [GHCR: go-ghcr / rust-ghcr](../ci-cd/evidence/ghcr-ruslan.png)
 > Если вы обнаружите ошибку в этом тексте - сообщите пожалуйста автору!

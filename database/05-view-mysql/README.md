@@ -188,6 +188,9 @@ bash ../scripts/export-log.sh 05-view-mysql
 
 ## 📊 Результаты
 
+![Скриншот результата — 05-view-mysql](evidence/screenshot.png)
+> Реальный снимок вывода команд (`database/05-view-mysql/artifacts/RESULT.txt`).
+
 Все пять SQL-файлов выполнены с кодом возврата 0, ошибок в выводе нет
 (см. [RESULT.txt](artifacts/RESULT.txt)).
 

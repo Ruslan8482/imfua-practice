@@ -57,7 +57,10 @@ bash database/14-order-by-group-by/commands.sh    # контейнер imfua-14-
 
 Интерактивно: `docker exec -it imfua-14-order-by-group-by mysql --default-character-set=utf8mb4 -uroot -p` (пароль `123`).
 
-## 📊 Результаты: EXPLAIN «до/после»
+## 📊 Результаты
+
+![Скриншот результата — 14-order-by-group-by](evidence/screenshot.png)
+> Реальный снимок вывода команд (`database/14-order-by-group-by/artifacts/RESULT.txt`).: EXPLAIN «до/после»
 
 **СУБД:** MariaDB 11.4.14 (`Version: 11.4.14-MariaDB-log` — первая строка
 `artifacts/general.log` и `artifacts/my_actions.log`). Все значения ниже взяты из

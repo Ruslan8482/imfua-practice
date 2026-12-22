@@ -147,3 +147,8 @@ docker exec -it imfua-08-normalization-3 mysql --default-character-set=utf8mb4 -
 - [x] В раздел 5 вставлены реальные результаты; скриншоты не создавались (нет GUI).
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!
+
+## 📸 Скриншот результата
+
+![Скриншот результата — 08-normalization-3](evidence/screenshot.png)
+> Реальный снимок вывода команд (`database/08-normalization-3/artifacts/RESULT.txt`).

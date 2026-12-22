@@ -66,7 +66,8 @@ docker run -it --rm --entrypoint bash imfua-ftxui
 
 ### Скриншот
 
-> 📄 Скриншот в headless-среде не создавался; фактический вывод — в [`execution.log`](execution.log).
+![Скриншот результата — 07-cpp-ftxui](evidence/screenshot.png)
+> Реальный снимок вывода команд (`docker/dockerfile/07-cpp-ftxui/execution.log`).
 
 > **Внимание:** в этой среде нет Docker, реальная сборка и запуск не выполнялись. Все шаги ниже проверены только статически; реальные логи и скриншоты добавляются на машине с Docker.
 

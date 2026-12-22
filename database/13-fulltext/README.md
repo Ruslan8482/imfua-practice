@@ -58,7 +58,10 @@ bash database/13-fulltext/commands.sh      # контейнер imfua-13-fulltex
 
 Интерактивно: `docker exec -it imfua-13-fulltext mysql --default-character-set=utf8mb4 -uroot -p` (пароль `123`).
 
-## 📊 Результаты: EXPLAIN «до/после»
+## 📊 Результаты
+
+![Скриншот результата — 13-fulltext](evidence/screenshot.png)
+> Реальный снимок вывода команд (`database/13-fulltext/artifacts/RESULT.txt`).: EXPLAIN «до/после»
 
 **СУБД:** MariaDB 11.4.14 (`Version: 11.4.14-MariaDB-log` — первая строка
 `artifacts/general.log` и `artifacts/my_actions.log`). Все значения ниже взяты из

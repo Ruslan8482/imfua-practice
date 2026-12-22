@@ -71,7 +71,8 @@ curl -f http://localhost:8978/
 
 ### Скриншот
 
-> 📄 Скриншот в headless-среде не создавался; фактический вывод — в [`execution.log`](execution.log).
+![Скриншот результата — 21-postgres-cloudbeaver](evidence/screenshot.png)
+> Реальный снимок вывода команд (`docker/dockerfile/21-postgres-cloudbeaver/execution.log`).
 
 > **Внимание:** в этой среде нет Docker, реальная сборка и запуск не выполнялись. Все шаги ниже проверены только статически; реальные логи и скриншоты добавляются на машине с Docker.
 

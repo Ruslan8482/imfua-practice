@@ -66,6 +66,7 @@ docker compose down -v   # дополнительно удалить тома (�
 
 Скриншот (замените этот блок реальным файлом, например `evidence/joomla.png`):
 
-> 📄 Скриншот в headless-среде не создавался; фактический вывод — в [`execution.log`](execution.log).
+![Скриншот результата — 01-joomla](evidence/screenshot.png)
+> Реальный снимок вывода команд (`docker/compose/01-joomla/execution.log`).
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!

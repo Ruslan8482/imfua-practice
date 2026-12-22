@@ -62,7 +62,8 @@ docker run -it --rm --entrypoint sh imfua-cpp
 
 ### Скриншот
 
-> 📄 Скриншот в headless-среде не создавался; фактический вывод — в [`execution.log`](execution.log).
+![Скриншот результата — 06-cpp](evidence/screenshot.png)
+> Реальный снимок вывода команд (`docker/dockerfile/06-cpp/execution.log`).
 
 > **Внимание:** в этой среде нет Docker, реальная сборка и запуск не выполнялись. Все шаги ниже проверены только статически; реальные логи и скриншоты добавляются на машине с Docker.
 

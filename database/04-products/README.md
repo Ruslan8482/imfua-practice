@@ -174,6 +174,9 @@ SELECT * FROM products2;
 
 ## 📊 Результаты
 
+![Скриншот результата — 04-products](evidence/screenshot.png)
+> Реальный снимок вывода команд (`database/04-products/artifacts/RESULT.txt`).
+
 Все шесть SQL-файлов выполнены с кодом возврата 0, ошибок в выводе нет
 (см. [RESULT.txt](artifacts/RESULT.txt)).
 

@@ -28,3 +28,15 @@
 `docker compose logs`, затем `docker compose down -v`.
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!
+
+## 📸 Скриншоты (Docker Compose)
+
+- [01-joomla (терминал)](01-joomla/evidence/screenshot.png)
+- [02-wordpress (терминал)](02-wordpress/evidence/screenshot.png)
+- [03-mysql-phpmyadmin (браузер)](03-mysql-phpmyadmin/evidence/screenshot.png)
+- [04-postgresql (терминал)](04-postgresql/evidence/screenshot.png)
+- [05-postgres-pgadmin (браузер)](05-postgres-pgadmin/evidence/screenshot.png)
+- [06-drawdb (терминал)](06-drawdb/evidence/screenshot.png)
+- [07-libredb-studio (терминал)](07-libredb-studio/evidence/screenshot.png)
+- [08-homehub (браузер)](08-homehub/evidence/screenshot.png)
+- [09-cloudbeaver (браузер)](09-cloudbeaver/evidence/screenshot.png)

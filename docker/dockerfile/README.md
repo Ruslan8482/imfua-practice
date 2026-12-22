@@ -40,3 +40,27 @@
 > запуск окна без X11 зафиксирован в логах.
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!
+
+## 📸 Скриншоты (Dockerfile)
+
+- [01-hello-world (терминал)](01-hello-world/evidence/screenshot.png)
+- [02-nginx-static-site (браузер)](02-nginx-static-site/evidence/screenshot.png)
+- [03-python (терминал)](03-python/evidence/screenshot.png)
+- [04-flask-python (браузер)](04-flask-python/evidence/screenshot.png)
+- [05-dotnet (терминал)](05-dotnet/evidence/screenshot.png)
+- [06-cpp (терминал)](06-cpp/evidence/screenshot.png)
+- [07-cpp-ftxui (терминал)](07-cpp-ftxui/evidence/screenshot.png)
+- [08-cpp-ftxui-wow (терминал)](08-cpp-ftxui-wow/evidence/screenshot.png)
+- [09-cpp-fltk (терминал)](09-cpp-fltk/evidence/screenshot.png)
+- [10-rust (терминал)](10-rust/evidence/screenshot.png)
+- [11-ruby (терминал)](11-ruby/evidence/screenshot.png)
+- [12-php (терминал)](12-php/evidence/screenshot.png)
+- [13-node-js (браузер)](13-node-js/evidence/screenshot.png)
+- [14-typescript (терминал)](14-typescript/evidence/screenshot.png)
+- [15-pascal (терминал)](15-pascal/evidence/screenshot.png)
+- [16-java (терминал)](16-java/evidence/screenshot.png)
+- [17-cpp-qt5 (терминал)](17-cpp-qt5/evidence/screenshot.png)
+- [18-cpp-qt6 (терминал)](18-cpp-qt6/evidence/screenshot.png)
+- [19-postgres-adminer (терминал)](19-postgres-adminer/evidence/screenshot.png)
+- [20-postgres-pgadmin (терминал)](20-postgres-pgadmin/evidence/screenshot.png)
+- [21-postgres-cloudbeaver (терминал)](21-postgres-cloudbeaver/evidence/screenshot.png)

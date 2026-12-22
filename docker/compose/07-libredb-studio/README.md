@@ -65,6 +65,7 @@ docker compose down -v   # удалит том libredb-data (все настро
 
 Скриншот (замените этот блок реальным файлом, например `evidence/libredb.png`):
 
-> 📄 Скриншот в headless-среде не создавался; фактический вывод — в [`execution.log`](execution.log).
+![Скриншот результата — 07-libredb-studio](evidence/screenshot.png)
+> Реальный снимок вывода команд (`docker/compose/07-libredb-studio/execution.log`).
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!

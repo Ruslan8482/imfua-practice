@@ -56,3 +56,31 @@
 сетевые/тяжёлые ограничения честно зафиксированы в соответствующих `execution.log`.
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!
+
+## 📸 Скриншоты (ImageLibrary)
+
+- [01-dockerhub (терминал)](01-dockerhub/evidence/screenshot.png)
+- [02-nginx (браузер)](02-nginx/evidence/screenshot.png)
+- [03-welcome-to-docker (браузер)](03-welcome-to-docker/evidence/screenshot.png)
+- [04-apache (браузер)](04-apache/evidence/screenshot.png)
+- [05-adminer (браузер)](05-adminer/evidence/screenshot.png)
+- [06-alt-linux (терминал)](06-alt-linux/evidence/screenshot.png)
+- [07-apache-static-site (браузер)](07-apache-static-site/evidence/screenshot.png)
+- [08-metasploitable2 (терминал)](08-metasploitable2/evidence/screenshot.png)
+- [09-postgresql (терминал)](09-postgresql/evidence/screenshot.png)
+- [10-redis (терминал)](10-redis/evidence/screenshot.png)
+- [11-ubuntu (терминал)](11-ubuntu/evidence/screenshot.png)
+- [12-python (терминал)](12-python/evidence/screenshot.png)
+- [13-node-js (терминал)](13-node-js/evidence/screenshot.png)
+- [14-mysql (терминал)](14-mysql/evidence/screenshot.png)
+- [15-mongodb (терминал)](15-mongodb/evidence/screenshot.png)
+- [16-portainer (браузер)](16-portainer/evidence/screenshot.png)
+- [17-http-file-server (браузер)](17-http-file-server/evidence/screenshot.png)
+- [18-cadvisor (браузер)](18-cadvisor/evidence/screenshot.png)
+- [19-speedtest (терминал)](19-speedtest/evidence/screenshot.png)
+- [20-file-server (браузер)](20-file-server/evidence/screenshot.png)
+- [21-jira (терминал)](21-jira/evidence/screenshot.png)
+- [22-pcb2gcode (браузер)](22-pcb2gcode/evidence/screenshot.png)
+- [23-ollama (терминал)](23-ollama/evidence/screenshot.png)
+- [24-libredb-studio (браузер)](24-libredb-studio/evidence/screenshot.png)
+- [25-doom-freedoom (терминал)](25-doom-freedoom/evidence/screenshot.png)
