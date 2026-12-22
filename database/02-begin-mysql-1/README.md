@@ -166,6 +166,11 @@ docker logs my-mysql > log.txt
 
 ## 📊 Результаты
 
+![Живой повторный запуск](evidence/live-run.png)
+
+> Снимок сделан после реального повторного выполнения задания; полный
+> транскрипт — в [`live-run.log`](evidence/live-run.log).
+
 ![Скриншот результата — 02-begin-mysql-1](evidence/screenshot.png)
 > Реальный снимок вывода команд (`database/02-begin-mysql-1/artifacts/RESULT.txt`).
 

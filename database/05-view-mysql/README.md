@@ -188,6 +188,11 @@ bash ../scripts/export-log.sh 05-view-mysql
 
 ## 📊 Результаты
 
+![Живой повторный запуск](evidence/live-run.png)
+
+> Снимок сделан после реального повторного выполнения задания; полный
+> транскрипт — в [`live-run.log`](evidence/live-run.log).
+
 ![Скриншот результата — 05-view-mysql](evidence/screenshot.png)
 > Реальный снимок вывода команд (`database/05-view-mysql/artifacts/RESULT.txt`).
 

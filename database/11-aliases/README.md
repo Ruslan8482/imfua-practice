@@ -87,6 +87,11 @@ docker exec -u mysql imfua-11-aliases sh -c ': > /var/lib/mysql/general.log'   #
 
 ## 📊 Результаты
 
+![Живой повторный запуск](evidence/live-run.png)
+
+> Снимок сделан после реального повторного выполнения задания; полный
+> транскрипт — в [`live-run.log`](evidence/live-run.log).
+
 ![Скриншот результата — 11-aliases](evidence/screenshot.png)
 > Реальный снимок вывода команд (`database/11-aliases/artifacts/RESULT.txt`).: EXPLAIN «до/после»
 

@@ -19,7 +19,7 @@ services:
       retries: 10
 
   cloudbeaver:
-    image: ghcr.io/dbeaver/cloudbeaver:latest
+    image: dbeaver/cloudbeaver:latest
     container_name: imfua-cloudbeaver
     restart: unless-stopped
     depends_on:

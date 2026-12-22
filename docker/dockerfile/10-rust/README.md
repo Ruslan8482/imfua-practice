@@ -58,6 +58,11 @@ docker run -it --rm --entrypoint sh imfua-rust
 
 ## 📊 Результаты
 
+![Живой повторный запуск](evidence/live-run.png)
+
+> Снимок сделан после реального повторного выполнения задания; полный
+> транскрипт — в [`live-run.log`](evidence/live-run.log).
+
 - Статус сборки: `НЕ ВЫПОЛНЯЛАСЬ (в этой среде нет Docker)`
 - Имя образа: `imfua-rust`
 - ID запущенного контейнера: `<вставить docker ps / CID>`

@@ -65,6 +65,11 @@ bash database/15-index-join/commands.sh     # контейнер imfua-15-index-
 
 ## 📊 Результаты
 
+![Живой повторный запуск](evidence/live-run.png)
+
+> Снимок сделан после реального повторного выполнения задания; полный
+> транскрипт — в [`live-run.log`](evidence/live-run.log).
+
 ![Скриншот результата — 15-index-join](evidence/screenshot.png)
 > Реальный снимок вывода команд (`database/15-index-join/artifacts/RESULT.txt`).: EXPLAIN «до/после»
 

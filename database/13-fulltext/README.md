@@ -60,6 +60,11 @@ bash database/13-fulltext/commands.sh      # контейнер imfua-13-fulltex
 
 ## 📊 Результаты
 
+![Живой повторный запуск](evidence/live-run.png)
+
+> Снимок сделан после реального повторного выполнения задания; полный
+> транскрипт — в [`live-run.log`](evidence/live-run.log).
+
 ![Скриншот результата — 13-fulltext](evidence/screenshot.png)
 > Реальный снимок вывода команд (`database/13-fulltext/artifacts/RESULT.txt`).: EXPLAIN «до/после»
 

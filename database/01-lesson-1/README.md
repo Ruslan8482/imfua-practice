@@ -130,6 +130,11 @@ bash ../scripts/dump-db.sh 01-lesson-1 sales
 
 ## 📊 Результаты
 
+![Живой повторный запуск](evidence/live-run.png)
+
+> Снимок сделан после реального повторного выполнения задания; полный
+> транскрипт — в [`live-run.log`](evidence/live-run.log).
+
 ![Скриншот результата — 01-lesson-1](evidence/screenshot.png)
 > Реальный снимок вывода команд (`database/01-lesson-1/artifacts/RESULT.txt`).
 

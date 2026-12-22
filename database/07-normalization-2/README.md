@@ -144,5 +144,10 @@ docker exec -it imfua-07-normalization-2 mysql --default-character-set=utf8mb4 -
 
 ## 📸 Скриншот результата
 
+![Живой повторный запуск](evidence/live-run.png)
+
+> Снимок сделан после реального повторного выполнения задания; полный
+> транскрипт — в [`live-run.log`](evidence/live-run.log).
+
 ![Скриншот результата — 07-normalization-2](evidence/screenshot.png)
 > Реальный снимок вывода команд (`database/07-normalization-2/artifacts/RESULT.txt`).

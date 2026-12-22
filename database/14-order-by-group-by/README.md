@@ -59,6 +59,11 @@ bash database/14-order-by-group-by/commands.sh    # контейнер imfua-14-
 
 ## 📊 Результаты
 
+![Живой повторный запуск](evidence/live-run.png)
+
+> Снимок сделан после реального повторного выполнения задания; полный
+> транскрипт — в [`live-run.log`](evidence/live-run.log).
+
 ![Скриншот результата — 14-order-by-group-by](evidence/screenshot.png)
 > Реальный снимок вывода команд (`database/14-order-by-group-by/artifacts/RESULT.txt`).: EXPLAIN «до/после»
 

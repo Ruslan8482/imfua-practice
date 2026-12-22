@@ -248,6 +248,11 @@ VIEW `my_actions` входит в дамп `sql_practice` и восстанав�
 
 ## 📊 Результаты
 
+![Живой повторный запуск](evidence/live-run.png)
+
+> Снимок сделан после реального повторного выполнения задания; полный
+> транскрипт — в [`live-run.log`](evidence/live-run.log).
+
 ![Скриншот результата — 03-begin-mysql-2](evidence/screenshot.png)
 > Реальный снимок вывода команд (`database/03-begin-mysql-2/artifacts/RESULT.txt`).
 

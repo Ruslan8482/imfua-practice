@@ -63,6 +63,11 @@ bash database/12-index/commands.sh        # контейнер imfua-12-index, �
 
 ## 📊 Результаты
 
+![Живой повторный запуск](evidence/live-run.png)
+
+> Снимок сделан после реального повторного выполнения задания; полный
+> транскрипт — в [`live-run.log`](evidence/live-run.log).
+
 ![Скриншот результата — 12-index](evidence/screenshot.png)
 > Реальный снимок вывода команд (`database/12-index/artifacts/RESULT.txt`).: EXPLAIN «до/после»
 

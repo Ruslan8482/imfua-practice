@@ -103,6 +103,11 @@ docker image rm ghcr.io/libredb/libredb-studio:latest || true
 
 ## 📊 Результаты
 
+![Живой повторный запуск](evidence/live-run.png)
+
+> Снимок сделан после реального повторного выполнения задания; полный
+> транскрипт — в [`live-run.log`](evidence/live-run.log).
+
 > Задание реально выполнено в Docker Engine 29.1.3; вывод команд сохранён в [`execution.log`](execution.log).
 
 | Проверка | Ожидаемый результат | Фактический вывод (заполнить) |

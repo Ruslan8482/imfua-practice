@@ -49,4 +49,3 @@
 - [CD: Hex Loader binaries to Releases](../ci-cd/evidence/actions-hexloader.png)
 - [Release v1.0.0 (22 артефакта)](../ci-cd/evidence/releases-v1.0.0.png)
 - [GHCR: go-ghcr / rust-ghcr](../ci-cd/evidence/ghcr-ruslan.png)
-> Если вы обнаружите ошибку в этом тексте - сообщите пожалуйста автору!

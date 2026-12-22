@@ -63,6 +63,11 @@ bash database/16-normalization-common/commands.sh    # контейнер imfua-
 
 ## 📊 Результаты
 
+![Живой повторный запуск](evidence/live-run.png)
+
+> Снимок сделан после реального повторного выполнения задания; полный
+> транскрипт — в [`live-run.log`](evidence/live-run.log).
+
 ![Скриншот результата — 16-normalization-common](evidence/screenshot.png)
 > Реальный снимок вывода команд (`database/16-normalization-common/artifacts/RESULT.txt`).: аномалии и EXPLAIN «до/после»
 
