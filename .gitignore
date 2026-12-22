@@ -1,5 +1,5 @@
 # Логи и дампы создаются при выполнении заданий; файлы-доказательства коммитятся в artifacts/
-# (скриншоты остаются игнорируемыми)
+# Скриншоты (реальные браузерные/терминальные снимки) коммитятся в evidence/
 *.log
 !docker/**/execution.log
 !database/logs/.gitkeep
@@ -19,6 +19,9 @@ database/dumps/*
 *.png
 *.jpg
 *.jpeg
+!**/evidence/*.png
+!**/evidence/*.jpg
+!**/evidence/*.jpeg
 
 # Временное
 __pycache__/
